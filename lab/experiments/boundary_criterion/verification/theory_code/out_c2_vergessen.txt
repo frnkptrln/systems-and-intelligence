@@ -1,0 +1,14 @@
+n=5: kernels=40, windows=1200, max |h(K)-pi(A)(h(T_A)+F_A)| = 1.2295e-49, Ungleichung verletzt: 0, Gleichheit (F_A=0): 1, Abweichung zur Wegbedingung: 0  (1.9 s)
+n=6: kernels=25, windows=1550, max |h(K)-pi(A)(h(T_A)+F_A)| = 6.1474e-50, Ungleichung verletzt: 0, Gleichheit (F_A=0): 0, Abweichung zur Wegbedingung: 0  (6.3 s)
+
+=== Kontrolle: woertliche Aufzaehlung der Rueckkehrwoerter, gruppiert nach (Zustand, exakte Pfadwahrscheinlichkeit) ===
+Kern 1 [['0', '1/2', '1/2', '0'], ['0', '0', '1/2', '1/2'], ['1/2', '1/2', '0', '0'], ['0', '1/2', '1/2', '0']], A=[0, 1]: Aufzaehlung (bis 60 Zwischenzustaende) H(Z1,E0|Z0) >= 2.0, Restmasse 0.0e+00; h(K)/pi(A) = 2.0
+Kern 1 [['0', '1/2', '1/2', '0'], ['0', '0', '1/2', '1/2'], ['1/2', '1/2', '0', '0'], ['0', '1/2', '1/2', '0']], A=[0, 2, 3]: Aufzaehlung (bis 60 Zwischenzustaende) H(Z1,E0|Z0) >= 1.5, Restmasse 0.0e+00; h(K)/pi(A) = 1.5
+Kern 2 [['0', '0', '1/2', '1/2'], ['1/2', '1/4', '0', '1/4'], ['1/4', '1/2', '1/4', '0'], ['0', '1', '0', '0']], A=[0, 1]: Aufzaehlung (bis 60 Zwischenzustaende) H(Z1,E0|Z0) >= 1.6875, Restmasse 1.4e-37; h(K)/pi(A) = 1.6875
+Kern 2 [['0', '0', '1/2', '1/2'], ['1/2', '1/4', '0', '1/4'], ['1/4', '1/2', '1/4', '0'], ['0', '1', '0', '0']], A=[0, 2, 3]: Aufzaehlung (bis 60 Zwischenzustaende) H(Z1,E0|Z0) >= 1.741935483871, Restmasse 3.6e-37; h(K)/pi(A) = 1.741935483871
+Kern 3 [['1/4', '1/2', '0', '1/4'], ['1/2', '0', '0', '1/2'], ['1/4', '1/4', '1/4', '1/4'], ['0', '1/4', '1/2', '1/4']], A=[0, 1]: Aufzaehlung (bis 60 Zwischenzustaende) H(Z1,E0|Z0) >= 3.0810810810776, Restmasse 3.2e-14; h(K)/pi(A) = 3.0810810810811
+Kern 3 [['1/4', '1/2', '0', '1/4'], ['1/2', '0', '0', '1/2'], ['1/4', '1/4', '1/4', '1/4'], ['0', '1/4', '1/2', '1/4']], A=[0, 2, 3]: Aufzaehlung (bis 60 Zwischenzustaende) H(Z1,E0|Z0) >= 1.9655172413793, Restmasse 0.0e+00; h(K)/pi(A) = 1.9655172413793
+Kern 4 [['0', '1/2', '0', '1/2'], ['0', '1/4', '1/2', '1/4'], ['1/2', '0', '1/2', '0'], ['1/4', '1/2', '0', '1/4']], A=[0, 1]: Aufzaehlung (bis 60 Zwischenzustaende) H(Z1,E0|Z0) >= 2.5882352941176, Restmasse 2.6e-19; h(K)/pi(A) = 2.5882352941176
+Kern 4 [['0', '1/2', '0', '1/2'], ['0', '1/4', '1/2', '1/4'], ['1/2', '0', '1/2', '0'], ['1/4', '1/2', '0', '1/4']], A=[0, 2, 3]: Aufzaehlung (bis 60 Zwischenzustaende) H(Z1,E0|Z0) >= 1.76, Restmasse 2.3e-37; h(K)/pi(A) = 1.76
+Kern 5 [['0', '1/4', '1/2', '1/4'], ['0', '1/2', '1/4', '1/4'], ['1', '0', '0', '0'], ['0', '1/2', '1/2', '0']], A=[0, 1]: Aufzaehlung (bis 60 Zwischenzustaende) H(Z1,E0|Z0) >= 1.75, Restmasse 0.0e+00; h(K)/pi(A) = 1.75
+Kern 5 [['0', '1/4', '1/2', '1/4'], ['0', '1/2', '1/4', '1/4'], ['1', '0', '0', '0'], ['0', '1/2', '1/2', '0']], A=[0, 2, 3]: Aufzaehlung (bis 60 Zwischenzustaende) H(Z1,E0|Z0) >= 1.4, Restmasse 1.7e-19; h(K)/pi(A) = 1.4

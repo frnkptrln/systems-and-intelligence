@@ -1,0 +1,25 @@
+=== (1) Fuenf Zustaende: u, v -> a; x1, x2, y -> b ===
+5-Zustands-Kern: irreduzibel=True, stochastisch=True
+  Pi_S = [['u', 'v'], ['x1'], ['x2'], ['y']]
+  Bisimulation = [['u'], ['v'], ['x1'], ['x2'], ['y']]
+  Pi_S lumpbar: False; abgeschottet (Pi_S = P_sigma): False
+  Gesetz von (Y_1..Y_L) aus u und aus v gleich fuer L = 1..10: True; K(u,{y}) = 0, K(v,{y}) = 1
+
+=== (2) Beispiel 1.3 (6 Zustaende) ===
+6-Zustands-Kern: irreduzibel=True, stochastisch=True
+  Pi_S = [['u', 'v'], ['x1'], ['x2'], ['y'], ['c']]
+  Bisimulation = [['u'], ['v'], ['x1'], ['x2'], ['y'], ['c']]
+  Pi_S lumpbar: False; abgeschottet (Pi_S = P_sigma): False
+
+=== (3) Deterministische Zyklen ===
+n=3: Faktoren mit 2..n-1 Fasern 3, abgeschottet 0, Abweichung zu 'Restklassen mod d, d|n': 0; Fenster 6, abgeschottet 6, Abweichung zu 'Bogen': 0
+n=4: Faktoren mit 2..n-1 Fasern 13, abgeschottet 1, Abweichung zu 'Restklassen mod d, d|n': 0; Fenster 14, abgeschottet 12, Abweichung zu 'Bogen': 0
+n=5: Faktoren mit 2..n-1 Fasern 50, abgeschottet 0, Abweichung zu 'Restklassen mod d, d|n': 0; Fenster 30, abgeschottet 20, Abweichung zu 'Bogen': 0
+n=6: Faktoren mit 2..n-1 Fasern 201, abgeschottet 2, Abweichung zu 'Restklassen mod d, d|n': 0; Fenster 62, abgeschottet 30, Abweichung zu 'Bogen': 0
+n=7: Faktoren mit 2..n-1 Fasern 875, abgeschottet 0, Abweichung zu 'Restklassen mod d, d|n': 0; Fenster 126, abgeschottet 42, Abweichung zu 'Bogen': 0
+n=8: Faktoren mit 2..n-1 Fasern 4138, abgeschottet 2, Abweichung zu 'Restklassen mod d, d|n': 0; Fenster 254, abgeschottet 56, Abweichung zu 'Bogen': 0
+n=9: Faktoren mit 2..n-1 Fasern 21145, abgeschottet 1, Abweichung zu 'Restklassen mod d, d|n': 0; Fenster 510, abgeschottet 72, Abweichung zu 'Bogen': 0
+
+=== (4) Lage des globalen Maximums von e(S) ueber echte, nichtleere Koordinatenmengen ===
+3 Bits, 1000 Zufallskerne (Klasse wie Verfasser): Groesse der Menge mit maximalem e: {1: 66, 2: 934}
+4 Bits, 300 Zufallskerne (Klasse wie Verfasser): Groesse der Menge mit maximalem e: {3: 300}

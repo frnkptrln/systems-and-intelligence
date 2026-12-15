@@ -1,0 +1,4 @@
+n=4, alle Kerne mit Eintraegen in {0,1/2,1}, alle A ⊊ A' ⊊ Omega: {'pairs': 83700, 'viol_tower': 0, 'closed_K': 69756, 'viol_inherit': 0, 'viol_same_door': 0, 'closed_in_trace_not_in_K': 13944, 'Aprime_closed_A_open': 13944, 'A_closed_Aprime_open': 13944}; 12.2 s
+  Beispiel A_closed_Ap_open: K=[['0', '1', '0', '0'], ['0', '0', '1', '0'], ['0', '0', '0', '1'], ['1', '0', '0', '0']], A=[0], A'=[0, 2]
+  Beispiel cT_not_cK: K=[['0', '1', '0', '0'], ['0', '0', '1', '0'], ['0', '0', '0', '1'], ['1', '0', '0', '0']], A=[0, 2], A'=[0, 1, 2]
+  Beispiel Ap_closed_A_open: K=[['0', '1', '0', '0'], ['0', '0', '1', '0'], ['0', '0', '0', '1'], ['1', '0', '0', '0']], A=[0, 2], A'=[0, 1, 2]

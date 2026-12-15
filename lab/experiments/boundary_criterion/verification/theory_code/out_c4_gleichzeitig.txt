@@ -1,0 +1,23 @@
+=== PR-Tabelle (Notiz, Satz 7) ===
+PR {'irreduzibel': True, 'CHSH_do': '4', 'CHSH_pi': '4', 'E': {(0, 0): '1', (0, 1): '1', (1, 0): '1', (1, 1): '-1'}, 'S1': {'abgeschottet': True, 'e': '1.0', 'IYY': '0.188721875541'}, 'S2': {'abgeschottet': True, 'e': '1.0', 'IYY': '0.188721875541'}, 'I(S1;S2) unter pi': '0.320397'}
+isotrop v=7/10 {'irreduzibel': True, 'CHSH_do': '14/5', 'CHSH_pi': '14/5', 'E': {(0, 0): '7/10', (0, 1): '7/10', (1, 0): '7/10', (1, 1): '-7/10'}, 'S1': {'abgeschottet': True, 'e': '1.0', 'IYY': '0.188721875541'}, 'S2': {'abgeschottet': True, 'e': '1.0', 'IYY': '0.188721875541'}, 'I(S1;S2) unter pi': '0.145496'}
+isotrop v=1/2 {'irreduzibel': True, 'CHSH_do': '2', 'CHSH_pi': '2', 'E': {(0, 0): '1/2', (0, 1): '1/2', (1, 0): '1/2', (1, 1): '-1/2'}, 'S1': {'abgeschottet': True, 'e': '1.0', 'IYY': '0.188721875541'}, 'S2': {'abgeschottet': True, 'e': '1.0', 'IYY': '0.188721875541'}, 'I(S1;S2) unter pi': '0.0722368'}
+Klausel-Daten (Randkerne, Randverteilungen, I(Y1;Y0)) bei allen drei Kernen gleich: True
+Zukunftsgesetze (3 Schritte) beider Teile unter allen 16 Eingriffen bei allen drei Kernen gleich: True
+1 - h(1/4) = 0.188721875541
+
+=== Realisierbarkeit ===
+Werner-Zustand mit Gewicht 0.989949 (<= 1) und Tsirelson-Messungen gibt die isotrope Box v = 7/10: max. Abweichung 1.11e-16
+Anzahl deterministischer lokaler Strategien mit 3 von 4 Treffern: 8; Gleichmischung = isotrope Box v = 1/2: True
+
+=== 5.2(c): irreduzible {0,1/2,1}-Kerne auf {0,1}^2 ===
+Kerne: 2325; beide Teile abgeschottet (nichtsignalisierend): 23; davon unter pi gleichzeitig korreliert: 4; mit nicht faktorisierenden Ein-Schritt-Uebergaengen: 17
+
+=== k = 3: alle Einzelteile abgeschottet, aber die Box signalisiert von Teil 3 an das Paar {1,2} ===
+irreduzibel: True {'{1}': True, '{2}': True, '{3}': True, '{1,2}': False}
+  P(b1', b2' | b1=b2=0, b3=0) = {(0, 0): '3/4', (0, 1): '0', (1, 0): '0', (1, 1): '1/4'}
+  P(b1', b2' | b1=b2=0, b3=1) = {(0, 0): '9/16', (0, 1): '3/16', (1, 0): '3/16', (1, 1): '1/16'}
+
+=== Beispiel 1.4 (Umgebung kopiert S) ===
+pi = ['3/8', '1/8', '1/8', '3/8'] | I(Y1;X0|Y0) = 0.16499629 | e(S) = 0.53353741
+I(Y_{t+1}; X_t | Y_{t-1}, Y_t) = 0.0 | Transferentropie e->s mit Gedaechtnislaenge 1 = I(s_{t+1}; e_t | s_t) = 0.16499629

@@ -1,0 +1,23 @@
+=== S4: erschoepfend, Kerne mit Eintraegen in {0,1/2,1}, alle Partitionen mit k >= 2 Bloecken ===
+n=3 (0.3 s): {'pairs': 260, 'all_closed': 260, 'viol_rank': 0, 'viol_formula': 0, 'viol_handover': 0, 'viol_door_start': 0, 'nontriv_indep_checked': 0, 'viol_indep': 0, 'notclosed_nontriv': 0, 'notclosed_dependent': 0, 'notclosed_independent': 0, 'exitlump_not_closed': 0, 'exitlump_not_closed_k3': 0, 'closed_not_exitlump': 0}
+n=4 (93.0 s): {'pairs': 32550, 'all_closed': 20634, 'viol_rank': 0, 'viol_formula': 0, 'viol_handover': 0, 'viol_door_start': 0, 'nontriv_indep_checked': 2031, 'viol_indep': 0, 'notclosed_nontriv': 4944, 'notclosed_dependent': 4608, 'notclosed_independent': 336, 'exitlump_not_closed': 7860, 'exitlump_not_closed_k3': 2916, 'closed_not_exitlump': 2916}
+  Beispiel offen und abhaengig: [['0', '1', '0', '0'], ['0', '0', '1', '0'], ['0', '0', '0', '1'], ['1/2', '0', '1/2', '0']] ((0, 3), (1, 2))
+  Beispiel offen, aber unabhaengig: [['0', '1', '0', '0'], ['0', '0', '1', '0'], ['0', '0', '0', '1'], ['1', '0', '0', '0']] ((0, 2), (1, 3))
+
+=== Gegenbeispiel zur Umkehrung (k=3): Uebergabekette Markov fuer jeden Start, Fenster 1 nicht abgeschottet ===
+h_b, h_c (Eintritt in {a,a'}): [['2/3', '1/3'], ['1/3', '2/3']]
+Fenster {a,a'} abgeschottet? False | exit-lumpbar: True
+P_w(J1,J2,J3) = P_w(J1) * 1/2 * 1/2 fuer alle Starts und Folgen: True
+
+=== Zufallskonstruktionen: vollstaendig abgeschottete Zerlegungen und disjunkte abgeschottete Fenster ===
+vollstaendig abgeschottete Zerlegungen (n=5,6): {'cases': 24, 'all_closed': 24, 'handover_ok': 24, 'indep_ok': 24, 'formula_ok': 24}; 0.3 s
+zwei disjunkte abgeschottete Fenster neben einem Rest R (n=5,6,7; R offen erzwungen, wenn |R| >= 2): {'cases': 24, 'A1_closed': 24, 'A2_closed': 24, 'R_open': 18, 'indep_ok': 24}; 0.1 s
+
+=== Beispiel: vollstaendig abgeschottete Zerlegung in drei Fenster (n=5) ===
+K = [['1/2', '0', '0', '0', '1/2'], ['0', '1/3', '0', '1/3', '1/3'], ['4/27', '2/27', '4/9', '0', '1/3'], ['1/3', '1/6', '1/2', '0', '0'], ['1/4', '1/8', '0', '1/2', '1/8']]
+Tueren rho_i: [['2/3', '1/3'], ['0', '1'], ['1']]
+Uebergabekern M: [['0', '1/6', '5/6'], ['7/10', '0', '3/10'], ['3/7', '4/7', '0']]
+T_[0, 1] = [['5/6', '1/6'], ['4/9', '5/9']]
+T_[2, 3] = [['4/9', '5/9'], ['1/2', '1/2']]
+T_[4] = [['1']]
+Start in 4: gemeinsames Gesetz der Spur-Praefixe faktorisiert: True | Eintraege: 8

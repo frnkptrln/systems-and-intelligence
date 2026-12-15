@@ -1,0 +1,20 @@
+Zufallskerne mit je abgeschotteten disjunkten Fenstern (Konfigurationen [((2, 2), 0), ((2, 2), 1), ((2, 2), 2), ((2, 2), 3), ((2, 3), 1), ((3, 2), 2), ((2, 2, 2), 0), ((2, 2, 2), 1)], je 6 Kerne): {'kernels': 48, 'starts': 288, 'closed_ok': 48, 'indep_viol': 0, 'marg_viol': 0, 'R_open': 18, 'pi_dependent': 48}  (6.0 s)
+  (indep_viol: Starts, unter denen das gemeinsame Gesetz NICHT faktorisiert; marg_viol: Rand != Markov(T_A, Start/Tuer); pi_dependent: Kerne, bei denen die Spuren unter Start ~ pi abhaengig sind)
+
+=== Zwei abgeschottete Fenster, Start ~ pi ===
+K = [['0', '1/2', '1/2', '0'], ['1/2', '0', '1/2', '0'], ['1/2', '0', '0', '1/2'], ['1/2', '0', '1/2', '0']] Fenster [[0, 1], [2, 3]] pi = ['1/3', '1/6', '1/3', '1/6']
+abgeschottet: [True, True]
+  do(X0=0): Gesetz von (Z1_0, Z2_0) = {((0,), (2,)): '1'}, faktorisiert: True
+  do(X0=1): Gesetz von (Z1_0, Z2_0) = {((1,), (2,)): '1'}, faktorisiert: True
+  do(X0=2): Gesetz von (Z1_0, Z2_0) = {((0,), (2,)): '1'}, faktorisiert: True
+  do(X0=3): Gesetz von (Z1_0, Z2_0) = {((0,), (3,)): '1'}, faktorisiert: True
+  unter pi: {((0,), (2,)): '2/3', ((0,), (3,)): '1/6', ((1,), (2,)): '1/6'} faktorisiert: False
+
+=== Keine direkten Uebergaenge zwischen den Fenstern (K_A1A2 = K_A2A1 = 0), aber der Rest R kopiert ===
+irreduzibel: True | abgeschottet gegen das ganze Komplement: [False, False]
+Starts mit abhaengigen Spuren: [0, 1, 2, 3, 4, 5, 6, 7]
+  Beispiel do(X0=0): Gesetz von ((Z1_0,Z1_1),(Z2_0,)) = {((0, 0), (2,)): '1/3', ((0, 1), (2,)): '1/3', ((0, 1), (3,)): '1/3'}
+
+=== Ein Fenster abgeschottet, eines offen (A2 wird ueber R mit Gedaechtnis betreten) ===
+irreduzibel: True | abgeschottet: [True, False]
+Starts mit abhaengigen Spuren: [0, 1, 2, 3, 4, 5]

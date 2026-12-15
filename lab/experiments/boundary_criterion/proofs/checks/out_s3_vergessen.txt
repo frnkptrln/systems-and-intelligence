@@ -1,0 +1,17 @@
+=== S3 (1): Formelweg auf allen Kernen mit Eintraegen in {0,1/2,1} ===
+n=3 (0.1 s): {'pairs': 390, 'viol_identity': 0, 'viol_cycle': 0, 'viol_ineq': 0, 'equality': 69, 'viol_eqchar': 0, 'strict_per_step_viol': 69, 'pairs_2win': 195}; max |h(K) - pi(A)(h(T_A)+F_A)| = 2.67e-51
+n=4 (7.5 s): {'pairs': 32550, 'viol_identity': 0, 'viol_cycle': 0, 'viol_ineq': 0, 'equality': 4776, 'viol_eqchar': 0, 'strict_per_step_viol': 0, 'pairs_2win': 0}; max |h(K) - pi(A)(h(T_A)+F_A)| = 4.01e-51
+  strict_per_step_viol: Faelle h(T_A) > h(K) bei 3 Zustaenden und |A|=2 (Literaturpruefung: 69 von 195).
+
+=== Beispiel vom 14.12.: a->b->c, c->{a,c} je 1/2, Fenster {c,a} ===
+pi = ['1/4', '1/4', '1/2'] | T_A (Reihenfolge a,c) = [['0', '1'], ['1/2', '1/2']]
+h(K) = 0.5 bit; h(T_A) = 0.666666666667 bit; pi(A) = 3/4 ; pi(A) h(T_A) = 0.5 ; F_A = 0.0 ; Einweg-Bedingung: True
+Fenster {a}: h(T_A) = 0.0 ; F_A = 2.0 = h(K)/pi(a) = 2.0 (Ekroot-Cover-Fall)
+
+=== S3 (2): woertliche Aufzaehlung der Exkursionen, Vergleich mit h(K)/pi(A) und (i) je Start ===
+n=3, alle 65 Kerne x 6 Fenster (exakt rational + Restschranke), M=160..160: {'cases': 390, 'outside': 0, 'T_bad': 0, 'start_bad': 0, 'bound_above_target': 0}; groesste Restschranke 8.528e-13 bit (Ziel 1.0e-12); 0.4 s
+n=4, alle 2325 Kerne x 14 Fenster (exakt rational + Restschranke), M=150..600: {'cases': 32550, 'outside': 0, 'T_bad': 0, 'start_bad': 0, 'bound_above_target': 0}; groesste Restschranke 8.413e-13 bit (Ziel 1.0e-12); 67.7 s
+allgemeine rationale Zufallskerne mit schnellem Austritt, n=4,5 (je 30), M=30..60: {'cases': 60, 'outside': 0, 'T_bad': 0, 'start_bad': 0, 'bound_above_target': 0}; groesste Restschranke 9.074e-13 bit (Ziel 1.0e-12); 0.4 s
+
+=== S3 (3): Transfermatrix-Summe der Pfadentropie (allgemeine rationale Zufallskerne) ===
+Zufallskerne n=4,5,6 (Gewichte 0..5), je 15 Kerne x 3 Fenster, M=300..2400: {'cases': 135, 'outside': 0, 'T_bad': 0, 'start_bad': 0, 'bound_above_target': 0}; groesste Restschranke 4.787e-17 bit (Ziel 1.0e-15); 5.4 s

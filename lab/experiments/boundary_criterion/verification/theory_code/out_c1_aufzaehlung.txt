@@ -1,0 +1,10 @@
+n=3: {'kernels': 65, 'pairs': 390, 'closed': 390, 'closed_by_size': {1: [195, 195], 2: [195, 195]}, 'obs': 390, 'obs_not_closed': 0, 'obs_methods_disagree': 0, 'eq_doob': np.int64(69), 'eq_paths': 69, 'eq_disagree': np.int64(0), 'max_identity_dev': np.float64(1.1102230246251565e-16), 'strict_viol_2win': 69, 'pairs_2win': 195, 'ineq_viol': 0}  (0.1 s)
+n=4: {'kernels': 2325, 'pairs': 32550, 'closed': 25578, 'closed_by_size': {1: [9300, 9300], 2: [6978, 13950], 3: [9300, 9300]}, 'obs': 26634, 'obs_not_closed': 1056, 'obs_methods_disagree': 0, 'eq_doob': np.int64(4776), 'eq_paths': 4776, 'eq_disagree': np.int64(0), 'max_identity_dev': np.float64(4.440892098500626e-16), 'strict_viol_2win': 0, 'pairs_2win': 0, 'ineq_viol': 0}  (6.0 s)
+Summe Paare n=3 und n=4: 32940
+
+=== Beispiel 14.12.: a->b->c, c->{a,c} je 1/2, Fenster {c,a} (mpmath, 50 Stellen) ===
+A=[0, 2]: pi=[Fraction(1, 4), Fraction(1, 4), Fraction(1, 2)], pi(A)=3/4, T_A=[[Fraction(0, 1), Fraction(1, 1)], [Fraction(1, 2), Fraction(1, 2)]], h(K)=0.5, h(T_A)=0.666666666666667, F_A(Doob)=0.0, pi(A)[h(T_A)+F_A]=0.5, Wege eindeutig=True
+A=[0]: pi=[Fraction(1, 4), Fraction(1, 4), Fraction(1, 2)], pi(A)=1/4, T_A=[[Fraction(1, 1)]], h(K)=0.5, h(T_A)=0.0, F_A(Doob)=2.0, pi(A)[h(T_A)+F_A]=0.5, Wege eindeutig=False
+
+=== 'hoechstens ein Weg durch die Umgebung' (Notiz) gegen 'm >= 0' (saetze 3.2) ===
+pi=[Fraction(2, 5), Fraction(2, 5), Fraction(1, 5)], T_A=[[Fraction(0, 1), Fraction(1, 1)], [Fraction(1, 1), Fraction(0, 1)]], h(K)=0.4, pi(A)h(T_A)=0.0, F_A=0.5; Wege durch B je Paar: hoechstens 1 (a->x->a'); Wege mit m>=0 eindeutig: False
