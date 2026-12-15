@@ -2,8 +2,8 @@
 """summary_mine.py -- eigene Zusammenfassung, Pareto-Fronten, Abgleich mit Profilen und Tabellen des Berichts (Pruefer)."""
 import os, sys, re, glob
 import numpy as np, pandas as pd
-D = '/home/claude/klausel4/pruefung/automaten'
-REP = '/home/claude/klausel4/automaten'
+D = os.path.dirname(os.path.abspath(__file__))
+REP = os.path.join(os.path.dirname(os.path.dirname(D)), 'automata')
 sys.path.insert(0, D)
 import eca
 KEY = ['rule', 'n', 'eps', 'm']

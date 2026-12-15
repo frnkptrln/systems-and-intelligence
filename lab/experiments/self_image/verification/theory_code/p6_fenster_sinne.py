@@ -8,11 +8,11 @@ Fuer Beispielfenster werden die Verluste verschiedener Bilder berechnet (exakte 
   Lesart der ganzen Spur Z_(0:M):     Weltweg E_(0:M-1) (= M F_A, geprueft fuer M = 1..3).
 Dazu Zaehlungen ueber alle Fenster (Raster 1/2, n = 3, 4) und die Pruefung der Deutung 8.5 an Fenstern.
 """
-import sys, time
-sys.path.insert(0, "/home/claude/klausel4/pruefung/theorie")
+import os, sys, time
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from mk import *
 
-out = Out("/home/claude/klausel4/pruefung/theorie/out_p6_fenster_sinne.txt")
+out = Out(os.path.join(os.path.dirname(os.path.abspath(__file__)), "out_p6_fenster_sinne.txt"))
 T0 = time.time()
 
 

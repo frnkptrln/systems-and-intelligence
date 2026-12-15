@@ -7,7 +7,7 @@
 (2) Aus zusammenfassung.csv des Berichts (gelesen, nicht nachgerechnet): Vorzeichen von e - e_u
     ueber alle Klassen bei n = 12, m = 4, eps = 0.01.
 """
-import csv, math, time
+import csv, math, os, time
 import numpy as np
 
 out_lines = []
@@ -92,7 +92,7 @@ for rule in (76, 164, 34, 170, 204):
 out("\n=== P7 (2): Vorzeichen von e - e_u im Bericht (zusammenfassung.csv, n=12, m=4, eps=0.01) ===")
 gt = lt = eq = 0
 rows_gt, rows_lt = [], []
-with open("/home/claude/klausel4/automaten/zusammenfassung.csv") as fh:
+with open(os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "automata", "zusammenfassung.csv")) as fh:
     for row in csv.DictReader(fh):
         if row['n'] == '12' and row['m'] == '4' and abs(float(row['eps']) - 0.01) < 1e-12:
             if row['e'] and row['e_u']:
@@ -106,5 +106,5 @@ with open("/home/claude/klausel4/automaten/zusammenfassung.csv") as fh:
                 else:
                     eq += 1
 out(f"  e > e_u: {gt} Klassen; e < e_u: {lt} Klassen ({', '.join(rows_lt)}); gleich: {eq}")
-with open("/home/claude/klausel4/pruefung/theorie/out_p7_automaten_abgleich.txt", "w") as fh:
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "out_p7_automaten_abgleich.txt"), "w") as fh:
     fh.write("\n".join(out_lines) + "\n")

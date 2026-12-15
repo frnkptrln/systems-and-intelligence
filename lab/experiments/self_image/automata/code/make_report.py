@@ -1,4 +1,4 @@
-"""make_report.py -- schreibt /home/claude/klausel4/automaten/bericht.md aus den CSV-Dateien.
+"""make_report.py -- schreibt lab/experiments/self_image/automata/bericht.md aus den CSV-Dateien.
 Jede Zahl im Text wird hier aus einer CSV-Datei gelesen oder berechnet.
 """
 import os
@@ -6,7 +6,7 @@ import os
 import numpy as np
 import pandas as pd
 
-OUT = '/home/claude/klausel4/automaten'
+OUT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 S = pd.read_csv(os.path.join(OUT, 'zusammenfassung.csv'))
 PF = pd.read_csv(os.path.join(OUT, 'pareto_form.csv'))
 PP = pd.read_csv(os.path.join(OUT, 'pareto_punkte.csv'))
@@ -191,10 +191,10 @@ red_weak = red_neg[red_neg.Red1 >= -1e-3]
 w('# Klausel 4 in elementaren zellulären Automaten: Selbstbild, Weltbild und Eigenanteil')
 w('')
 w('Teilbericht „Automaten" zur vierten Klausel des Entwurfs „Information für S" (S trägt ein Bild eines Ganzen, in dem S vorkommt), '
-  'im Anschluss an die Notiz zum Grenzkriterium (`/home/claude/grenz/notiz/grenzkriterium.md`) und den Automaten-Bericht '
-  '(`/home/claude/grenz/automaten/bericht.md`, mit dessen Korrekturkasten). Stand 15.12.2026. Gerechnet im Container, ein Prozess je Lauf.')
+  'im Anschluss an die Notiz zum Grenzkriterium (`../../../../theory/identity/the-boundary-criterion.md`) und den Automaten-Bericht '
+  '(`../../boundary_criterion/automata/report.md`, mit dessen Korrekturkasten). Stand 15.12.2026. Gerechnet im Container, ein Prozess je Lauf.')
 w('')
-w('Jede Zahl stammt aus einer Datei in `/home/claude/klausel4/automaten/`; unter jeder Tabelle stehen die CSV-Datei und das Skript, '
+w('Jede Zahl stammt aus einer Datei in `./`; unter jeder Tabelle stehen die CSV-Datei und das Skript, '
   'das sie erzeugt hat. Die Skripte liegen in `code/`. Im Fließtext steht das Dezimalkomma, in den Tabellen der Dezimalpunkt wie in den CSV-Dateien. '
   'Alle Informationsgrößen in bit.')
 w('')
@@ -365,7 +365,7 @@ w('')
 # ---------------------------------------------------------------- 3. Teil 1 und 2: Tabelle aller Klassen
 w('## 3. Teile 1 bis 3: alle 88 Klassen bei n = 12')
 w('')
-pi0 = [np.fromfile(f'/home/claude/grenz/automaten/pi_cache/pi_r{r}_n12_e0.01.bin', dtype=np.float64)[0] for r in undef]
+pi0 = [np.fromfile(os.path.join(os.path.dirname(os.path.dirname(OUT)), 'boundary_criterion', 'automata', 'pi_cache', f'pi_r{r}_n12_e0.01.bin'), dtype=np.float64)[0] for r in undef]
 w(f'Tabelle 2 zeigt alle Größen für einen Block aus m = 4 Zellen auf dem Ring mit 12 Zellen bei ε = 0,01. Dieselben Größen für m = 2, 3, '
   f'n = 6 bis 12 und alle drei ε stehen in `zusammenfassung.csv`. e ist bei {len(undef)} Klassen nicht definiert ({", ".join(str(r) for r in undef)}): '
   f'π hat dort {de(min(pi0))} bis {de(max(pi0))} seiner Masse auf dem Nullzustand ((1 − ε)^12 = {de(0.99 ** 12)}), der Rest sind Rauschnachbarn, und der '
@@ -833,9 +833,9 @@ w('## 8. Literatur')
 w('')
 w('- Ay, N., Polani, D. (2008). Information flows in causal networks. Adv. Complex Syst. 11, 17–41. https://doi.org/10.1142/S0219525908001465 '
   '(Begriff übernommen aus der Notiz, nicht neu gelesen; die Lesart der Gewichtung π_B ⊗ π_E stammt aus dem Prüfbericht, Befund 6)')
-w('- Prüfbericht zu diesem Bericht, `/home/claude/klausel4/pruefung/pruefbericht-automaten.md`.')
-w('- Bericht „Wände, Abteile und Rauschen in elementaren zellulären Automaten", `/home/claude/grenz/automaten/bericht.md`, mit Korrekturkasten.')
-w('- Notiz „Das Grenzkriterium", `/home/claude/grenz/notiz/grenzkriterium.md`.')
+w('- Prüfbericht zu diesem Bericht, `../verification/automata.md`.')
+w('- Bericht „Wände, Abteile und Rauschen in elementaren zellulären Automaten", `../../boundary_criterion/automata/report.md`, mit Korrekturkasten.')
+w('- Notiz „Das Grenzkriterium", `../../../../theory/identity/the-boundary-criterion.md`.')
 w('')
 w('## 9. Dateien')
 w('')
@@ -847,7 +847,7 @@ w('- `pi_compute.py`: π für n = 6 bis 11; `sweep.py`: alle Läufe von `selfima
 w('- `checks.py`: Prüfungen; `analysis.py`: Zusammenfassung und Pareto-Fronten; `figure.py`: Abbildung 1; `make_report.py`: dieser Bericht')
 w(f'- nach der Prüfung: `apflow.c` mit `sweep_ap.py` (Gewichtung π_B ⊗ π_E), `knick_m.py` (Knick bis m = 14), `abteile_eps.py` (Abteile bei kleinem ε) {NP("2, 3, 5")}')
 w('')
-w('Daten in `/home/claude/klausel4/automaten/`:')
+w('Daten in `./`:')
 w('- `zusammenfassung.csv`: eine Zeile je Klasse, n, ε, m (5544 Zeilen)')
 w('- `pareto_punkte.csv`, `pareto_form.csv`: Fronten und ihre Form')
 w('- `abteile_k4.csv`: Abteile; `checks.csv`: Prüfungen')
@@ -856,7 +856,7 @@ w('- `profile/profile_ap_n6.csv` bis `profile/profile_ap_n12.csv`: Rec, Self, Wo
   '`abteile_grenzfall.csv`: Abteile bei ε = 10⁻² bis 10⁻⁵')
 w('- `profile/pi_residuals_n*.csv`: Residuen, H(π), min π; `profile/abteile_k4_k.csv`: Abteile je Horizont')
 w('- `pi_cache/`: stationäre Verteilungen für n = 6 bis 11, nach der Prüfung auch für n = 10 und 12 bei ε = 10⁻⁴ und 10⁻⁵ '
-  '(n = 12 sonst aus `/home/claude/grenz/automaten/pi_cache/`)')
+  '(n = 12 sonst aus `../../boundary_criterion/automata/pi_cache/`)')
 w('- `pareto_fronten.png`: Abbildung 1')
 w('')
 w('Claude')

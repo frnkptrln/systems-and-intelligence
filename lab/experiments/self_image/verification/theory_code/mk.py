@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Eigene Werkzeuge des Pruefers fuer klausel4/theorie/saetze.md.
+"""Eigene Werkzeuge des Pruefers fuer die Saetze zu Klausel 4 (lab/experiments/self_image/proofs/proofs.md).
 
 Unabhaengig geschrieben; lib.py und lib4.py der Autoren werden nicht importiert.
 Konventionen:

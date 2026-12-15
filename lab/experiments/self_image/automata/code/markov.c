@@ -1,4 +1,4 @@
-/* markov.c (unveraendert uebernommen aus /home/claude/grenz/automaten/code/markov.c) -- stationaere Verteilung der verrauschten ECA-Kette auf dem Ring (exakt, GTH).
+/* markov.c (unveraendert uebernommen aus lab/experiments/boundary_criterion/automata/code/markov.c) -- stationaere Verteilung der verrauschten ECA-Kette auf dem Ring (exakt, GTH).
  *
  * Kette: X_{t+1} = F(X_t) XOR eta, eta_i ~ Bernoulli(eps) unabhaengig (Kippen nach jedem Schritt).
  * Uebergangsmatrix P = D N mit D deterministisch (x -> F(x)) und N = Kronecker-Produkt von n Kopien

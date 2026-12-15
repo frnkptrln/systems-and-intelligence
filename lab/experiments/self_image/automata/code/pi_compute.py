@@ -1,8 +1,8 @@
 """pi_compute.py -- stationaere Verteilungen pi fuer alle 88 Klassen (Vertreter), eps in {0.001, 0.01, 0.1}.
 
 Gerechnet mit `markov` (GTH-Verfahren auf der Bildkette, unveraendert aus dem Bericht
-/home/claude/grenz/automaten/code/markov.c uebernommen) in /home/claude/klausel4/automaten/pi_cache/.
-Fuer n = 12 werden die Dateien des Berichts gelesen (/home/claude/grenz/automaten/pi_cache/); ihr Residuum
+lab/experiments/boundary_criterion/automata/code/markov.c uebernommen) in lab/experiments/self_image/automata/pi_cache/.
+Fuer n = 12 werden die Dateien des Berichts gelesen (lab/experiments/boundary_criterion/automata/pi_cache/); ihr Residuum
 ||pi P - pi||_1 rechnet selfimage bei jedem Lauf selbst nach. n = 10 wird neu gerechnet und in checks.py mit
 den Dateien des Berichts verglichen.
 
@@ -18,12 +18,12 @@ import pandas as pd
 CODE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.dirname(CODE)
 CACHE = os.path.join(OUT, 'pi_cache')
-OLD = '/home/claude/grenz/automaten/pi_cache'
+OLD = os.path.join(os.path.dirname(os.path.dirname(OUT)), 'boundary_criterion', 'automata', 'pi_cache')
 EPS = [0.001, 0.01, 0.1]
 
 
 def reps():
-    d = pd.read_csv('/home/claude/grenz/automaten/klassen_88.csv')
+    d = pd.read_csv(os.path.join(os.path.dirname(os.path.dirname(OUT)), 'boundary_criterion', 'automata', 'klassen_88.csv'))
     return sorted(int(x) for x in d.Klasse)
 
 

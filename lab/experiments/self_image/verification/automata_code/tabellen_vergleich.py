@@ -1,8 +1,8 @@
 
 """tabellen_vergleich.py -- liest die Markdown-Tabellen des Berichts und vergleicht jede Zelle der Tabellen 2 bis 8
 mit eigenen Werten (zusammenfassung_mine.csv, fronten_mine.csv, profile_mine_n12.csv). Toleranz: halbe letzte Stelle."""
-import re, numpy as np, pandas as pd
-D = '/home/claude/klausel4/pruefung/automaten'
+import os, re, numpy as np, pandas as pd
+D = os.path.dirname(os.path.abspath(__file__))
 
 def split_row(r):
     parts = re.split(r'(?<!\\)\|', r.strip())

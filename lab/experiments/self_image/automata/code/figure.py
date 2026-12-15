@@ -20,7 +20,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from PIL import Image
 
-OUT = "/home/claude/klausel4/automaten"
+OUT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 S = pd.read_csv(os.path.join(OUT, "zusammenfassung.csv"))
 PP = pd.read_csv(os.path.join(OUT, "pareto_punkte.csv"))
 M, EPS = 4, 0.01

@@ -7,11 +7,11 @@
 (3) 6.3(a), Grenze der Lesart: periodische irreduzible Kette, I(X_t; X_0) faellt nicht unter log2(d);
     eine uhrabhaengige Lesung traegt die Phase dauerhaft.
 """
-import sys, random
-sys.path.insert(0, "/home/claude/klausel4/pruefung/theorie")
+import os, sys, random
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from mk import *
 
-out = Out("/home/claude/klausel4/pruefung/theorie/out_p5_gesetz.txt")
+out = Out(os.path.join(os.path.dirname(os.path.abspath(__file__)), "out_p5_gesetz.txt"))
 
 
 def P(s):

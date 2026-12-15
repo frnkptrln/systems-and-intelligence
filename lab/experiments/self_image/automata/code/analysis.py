@@ -1,7 +1,7 @@
 """analysis.py -- Zusammenfassung, Pareto-Fronten und ihre Form.
 
 Eingaben: profile/profile_n*.csv und profile/pi_residuals_n*.csv (sweep.py).
-Ausgaben in /home/claude/klausel4/automaten/:
+Ausgaben in lab/experiments/self_image/automata/:
   zusammenfassung.csv  eine Zeile je Regel, n, eps, m (88 x 7 x 3 x 3 = 5544 Zeilen)
   (nach Pruefung, Nr. 2/3/9: Spalten e_ap, Z_ap, W_ap, k_W_ap unter pi_B x pi_E aus profile/profile_ap_n*.csv;
    Variante 'beobachtet' heisst jetzt 'stationaer', neue Variante 'Ay_Polani')
@@ -32,7 +32,7 @@ import os
 import numpy as np
 import pandas as pd
 
-OUT = '/home/claude/klausel4/automaten'
+OUT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KEY = ['rule', 'n', 'eps', 'm']
 TOL = 1e-9
 

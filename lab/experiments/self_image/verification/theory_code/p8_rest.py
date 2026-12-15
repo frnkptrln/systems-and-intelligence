@@ -6,11 +6,11 @@
     kein Produkt der Randkerne, I(S1;S2).
 (3) 5.5(e): Thermometer mit Produktreferenz, W_k = I(Y_k; E_0 | Y_0) fuer k = 1..3, eps = 1/10.
 """
-import sys
-sys.path.insert(0, "/home/claude/klausel4/pruefung/theorie")
+import os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from mk import *
 
-out = Out("/home/claude/klausel4/pruefung/theorie/out_p8_rest.txt")
+out = Out(os.path.join(os.path.dirname(os.path.abspath(__file__)), "out_p8_rest.txt"))
 states = [(y, e) for y in (0, 1) for e in (0, 1)]
 lY, lE = coord_lab(states, (0,)), coord_lab(states, (1,))
 

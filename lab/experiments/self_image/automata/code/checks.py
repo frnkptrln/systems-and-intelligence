@@ -8,7 +8,7 @@
 (g) pi fuer n = 10: eigene GTH-Rechnung gegen die Dateien des Berichts.
 (h) Einschritt-Groessen unter Gleichverteilung gegen die Fenster-Methode des Berichts (noise_info.block_info).
 (i) Dichte Rechnung mit voller Uebergangsmatrix und Matrixpotenzen (zwei Faelle, beide Referenzen).
-Ausgabe: /home/claude/klausel4/automaten/checks.csv
+Ausgabe: lab/experiments/self_image/automata/checks.csv
 """
 import glob
 import io
@@ -24,10 +24,10 @@ OUT = os.path.dirname(CODE)
 sys.path.insert(0, CODE)
 import pi_compute as pc  # noqa: E402
 
-sys.path.insert(0, '/home/claude/grenz/automaten/code')
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(OUT)), 'boundary_criterion', 'automata', 'code'))
 import noise_info as ni  # noqa: E402  (nur block_info, fmap; schreibt nichts)
 
-REP = '/home/claude/grenz/automaten'
+REP = os.path.join(os.path.dirname(os.path.dirname(OUT)), 'boundary_criterion', 'automata')
 rows = []
 
 

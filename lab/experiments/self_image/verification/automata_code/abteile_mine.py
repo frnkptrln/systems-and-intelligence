@@ -6,12 +6,12 @@ A = Zustaende mit beiden Woertern; O = Zellen ausserhalb von Block und Woertern.
 (2) mit Rauschen (eigenes pi): P(A), I(B;O|A), I(B;E), H(B|A); fuer k=1..24: D_A(k) (groesste Totalvariation bei gleichem b),
     F_A(k) = I(B_{t+k};O_t|B_t) mit X_t gleichverteilt auf A, L_A(k) dasselbe mit pi|A.
 """
-import re, numpy as np, pandas as pd, sys
-D = '/home/claude/klausel4/pruefung/automaten'
+import os, re, numpy as np, pandas as pd, sys
+D = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, D)
 import eca
 
-def words_from_report(path='/home/claude/klausel4/automaten/bericht.md'):
+def words_from_report(path=os.path.join(os.path.dirname(os.path.dirname(D)), 'automata', 'bericht.md')):
     W = {}
     for ln in open(path, encoding='utf-8'):
         m = re.match(r'\| (\d+) \| ([01]+)/(\d+) · ([01]+)/(\d+) \|', ln)

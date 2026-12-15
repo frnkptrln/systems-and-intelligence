@@ -6,8 +6,8 @@ F_u_profile: dasselbe unter Gleichverteilung (kein pi noetig, daher auch fuer n 
 e_u_window: e_u exakt ueber das Fenster aus m+2 Zellen: I(B';X) = H(B') - m h(eps), Z_u = (lam_l+lam_r)(1-h(eps)),
             e_u = 1 - Z_u / I(B';X)  (gilt fuer m >= 2, n >= m+2; geprueft gegen die Profile).
 """
-import numpy as np, sys
-D = '/home/claude/klausel4/pruefung/automaten'
+import numpy as np, os, sys
+D = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, D)
 import eca
 

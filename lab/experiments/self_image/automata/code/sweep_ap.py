@@ -1,7 +1,7 @@
 """sweep_ap.py -- Nachtrag nach Pruefung (Nr. 2 und 3): Profile unter der Gewichtung pi_B x pi_E.
 
 Ruft `apflow` (C) fuer alle 88 Klassen, eps in {0.001, 0.01, 0.1}, m = 2..4, k = 0..24 und schreibt
-/home/claude/klausel4/automaten/profile/profile_ap_n{n}.csv.
+lab/experiments/self_image/automata/profile/profile_ap_n{n}.csv.
 usage: python sweep_ap.py n
 """
 import io

@@ -12,11 +12,11 @@
 (6) Gegenbeispiel zur Lesart von 3.4 ("gutes Zustandsbild => hoher Eigenanteil").
 (7) q -> 1 bei e = 0.
 """
-import sys, time
-sys.path.insert(0, "/home/claude/klausel4/pruefung/theorie")
+import os, sys, time
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from mk import *
 
-out = Out("/home/claude/klausel4/pruefung/theorie/out_p2_vorhersage.txt")
+out = Out(os.path.join(os.path.dirname(os.path.abspath(__file__)), "out_p2_vorhersage.txt"))
 T0 = time.time()
 
 out("=== P2 (1): Saetze 3.1, 3.3, 3.4, 7.1 ===")

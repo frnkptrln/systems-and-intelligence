@@ -10,11 +10,11 @@
 (6) 4.5: verrauschtes Thermometer, Pi_S diskret, H(X_0 | Y_(0:k)).
 (7) 4.3, Deutung "im Fall (i) ist die Korrelation ein Bild fuer E": Beispiel mit beiden Mechanismen.
 """
-import sys, time
-sys.path.insert(0, "/home/claude/klausel4/pruefung/theorie")
+import os, sys, time
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from mk import *
 
-out = Out("/home/claude/klausel4/pruefung/theorie/out_p3_eingriff.txt")
+out = Out(os.path.join(os.path.dirname(os.path.abspath(__file__)), "out_p3_eingriff.txt"))
 T0 = time.time()
 
 

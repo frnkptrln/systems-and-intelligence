@@ -1,13 +1,13 @@
 # -*- coding: utf-8 -*-
 """P2b: Satz 7.2(b) mit hoher Genauigkeit (mpmath, 80 Stellen), weil q dort aus sehr kleinen
 Transinformationen gebildet wird und float-Rechnung bei t <= 1/1000 nicht reicht."""
-import sys
-sys.path.insert(0, "/home/claude/klausel4/pruefung/theorie")
+import os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from mk import *
 import mpmath as mp
 
 mp.mp.dps = 80
-out = Out("/home/claude/klausel4/pruefung/theorie/out_p2b_rand.txt")
+out = Out(os.path.join(os.path.dirname(os.path.abspath(__file__)), "out_p2b_rand.txt"))
 
 
 def Hmp(ps):

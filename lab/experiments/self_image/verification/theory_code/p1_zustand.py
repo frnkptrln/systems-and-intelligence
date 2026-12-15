@@ -10,11 +10,11 @@
     eps(A) = 1 <=> Wegbedingung.
 """
 import os, sys, time, random
-sys.path.insert(0, "/home/claude/klausel4/pruefung/theorie")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from mk import *
 import numpy as np
 
-out = Out("/home/claude/klausel4/pruefung/theorie/out_p1_zustand.txt")
+out = Out(os.path.join(os.path.dirname(os.path.abspath(__file__)), "out_p1_zustand.txt"))
 T0 = time.time()
 
 

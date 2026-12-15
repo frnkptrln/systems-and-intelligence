@@ -6,13 +6,14 @@
 """
 import os, sys, time
 import numpy as np, pandas as pd
-D = '/home/claude/klausel4/pruefung/automaten'
+D = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, D)
 import eca
 EPS = [0.001, 0.01, 0.1]
 
 def their_pi(rule, n, eps):
-    base = '/home/claude/grenz/automaten/pi_cache' if n == 12 else '/home/claude/klausel4/automaten/pi_cache'
+    base = (os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(D))), 'boundary_criterion', 'automata', 'pi_cache')
+            if n == 12 else os.path.join(os.path.dirname(os.path.dirname(D)), 'automata', 'pi_cache'))
     f = f'{base}/pi_r{rule}_n{n}_e{eps:.6g}.bin'
     return np.fromfile(f, dtype=np.float64) if os.path.exists(f) else None
 

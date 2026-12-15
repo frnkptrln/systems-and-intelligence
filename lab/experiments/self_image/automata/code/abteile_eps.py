@@ -5,7 +5,7 @@ Fuer die 39 Wandklassen, n = 10 und 12, m = 2..4 (wie abteile_k4.py) werden pi b
 Konfiguration der Verlauf von I(B;O|A), max F, max D und P(A) in eps.
 usage: python abteile_eps.py pi      (nur pi rechnen)
        python abteile_eps.py run     (abteil laufen lassen und auswerten)
-Ausgabe: /home/claude/klausel4/automaten/abteile_grenzfall.csv
+Ausgabe: lab/experiments/self_image/automata/abteile_grenzfall.csv
 """
 import os
 import sys

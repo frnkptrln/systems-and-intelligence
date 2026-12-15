@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Werkzeuge fuer die Pruefskripte zu ../saetze.md (Klausel 4, Selbstbild).
 
-Baut auf lib.py auf; lib.py ist eine unveraenderte Kopie von grenz/theorie/pruefung/lib.py
+Baut auf lib.py auf; lib.py ist eine unveraenderte Kopie von lab/experiments/boundary_criterion/proofs/checks/lib.py
 (SHA-256 02601f57...). Konventionen wie dort:
 - Zustaende 0..n-1, K[x][y] = P(X_{t+1}=y | X_t=x), Wahrscheinlichkeiten exakt als Brueche.
 - Entropien in bit mit mpmath (50 Stellen); Nulltests und Funktionstests exakt,

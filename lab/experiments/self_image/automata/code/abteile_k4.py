@@ -11,8 +11,8 @@ O = Zellen ausserhalb von B und den Woertern.
 
 Aufruf von `abteil` (C) mit eps = 0 (deterministische Pruefung bis Kdet = 2^n Schritte) und mit
 eps in {0.001, 0.01, 0.1} (stationaeres pi aus pi_cache bzw. dem Bericht fuer n = 12).
-Ausgabe: /home/claude/klausel4/automaten/abteile_k4.csv (eine Zeile je Regel, n, m, eps),
-         /home/claude/klausel4/automaten/profile/abteile_k4_k.csv (je Horizont k).
+Ausgabe: lab/experiments/self_image/automata/abteile_k4.csv (eine Zeile je Regel, n, m, eps),
+         lab/experiments/self_image/automata/profile/abteile_k4_k.csv (je Horizont k).
 """
 import io
 import os
@@ -33,7 +33,7 @@ KCOLS = ['tag', 'rule', 'n', 'm', 'eps', 'k', 'D_A', 'F_A', 'L_A']
 
 
 def wall_words():
-    d = pd.read_csv('/home/claude/grenz/automaten/prove_m6_T8_reps.csv', dtype={'word': str, 'col_seq': str})
+    d = pd.read_csv(os.path.join(os.path.dirname(os.path.dirname(OUT)), 'boundary_criterion', 'automata', 'prove_m6_T8_reps.csv'), dtype={'word': str, 'col_seq': str})
     p = d[d.proof != '-']
     out = {}
     for r in sorted(p.rule.unique()):

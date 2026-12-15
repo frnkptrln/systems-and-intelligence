@@ -5,7 +5,7 @@ deshalb nicht von n ab (n >= m + 2). Es gilt
     I_u(B';X) = H(B') - m h(eps),   Z_u = (lam_l + lam_r)(1 - h(eps)),   e_u = 1 - Z_u / I_u(B';X).
 H(B') wird exakt berechnet: Verteilung des rauschfreien Bildes z = F(W)_B ueber alle 2^(m+2) Fenster, dann das
 Rauschen als Kronecker-Produkt. Kontrolle: fuer m = 2..4 gegen die Ringrechnung bei n = 12 (zusammenfassung.csv).
-Ausgabe: /home/claude/klausel4/automaten/knick_m.csv (alle Klassen) und knick_m_front.csv (Knick je m und eps).
+Ausgabe: lab/experiments/self_image/automata/knick_m.csv (alle Klassen) und knick_m_front.csv (Knick je m und eps).
 """
 import os
 import sys

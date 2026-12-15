@@ -1,8 +1,8 @@
 """sweep.py -- Teile 1 bis 4: alle 88 Klassen, Bloecke m = 2..4, eps in {0.001, 0.01, 0.1}, Horizont k = 0..K.
 
 Ruft `selfimage` (C) fuer jede Regel und jedes eps auf und sammelt die Profile in
-/home/claude/klausel4/automaten/profile/profile_n{n}.csv, die Residuen von pi in
-/home/claude/klausel4/automaten/profile/pi_residuals_n{n}.csv.
+lab/experiments/self_image/automata/profile/profile_n{n}.csv, die Residuen von pi in
+lab/experiments/self_image/automata/profile/pi_residuals_n{n}.csv.
 
 usage: python sweep.py n [K]
 """

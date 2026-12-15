@@ -11,12 +11,12 @@
     (b) frische Eingriffe ueber zwei eigene Schritte, (d) verlustfrei <=> Traeger disjunkt.
 (4) ECA-Verschiebung (Regel 170) mit Block m unter gleichverteiltem Eingriff: geschlossene Form.
 """
-import sys, time
-sys.path.insert(0, "/home/claude/klausel4/pruefung/theorie")
+import os, sys, time
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from mk import *
 import numpy as np
 
-out = Out("/home/claude/klausel4/pruefung/theorie/out_p4_zielkonflikt.txt")
+out = Out(os.path.join(os.path.dirname(os.path.abspath(__file__)), "out_p4_zielkonflikt.txt"))
 T0 = time.time()
 KMAX = 4
 
