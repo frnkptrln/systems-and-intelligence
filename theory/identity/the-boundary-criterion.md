@@ -33,7 +33,7 @@ Together, clauses 1 and 3 yield a definition. Two world states that S does not d
 
 This partition is known as the "causal partition" of Chalupka, Eberhardt and Perona (2016), with the future of S together with its present state as the effect variable. For a factor, it is probabilistic trace equivalence; this "trace" is a different notion from Hoffman's trace.
 
-Clause 2 becomes a degree, the self-share. It is defined under the stationary measure if I(Yₜ₊₁; Xₜ) > 0; Y is the state of the part, X the world state:
+Clause 2 becomes a degree, the self-share. It is defined under the stationary measure if I(Yₜ₊₁; Xₜ) > 0, and there it measures how well the part predicts its own future from itself (see the addendum). Y is the state of the part, X the world state:
 
 $$
 e(S) \;=\; \frac{I(Y_{t+1};\,Y_t)}{I(Y_{t+1};\,X_t)} \;=\; 1-\frac{I(Y_{t+1};\,X_t\mid Y_t)}{I(Y_{t+1};\,X_t)}
@@ -149,7 +149,7 @@ For the boundary criterion, this means: in automata, sealed perspectives are com
 
 **The exact boundary is purely dynamical as well.** For a given S, lumpability, a single door, no-signaling and walls decide whether it is sealed. This requires no postulate.
 
-**But exactly sealed perspectives receive no information about the rest.** If that is what perceiving means, they perceive nothing. In deterministic worlds, they run into a loop after at most |Σ| steps, a loop determined by their own initial state alone. A perspective that perceives has a permeable boundary. Its self-dependence is a matter of degree, and in the finite case the structure of clauses 1 and 3 fixes no threshold for it. A maximum criterion usually chooses uniquely, but by a stipulated rule.
+**But exactly sealed perspectives receive no information about the rest.** If that is what perceiving means, they perceive nothing. In deterministic worlds, they run into a loop after at most |Σ| steps, a loop determined by their own initial state alone. A perspective that perceives has a permeable boundary. Its self-dependence is a matter of degree, under π one of predictability from itself (see the addendum), and in the finite case the structure of clauses 1 and 3 fixes no threshold for it. A maximum criterion usually chooses uniquely, but by a stipulated rule.
 
 **The boundary rule is open, for both sides.** Within this framework, the dynamics leaves it open. A consciousness-based theory can fill it by a stipulation, as a threshold or as exclusion by the maximum, like IIT. An information-based theory can do the same, for example like Krakauer et al. (2020): enlarge the system until autonomy no longer increases. What the consciousness side posits beyond this is experience. Whether the two approaches differ formally elsewhere, for instance in clause 4 or beyond Markov dynamics, is open.
 
@@ -161,7 +161,7 @@ For the boundary criterion, this means: in automata, sealed perspectives are com
 
 - Clause 4, Self-image, is not addressed.
 - In infinite systems, for example automata on all of ℤ with noise, genuine transitions are possible. Theorem 9 holds only in the finite case.
-- The reference distribution of the environment in e(A) is stipulated. The equivalence with sealing does not depend on it; the numerical values do.
+- The reference for the environment is stipulated: independent of the window in e(A), and π for the self-share of factors (see the addendum). The equivalence with sealing does not depend on it; the numerical values do.
 - Coarse-graining without the Markov property, Barandes's route to quantum structure, is not investigated.
 - Whether Theorem 6 is known in general form was not specifically researched.
 - That the wall-free rules have no wall for words beyond length 20 either rests on the literature, whose proof of this is only sketched.
@@ -171,6 +171,16 @@ For the boundary criterion, this means: in automata, sealed perspectives are com
 [A verifier](../../lab/experiments/boundary_criterion/verification/theory.md) who had no part in writing it read every proof and recomputed every number in this note with their own code; all numbers matched. The verifier found two errors: in the first version, Theorem 7 held only for two parts, and the equality case in Theorem 4 was described too weakly. In addition, there was a missing condition (Theorem 6 holds for a fixed start), an outdated statement (the smallest example for Theorem 1 has five states, not six) and several overreaches in the closing section. Everything has been corrected, here and in the [proof appendix](../../lab/experiments/boundary_criterion/proofs/proofs.md).
 
 [A second verifier](../../lab/experiments/boundary_criterion/verification/automata.md) recomputed the [automata part](../../lab/experiments/boundary_criterion/automata/report.md) with their own programs. The recomputation confirmed all 39 shortest wall words together with their minimality, the refutation up to length 12 in all wall-free classes, the classification following Schüle and Stoop, the cycle counts of rule 73 for compartments of up to 20 cells, the deafness on 720 further compartments and the noise values on ten cells. The second verifier corrected three things. In the draft, rule 37 was considered open; the verifier refuted all words up to length 20 and found the traveling wave. The sizes and periods of the rule-73 compartments were sample values; with other seeds, the verifier found compartments of up to 85 cells and periods of up to 582,980. And the statement on the leak under noise held only for the median.
+
+## Addendum of 16 December 2026: what the self-share measures
+
+The work on clause 4 produced a finding that concerns this note without changing any of its theorems. A thermometer in a slow world copies its environment at every step. Every sealed kernel differs from it by at least ½ in total variation in at least one row, and this bound is sharp. Under π the thermometer nevertheless has the self-share e(S) = 1 − h(ε), which tends to 1 as ε → 0.
+
+Under π, then, e measures how well S's state predicts its own future, not how strongly that future depends on it. "Clause 2 becomes a degree" is to be read in this sense. Whoever grounds clause 2 in the thermometer, as the draft of 11 December does, needs a reference that sets the environment independently of the part. With such a product reference the thermometer has self-share 0. Which reference clause 2 should carry is a decision. For windows the note already uses an independent reference; for factors it does not.
+
+Theorem 1, Theorem 8 and the structural part of Theorem 9 are unaffected. The exact boundary depends on no reference: sealed means e = 1, under π as with the product reference. Theorem 9 becomes sharper if anything, since a self-share close to 1 does not mean that the kernel is close to a sealed one. The numerical values of Theorem 9, however, depend on π. In the coupling example little changes: at c = 1, e = 0.7834 under π and 0.7519 with the product reference. The statistics on the maximum criterion have not been recomputed with any other reference.
+
+In substance this is known. Under π the self-share is informational closure in the sense of Bertschinger et al. (2008), and according to Krakauer et al. (2020) closure does not require causal independence. An independent verifier recomputed the example, the bound ½, and the coincidence of the two versions of e = 1.
 
 ## Sources
 
