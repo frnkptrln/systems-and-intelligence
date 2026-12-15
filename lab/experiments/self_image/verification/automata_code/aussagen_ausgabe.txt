@@ -1,0 +1,60 @@
+[K2a] max |Z - (1-e) I(B';X)| ueber 5152 Faelle mit definiertem e: 1.0e-13
+[K2b] max |Z_u - (lam_l+lam_r)(1-h(eps))| ueber alle 5544 Faelle (m=2..4, n=6..12, 3 eps): 1.6e-15
+[K2c] m=4, eps=0.001: e_u ohne 51/204 von 0.5000 bis 0.8644 (Regeln [np.int64(35), np.int64(140)]); Spannweite ueber n je Regel max 2.4e-14
+[K2c] m=4, eps=0.01: e_u ohne 51/204 von 0.5000 bis 0.8645 (Regeln [np.int64(35), np.int64(140)]); Spannweite ueber n je Regel max 3.9e-14
+[K2c] m=4, eps=0.1: e_u ohne 51/204 von 0.5000 bis 0.8658 (Regeln [np.int64(35), np.int64(140)]); Spannweite ueber n je Regel max 3.6e-14
+[K2d] n=12,m=4,eps=0.01: Regel 76 e=0.992 e_u=0.858; Regel 164 e=0.953 e_u=0.597
+[K2e] kleinster positiver Z_u bei eps=0.01: 0.4596; positive Werte (lam_l+lam_r) kommen vor als: [np.float64(0.0), np.float64(0.5), np.float64(1.0), np.float64(1.5), np.float64(2.0)]
+[K2f] n=12,m=4,eps=0.01: e undefiniert bei [0, 8, 32, 40, 128, 136, 160, 168]; e_u dort 0.674..0.830; pi(0) dort 0.8842..0.8864; (1-eps)^12 = 0.8864
+[K3a] n=12,m=4,eps=0.01: I(B;E) min -6.74e-16 (Regeln < 1e-9: [0, 8, 15, 51, 128, 170, 204]), max 2.980 ([105, 150]); Regeln 23/77/178/232: [1.033, 1.033, 1.033, 1.033]
+[K3b] sterbende Klassen n=12,m=4,eps=0.01: max I(B;E) = 2.0e-07
+[K3c] Regeln mit W_u < 1e-9 in allen 5544 Faellen (n, m, eps): [0, 51, 204]; kleinstes W_u der uebrigen (ueber alle Faelle): 0.266
+[K3d] Regel 35, n=12, m=4, eps=0.001: Z_u=0.494, W_u=2.815 bei k=10; Regel 3: W_u=2.872 bei k=10; Regel 15: Z_u=0.989
+[K3e] Regel 170, n=12, m=4: max |F_k - k(1-h(eps_k))|, k=1..4: 1.6e-15; F_4(eps=0.001)=3.850
+[K3f] Regel 232, eps=0.001: F_k min 0.888 (k=24), max 1.053 (k=2); nach dem Maximum monoton fallend: True
+[K3f] Regel 164, eps=0.001: F_k min 1.016 (k=24), max 2.100 (k=2); nach dem Maximum monoton fallend: True
+[K3g] eps=0.001: k des Maximums von F_k bei 30/90/110: [4, 2, 6]
+[K3g] eps=0.01: k des Maximums von F_k bei 30/90/110: [3, 2, 4]
+[K4a] max (max_k sigma_k - sigma_1) ueber alle 5544 Faelle: 2.6e-12
+[K4b] n=12,m=4,eps=0.01: sigma_1 min -5.12e-15 (Regel 0), max 0.4523 (Regel 14); 4(1-h(0.01))/12 = 0.3064; Regeln mit diesem Wert: [15, 51, 170, 204]
+[K4c] Weltanteil n=12,m=4,eps=0.01: max 0.417 (Regel 90)
+[K4d] Weltanteil ueber alle n, eps bei m=2: max 1.000 (Regel 150, n=9, eps=0.1, Bild_1=0.061); Faelle mit Weltanteil > 0.42: 751 von 1706
+[K4d] Weltanteil ueber alle n, eps bei m=3: max 0.662 (Regel 105, n=7, eps=0.001, Bild_1=2.926); Faelle mit Weltanteil > 0.42: 131 von 1715
+[K4d] Weltanteil ueber alle n, eps bei m=4: max 0.496 (Regel 105, n=7, eps=0.001, Bild_1=3.924); Faelle mit Weltanteil > 0.42: 29 von 1722
+[K4e] Regel 90, n=6, m=4, eps=0.001: sigma_1=0.9687, Schranke=0.9831, H(pi)=4.059, Red1=1.895, Bild1=3.932
+[K4f] Selbstbild unter u: argmax != 1 in 7 Faellen: [(72, 2, 0.001), (104, 2, 0.001), (162, 2, 0.001)]; groesster Gewinn 0.031; n-Werte: [np.int64(6), np.int64(7), np.int64(8), np.int64(11), np.int64(12)]
+[K4g] Red1 bei 232 (n=12,m=4,eps=0.01) = 0.982 von Bild1 = 1.475 (67%)
+[K4h] Red1 < 0 bei 18 Klassen, Red1 < -1e-9 bei 14 Klassen: [8, 26, 30, 32, 40, 45, 72, 104, 106, 128, 136, 154, 160, 168]; Minimum -0.419 (Regel 154)
+[K4i] Regel 170: PredWorld k=4 3.053, PredSelf k=4..8 max 2.4e-16
+[K4j] sterbende Klassen: max sigma_1 bei n=12,m=4,eps=0.01: 0.0039; ueber alle n,m,eps: 0.094
+[K5a] n=12,m=4: 232 eps=0.01 e=0.959, C=1.033; 105/150 eps=0.001 e=0.939, C=3.886
+[K5b] m=2, eps=0.001: Knick e_u=0.738 bei [35, 140] (W_u: [np.float64(1.748), np.float64(0.611)]); darueber nur [51, 204]
+[K5b] m=2, eps=0.01: Knick e_u=0.737 bei [35, 140] (W_u: [np.float64(1.175), np.float64(0.533)]); darueber nur [51, 204]
+[K5b] m=2, eps=0.1: Knick e_u=0.735 bei [35, 140] (W_u: [np.float64(0.294), np.float64(0.266)]); darueber nur [51, 204]
+[K5b] m=3, eps=0.001: Knick e_u=0.822 bei [35, 140] (W_u: [np.float64(2.32), np.float64(0.649)]); darueber nur [51, 204]
+[K5b] m=3, eps=0.01: Knick e_u=0.822 bei [35, 140] (W_u: [np.float64(1.42), np.float64(0.566)]); darueber nur [51, 204]
+[K5b] m=3, eps=0.1: Knick e_u=0.822 bei [35, 140] (W_u: [np.float64(0.299), np.float64(0.266)]); darueber nur [51, 204]
+[K5b] m=4, eps=0.001: Knick e_u=0.864 bei [35, 140] (W_u: [np.float64(2.815), np.float64(0.66)]); darueber nur [51, 204]
+[K5b] m=4, eps=0.01: Knick e_u=0.865 bei [35, 140] (W_u: [np.float64(1.535), np.float64(0.566)]); darueber nur [51, 204]
+[K5b] m=4, eps=0.1: Knick e_u=0.866 bei [35, 140] (W_u: [np.float64(0.3), np.float64(0.266)]); darueber nur [51, 204]
+[K5c] m=2, eps=0.001: m(1-h(eps_m))=1.958; Front: 51/204(1.000; 0.000) 35(0.738; 1.748) 15/170(0.500; 1.958) 90/105/150(0.000; 1.977)
+[K5c] m=2, eps=0.01: m(1-h(eps_m))=1.719; Front: 51/204(1.000; -0.000) 35(0.737; 1.175) 3(0.674; 1.185) 15/170(0.500; 1.719) 90/105/150(0.000; 1.838)
+[K5c] m=2, eps=0.1: m(1-h(eps_m))=0.640; Front: 51/204(1.000; 0.000) 35(0.735; 0.294) 34(0.667; 0.327) 15/170(0.500; 0.640) 30/45/106/154(0.250; 0.797) 90/105/150(0.000; 1.062)
+[K5c] m=3, eps=0.001: m(1-h(eps_m))=2.912; Front: 51/204(1.000; 0.000) 35(0.822; 2.320) 15/170(0.667; 2.912) 90(0.333; 2.918)
+[K5c] m=3, eps=0.01: m(1-h(eps_m))=2.426; Front: 51/204(1.000; 0.000) 35(0.822; 1.420) 3(0.777; 1.516) 34(0.771; 1.608) 15/170(0.667; 2.426) 90(0.333; 2.453)
+[K5c] m=3, eps=0.1: m(1-h(eps_m))=0.595; Front: 51/204(1.000; 0.000) 35(0.822; 0.299) 34(0.775; 0.331) 15/170(0.667; 0.640) 30/45/106/154(0.500; 0.797) 90/105/150(0.333; 1.062)
+[K5c] m=4, eps=0.001: m(1-h(eps_m))=3.850; Front: 51/204(1.000; 0.000) 35(0.864; 2.815) 3(0.830; 2.872) 15/170(0.750; 3.850) 90(0.500; 3.894)
+[K5c] m=4, eps=0.01: m(1-h(eps_m))=3.053; Front: 51/204(1.000; -0.000) 35(0.865; 1.535) 3(0.830; 1.769) 34(0.826; 1.977) 15/170(0.750; 3.053) 90(0.500; 3.288)
+[K5c] m=4, eps=0.1: m(1-h(eps_m))=0.499; Front: 51/204(1.000; 0.000) 35(0.866; 0.300) 34(0.830; 0.331) 15/170(0.750; 0.640) 30/45/106/154(0.625; 0.797) 90/105/150(0.500; 1.062)
+[K5d] Eingriff: Schwankung der Flaeche ueber n >= 2m, groesste: 0.021 bei m=3, eps=0.001
+[K5e] Knick (groesstes e_u mit W_u > 0.01) ueber n = 6..12: groesste Spannweite 5.1e-14
+[K5d] beobachtet: Schwankung der Flaeche ueber n >= 2m, groesste: 0.371 bei m=4, eps=0.001
+[K5d] Eingriff (π): Schwankung der Flaeche ueber n >= 2m, groesste: 0.048 bei m=2, eps=0.001
+[K5d] gemischt: Schwankung der Flaeche ueber n >= 2m, groesste: 0.077 bei m=2, eps=0.01
+[K5f] beobachtet m=4 eps=0.01: Flaeche n=6..12 {6: 0.409, 7: 0.342, 8: 0.429, 9: 0.399, 10: 0.38, 11: 0.378, 12: 0.62}; n>=8: 0.378..0.620
+[K5g] Regel 150, m=4, eps=0.01: I(B;E) {6: 1.718, 7: 0.0, 8: 0.0, 9: 1.443, 10: 0.0, 11: 0.0, 12: 2.98}; Bildgroesse {6: 16, 7: 128, 8: 256, 9: 128, 10: 1024, 11: 2048, 12: 1024} (2^n: [64, 128, 256, 512, 1024, 2048, 4096])
+[K5h] eps=0.001: W_u der Regel 35 bei n=12, m=2,3,4: [np.float64(1.748), np.float64(2.32), np.float64(2.815)]; e_u: [np.float64(0.738), np.float64(0.822), np.float64(0.864)]
+[K5h] eps=0.01: W_u der Regel 35 bei n=12, m=2,3,4: [np.float64(1.175), np.float64(1.42), np.float64(1.535)]; e_u: [np.float64(0.737), np.float64(0.822), np.float64(0.865)]
+[K5i] eps=0.001, m=4: W_u (k) der Regel 35 ueber n=8..12: [(np.float64(2.582), 8), (np.float64(2.725), 10), (np.float64(2.899), 12), (np.float64(2.876), 10), (np.float64(2.815), 10)]; Regel 3: [(np.float64(2.646), 8), (np.float64(2.782), 8), (np.float64(2.872), 10), (np.float64(2.872), 10), (np.float64(2.872), 10)]
+[K5i] eps=0.01, m=4: W_u (k) der Regel 35 ueber n=8..12: [(np.float64(1.517), 6), (np.float64(1.509), 8), (np.float64(1.577), 8), (np.float64(1.572), 8), (np.float64(1.535), 8)]; Regel 3: [(np.float64(1.687), 8), (np.float64(1.769), 8), (np.float64(1.769), 8), (np.float64(1.769), 8), (np.float64(1.769), 8)]
+[K5j] Regel 232, n=12, eps=0.01: pi(alle 0)+pi(alle 1) = 0.733; Abstand <= 1: 0.824; <= 2: 0.857

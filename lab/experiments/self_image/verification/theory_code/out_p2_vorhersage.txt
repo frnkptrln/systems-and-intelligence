@@ -1,0 +1,43 @@
+=== P2 (1): Saetze 3.1, 3.3, 3.4, 7.1 ===
+n=3, Raster 1/2: {'kernels': 65, 'pairs': 195, 'rows_const': 21, 'viol_31': 0, 'viol_31_closed': 0, 'viol_markov': 0, 'viol_LZR': 0, 'viol_chain': 0, 'eqL': 99, 'viol_eqL': 0, 'eqR': 66, 'viol_eqR': 0, 'viol_ebound': 0, 'q0': 0, 'viol_q0': 0, 'viol_q0own': 0, 'viol_q1e1': 0, 'q_undef': 0, 'eq_rows_kernels': 21, 'perm_kernels': 2, 'perm_rc': 0}; 0.1 s
+n=4, Raster 1/2: {'kernels': 2325, 'pairs': 30225, 'rows_const': 861, 'viol_31': 0, 'viol_31_closed': 0, 'viol_markov': 0, 'viol_LZR': 0, 'viol_chain': 0, 'eqL': 11253, 'viol_eqL': 0, 'eqR': 8268, 'viol_eqR': 0, 'viol_ebound': 0, 'q0': 102, 'viol_q0': 0, 'viol_q0own': 0, 'viol_q1e1': 0, 'q_undef': 0, 'eq_rows_kernels': 795, 'perm_kernels': 6, 'perm_rc': 0}; 21.8 s
+n=3, Raster 1/4: {'kernels': 2072, 'pairs': 6216, 'rows_const': 324, 'viol_31': 0, 'viol_31_closed': 0, 'viol_markov': 0, 'viol_LZR': 0, 'viol_chain': 0, 'eqL': 1656, 'viol_eqL': 0, 'eqR': 492, 'viol_eqR': 0, 'viol_ebound': 0, 'q0': 45, 'viol_q0': 0, 'viol_q0own': 0, 'viol_q1e1': 0, 'q_undef': 9, 'eq_rows_kernels': 318, 'perm_kernels': 2, 'perm_rc': 0}; 4.2 s
+
+=== P2 (2): 7.1(d) Monotonie von q unter Verfeinerung (alle Partitionen, Raster 1/2) ===
+n=3: {'kernels': 65, 'nested': 7, 'checks': 455, 'viol': 0}
+n=4: {'kernels': 2325, 'nested': 45, 'checks': 104625, 'viol': 0}
+
+=== P2 (3): 3.3(c), {0,1}^2 mit S = y, Raster 1/2 ===
+{'kernels': 2325, 'env_lossless': 250, 'open_': 226, 'closed_': 24}
+
+=== P2 (4): 7.2(b), K_t = (1-t) U + t M auf {0,1}^2, S = y ===
+  M1 (y,y): t=1/10: q=1; t=1/100: q=1; t=1/1000: q=1; t=1/10000: q=0.99999997
+  M2 (e,e): t=1/10: q=0.0099450199; t=1/100: q=9.9993462e-05; t=1/1000: q=9.9987146e-07; t=1/10000: q=0
+  M3: t=1/10: q=0.5478612; t=1/100: q=0.50497541; t=1/1000: q=0.50049975; t=1/10000: q=0.50004996
+
+=== P2 (5): Beispiele ===
+  Thermometer eps=1/4 (1-h=0.188722): abgeschottet=False, Zeilen auf Fasern konstant=False; e=0.188722, e_perp=0, q=0.188722, H(X|Y)=0.811278, Z=0.811278, L=0.811278, R=4.44089e-16, I(Y1;X0)=1, I(X1;X0)=1
+  Thermometer eps=1/10 (1-h=0.531004): abgeschottet=False, Zeilen auf Fasern konstant=False; e=0.531004, e_perp=0, q=0.531004, H(X|Y)=0.468996, Z=0.468996, L=0.468996, R=2.22045e-16, I(Y1;X0)=1, I(X1;X0)=1
+  Thermometer eps=1/100 (1-h=0.919207): abgeschottet=False, Zeilen auf Fasern konstant=False; e=0.919207, e_perp=0, q=0.919207, H(X|Y)=0.0807931, Z=0.0807931, L=0.0807931, R=0, I(Y1;X0)=1, I(X1;X0)=1
+  Thermometer eps=1/1000 (1-h=0.988592): abgeschottet=False, Zeilen auf Fasern konstant=False; e=0.988592, e_perp=0, q=0.988592, H(X|Y)=0.0114078, Z=0.0114078, L=0.0114078, R=2.22045e-16, I(Y1;X0)=1, I(X1;X0)=1
+  verrauschter Tausch p=1/10: abgeschottet=False, Zeilen auf Fasern konstant=False; e=0, e_perp=0, q=0.5, H(X|Y)=1, Z=0.531004, L=0.531004, R=0, I(Y1;X0)=0.531004, I(X1;X0)=1.06201
+  zwei autonome Teile 1/4, 1/100: abgeschottet=True, Zeilen auf Fasern konstant=False; e=1, e_perp=1, q=0.170338, H(X|Y)=1, Z=0, L=0.919207, R=0.919207, I(Y1;X0)=0.188722, I(X1;X0)=1.10793
+     Formel q = 0.17033756
+  Autor-Welt y'=y+Bern(1/4), e'=y: abgeschottet=True, Zeilen auf Fasern konstant=True; e=1, e_perp=1, q=1, H(X|Y)=0.811278, Z=0, L=0, R=4.44089e-16, I(Y1;X0)=0.188722, I(X1;X0)=1
+     H(Y_(t-1)|E_t) = 0; h(1/4) = 0.81127812
+
+=== P2 (6): Gegenbeispiel zur Lesart von 3.4: gutes Zustandsbild bei e = 0 ===
+  Kern: N = y xor e; c ~ Bern(1/2 + delta (2N-1)), n ~ Bern(eta) frisch; (y', e') = (c, c xor n)
+  eta=1/10: abgeschottet=False, Zeilen auf Fasern konstant=False; e=0, e_perp=0.154937, q=0, H(X|Y)=0.468996, Z=0.211081, L=0.211081, R=-4.44089e-16, I(Y1;X0)=0.211081, I(X1;X0)=0.211081
+     h(eta) = 0.468996; Schranke 3.4: 1 - H(X|Y)/I(Y1;X0) = -1.22187; e = 0
+  eta=1/100: abgeschottet=False, Zeilen auf Fasern konstant=False; e=4.46624e-15, e_perp=0.331973, q=8.93247e-15, H(X|Y)=0.0807931, Z=0.0248581, L=0.0248581, R=-1.11022e-16, I(Y1;X0)=0.0248581, I(X1;X0)=0.0248581
+     h(eta) = 0.0807931; Schranke 3.4: 1 - H(X|Y)/I(Y1;X0) = -2.25017; e = 4.46624e-15
+  eta=1/1000: abgeschottet=False, Zeilen auf Fasern konstant=False; e=0, e_perp=0.361818, q=4.38681e-14, H(X|Y)=0.0114078, Z=0.00253082, L=0.00253082, R=-1.11022e-16, I(Y1;X0)=0.00253082, I(X1;X0)=0.00253082
+     h(eta) = 0.0114078; Schranke 3.4: 1 - H(X|Y)/I(Y1;X0) = -3.50753; e = 0
+
+=== P2 (7): q -> 1 bei e = 0 (E kopiert Y, Y' haengt schwach von E ab) ===
+  delta=1/4: abgeschottet=False, Zeilen auf Fasern konstant=False; e=0, e_perp=0, q=0.84124, H(X|Y)=1, Z=0.188722, L=0.188722, R=-4.44089e-16, I(Y1;X0)=0.188722, I(X1;X0)=1.18872
+  delta=1/20: abgeschottet=False, Zeilen auf Fasern konstant=False; e=0, e_perp=0, q=0.992826, H(X|Y)=1, Z=0.00722555, L=0.00722555, R=0, I(Y1;X0)=0.00722555, I(X1;X0)=1.00723
+  delta=1/100: abgeschottet=False, Zeilen auf Fasern konstant=False; e=0, e_perp=0, q=0.999712, H(X|Y)=1, Z=0.000288558, L=0.000288558, R=0, I(Y1;X0)=0.000288558, I(X1;X0)=1.00029
+
+Gesamtlaufzeit 28.6 s
