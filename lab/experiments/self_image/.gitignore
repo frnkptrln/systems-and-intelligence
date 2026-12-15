@@ -1,0 +1,15 @@
+automata/pi_cache/
+automata/profile/profile_n*.csv
+automata/profile/profile_ap_n*.csv
+automata/profile/abteile_k4_k.csv
+automata/code/markov
+automata/code/selfimage
+automata/code/abteil
+automata/code/apflow
+verification/automata_code/pi_mine/
+verification/automata_code/pi_gth/
+verification/automata_code/pi_mine_n*.csv
+verification/automata_code/profile_mine_n*.csv
+verification/automata_code/gth_pi
+verification/automata_code/zusammenfassung_mine.csv
+verification/automata_code/abteile_mine_k.csv

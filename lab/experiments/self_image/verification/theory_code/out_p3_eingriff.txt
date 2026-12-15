@@ -1,0 +1,44 @@
+=== P3 (1): Satz 4.1 ===
+n=4, Raster 1/2: {'pairs': 30225, 'closed': 2457, 'viol': 0}; 4.8 s
+n=3, Raster 1/4: {'pairs': 6216, 'closed': 1020, 'viol': 0}; 1.2 s
+
+=== P3 (2): Saetze 4.3 und 4.4(d) auf {0,1}^2, beide Rollen ===
+Raster 1/2: {'kernels': 2325, 'cases': 4650, 'S_closed': 530, 'corr': 276, 'corr_E_open': 268, 'corr_E_closed_nonprod': 8, 'corr_E_closed_prod': 0, 'both': 0, 'e_def': 4390, 'eperp_def': 4390, 'viol_e1': 0, 'viol_ep1': 0, 'viol_def': 0, 'ep_gt': 1468, 'ep_lt': 1928, 'ep_eq': 994}; groesste |e - e_perp| = 0.340375; 1.6 s
+Raster 1/3: {'kernels': 74134, 'cases': 148268, 'S_closed': 9860, 'corr': 7716, 'corr_E_open': 7364, 'corr_E_closed_nonprod': 352, 'corr_E_closed_prod': 0, 'both': 0, 'e_def': 144852, 'eperp_def': 144852, 'viol_e1': 0, 'viol_ep1': 0, 'viol_def': 0, 'ep_gt': 55576, 'ep_lt': 74516, 'ep_eq': 14760}; groesste |e - e_perp| = 0.573672; 36.5 s
+
+=== P3 (3): Zwei-Bit-Beispiel der Literaturpruefung ===
+  mit W. a: beide Bits = dieselbe frische Muenze; mit W. b: zwei unabhaengige Muenzen; sonst bleiben beide
+  a=1/4, b=1/4: irreduzibel=True, S abgeschottet=True, E abgeschottet=True, Produkt der Randkerne=False; P(Y=E)=3/4 (Formel 3/4); I(Y;E)=0.188722; I(Y';E)=0.045566; nC=I(Y';E|Y)=0; e=1
+  a=1/3, b=1/6: irreduzibel=True, S abgeschottet=True, E abgeschottet=True, Produkt der Randkerne=False; P(Y=E)=5/6 (Formel 5/6); I(Y;E)=0.349978; I(Y';E)=0.0817042; nC=I(Y';E|Y)=0; e=1
+  a=1/10, b=1/100: irreduzibel=True, S abgeschottet=True, E abgeschottet=True, Produkt der Randkerne=False; P(Y=E)=21/22 (Formel 21/22); I(Y;E)=0.733235; I(Y';E)=0.545581; nC=I(Y';E|Y)=-2.22045e-16; e=1
+
+=== P3 (4): Satz 4.4, Thermometer ===
+  eps=1/2: e=0, e_perp=0, Z unter pi=1, Z mit Produktreferenz=1, H(X|Y)=1, L=1, q=0
+  eps=1/4: e=0.188722, e_perp=0, Z unter pi=0.811278, Z mit Produktreferenz=1, H(X|Y)=0.811278, L=0.811278, q=0.188722
+  eps=1/10: e=0.531004, e_perp=0, Z unter pi=0.468996, Z mit Produktreferenz=1, H(X|Y)=0.468996, L=0.468996, q=0.531004
+  eps=1/100: e=0.919207, e_perp=0, Z unter pi=0.0807931, Z mit Produktreferenz=1, H(X|Y)=0.0807931, L=0.0807931, q=0.919207
+  eps=1/1000: e=0.988592, e_perp=0, Z unter pi=0.0114078, Z mit Produktreferenz=1, H(X|Y)=0.0114078, L=0.0114078, q=0.988592
+  LP eps=1/10: kleinster maximaler Zeilen-Variationsabstand zu einem abgeschotteten Kern = 0.500000
+  LP eps=1/1000: kleinster maximaler Zeilen-Variationsabstand zu einem abgeschotteten Kern = 0.500000
+
+=== P3 (5): Beispiel aus Notiz Satz 9: P(s'=1|s,e) = 1/4 + s/2 + c(2e-1)/8; e behaelt seinen Wert mit 3/4 ===
+  c=0: e unter pi = 1, e_perp = 1
+  c=1/1000: e unter pi = 0.99999968, e_perp = 0.99999968
+  c=1/100: e unter pi = 0.99996815, e_perp = 0.99996815
+  c=1/10: e unter pi = 0.99682968, e_perp = 0.99682385
+  c=1/4: e unter pi = 0.98066088, e_perp = 0.98044188
+  c=1/2: e unter pi = 0.928751, e_perp = 0.92567555
+  c=1: e unter pi = 0.78335538, e_perp = 0.75187765
+
+=== P3 (6): Satz 4.5, verrauschtes Thermometer y' = e + Bern(eta), e' = e + Bern(eps) ===
+  eta=0, eps=1/10: Pi_S diskret=True; H(X_0|Y_(0:k)): k=0: 0.46899559; k=1: 0; k=2: 0; k=4: 0; k=10: 0; H(X_0|Y_0,X_1) = 0
+  eta=1/10, eps=1/10: Pi_S diskret=True; H(X_0|Y_(0:k)): k=0: 0.68007705; k=1: 0.34744354; k=2: 0.25282847; k=4: 0.2328488; k=10: 0.23206387; H(X_0|Y_0,X_1) = 0.18656863
+  eta=1/4, eps=1/100: Pi_S diskret=True; H(X_0|Y_(0:k)): k=0: 0.81910718; k=1: 0.67412811; k=2: 0.56325816; k=4: 0.41517045; k=10: 0.2573412; H(X_0|Y_0,X_1) = 0.06559137
+
+=== P3 (7): 4.3, Fall (i) und (ii) zugleich: E hoert S gegenlaeufig, gemeinsamer Zufall gleichlaeufig ===
+  mit W. a: (Y',E') = (c,c); mit W. b: unabhaengige Muenzen; mit W. r: Y' = Y, E' = 1-Y (E hoert S, gegenlaeufig); sonst bleibt alles
+  r=0: S abgeschottet=True, E abgeschottet=True, P(Y=E)=3/4, I(Y;E)=0.188722, Zufluss zu E=0
+  r=1/20: S abgeschottet=True, E abgeschottet=False, P(Y=E)=15/22, I(Y;E)=0.0976067, Zufluss zu E=0.00195115
+  r=1/10: S abgeschottet=True, E abgeschottet=False, P(Y=E)=5/8, I(Y;E)=0.045566, Zufluss zu E=0.0080164
+
+Gesamtlaufzeit 44.7 s

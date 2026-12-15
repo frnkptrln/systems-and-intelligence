@@ -1,0 +1,27 @@
+=== K1 (1)+(2): Satz 2.1 und 2.2, alle {0,1/2,1}-Kerne, alle echten Faktoren ===
+n=3: {'kernels': 65, 'pairs': 195, 'lag_checks': 1365, 'viol_ineq': 0, 'viol_eqcase': 0, 'eq_lag0': 195, 'eq_lag_nonzero': 90, 'viol_last_step': 0, 'viol_world_self': 0, 'viol_world_self_eq': 0, 'world_self_eq': 45, 'world_pos': 390}
+   kleinster Abstand H(X_t|Y_s) - H(X|Y) im Nicht-Gleichheitsfall: 0.222222222222 bit; 0.1 s
+n=4: {'kernels': 2325, 'pairs': 30225, 'lag_checks': 211575, 'viol_ineq': 0, 'viol_eqcase': 0, 'eq_lag0': 30225, 'eq_lag_nonzero': 4158, 'viol_last_step': 0, 'viol_world_self': 0, 'viol_world_self_eq': 0, 'world_self_eq': 2079, 'world_pos': 76440}
+   kleinster Abstand H(X_t|Y_s) - H(X|Y) im Nicht-Gleichheitsfall: 0.0952380952381 bit; 22.4 s
+
+=== K1 (3): Satz 2.3 ===
+Thermometer y' = e, e' = e xor Bern(eps): H(X|Y) = h(eps) -> 0 (Infimum 0, nicht angenommen)
+  eps=1/2: H(X|Y) = 1.0 bit, h(eps) = 1.0, Differenz 0.0
+  eps=1/4: H(X|Y) = 0.811278124459 bit, h(eps) = 0.811278124459, Differenz 0.0
+  eps=1/10: H(X|Y) = 0.468995593589 bit, h(eps) = 0.468995593589, Differenz 0.0
+  eps=1/100: H(X|Y) = 0.0807931358959 bit, h(eps) = 0.0807931358959, Differenz 0.0
+  eps=1/1000: H(X|Y) = 0.0114077577375 bit, h(eps) = 0.0114077577375, Differenz 2.51e-52
+  eps=1/1000000: H(X|Y) = 2.13742628889e-5 bit, h(eps) = 2.13742628889e-5, Differenz 6.22e-52
+Rauschboden: Zufallskerne mit min K >= delta, zufaellige echte Faktoren; Schranke 2 delta h(delta)
+  480 Faelle, keine Verletzung; kleinstes Verhaeltnis H(X|Y) / verfeinerte Schranke = 3.10121
+
+=== K1 (4): Satz 2.4, Fenster, alle {0,1/2,1}-Kerne auf 3 und 4 Zustaenden, alle Fenster ===
+n=3: {'pairs': 390, 'viol_retro_self': 0, 'lossless': 12, 'perm_kernels': 2, 'viol_lossless_iff_perm': 0, 'acyclic_enum': 168, 'viol_enum': 0, 'eps_eq1': 57, 'viol_eps_range': 0, 'viol_eps_iff_F0': 0}; 0.1 s
+n=4: {'pairs': 32550, 'viol_retro_self': 0, 'lossless': 84, 'perm_kernels': 6, 'viol_lossless_iff_perm': 0, 'acyclic_enum': 13002, 'viol_enum': 0, 'eps_eq1': 4692, 'viol_eps_range': 0, 'viol_eps_iff_F0': 0}; 11.5 s
+
+Beispiele (Fenster):
+  14.12.: h(K) = 0.5, pi(A) = 3/4, Verlust h(K)/pi(A) = 0.666666666667 = h(T_A) 0.666666666667 (selbst) + F_A 0.0 (Welt)
+  Zwei Wege a->b1->a', a->b2->a': h(K) = 0.75, pi(A) = 3/4, H(Z0,E0|Z1) aufgezaehlt = 1.0, h(K)/pi(A) = 1.0, h(T_A) = 0.666666666667, F_A = 0.333333333333
+  4-Zyklus, A = {a1, a2}: h(K) = 0.0, Rueckblick-Verlust 0; offen: Delta > 0 (siehe k4); unter Eingriff H(X | Z0, N0, Z1) = 0.0
+
+Gesamtlaufzeit 34.3 s
