@@ -1,0 +1,2 @@
+rule=37 L=12 mode=W seed=1 words=4096 open_pairs_before=49152 open_pairs_after=0 open_words_after=0 templates=2352 N=548 T=1200
+  tpl 0 refuted 49152 pairs: wave pat=###.#.#.....#...####. side=left rot=0 gap=0 fill=0 Lw=252 N=548 P0=260

@@ -1,0 +1,3 @@
+(1) Spurformel mit (I-K_AA)1: 187 von 187 zufaelligen abgeschotteten Fenstern stimmen exakt
+(2) T_A vorher: [['3/4', '1/4'], ['1/4', '3/4']] | nach Aenderung von K_BB (Zustand 3 absorbierend, Tuer-Zeilen mit K(x,A)>0 unveraendert): I - K_BB singulaer: von Zustand 3 aus wird A nie erreicht, T_A ist nicht definiert | irreduzibel: False | P(Rueckkehr nach A | Start a=1) nach 200 Schritten: 0.5 (vorher 1.0 )
+(3) e(S) bei t = 1/10000 in Richtung (1,1), (1,2), (2,1): ['0.5', '0.2', '0.79999999']

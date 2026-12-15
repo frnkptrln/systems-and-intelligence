@@ -1,0 +1,26 @@
+{
+ "1^9 Spalte 4": {
+  "links": "00010110010110",
+  "rechts": "01011110100000",
+  "Referenz": "Nullen",
+  "erste_Abweichung": 18
+ },
+ "0^11 Spalte 4": {
+  "links": "110101000001000111101",
+  "rechts": "Nullen",
+  "Referenz": "Nullen",
+  "erste_Abweichung": 17
+ },
+ "0^11 Spalte 5": {
+  "links": "000001000111101110101000001000111101110101",
+  "rechts": "Nullen",
+  "Referenz": "Nullen",
+  "erste_Abweichung": 29
+ },
+ "0^11 Spalte 6": {
+  "links": "000001000111101110101000001000111101110101",
+  "rechts": "Nullen",
+  "Referenz": "Nullen",
+  "erste_Abweichung": 37
+ }
+}

@@ -1,0 +1,12 @@
+=== S6 (1): Faktor, alle irreduziblen 4-Zustands-Kerne mit Eintraegen in {0,1/2,1} ===
+{'pairs': 30225, 'closed': 2457, 'viol_3step': 0, 'viol_past': 0}; 13.0 s
+
+=== S6 (2): Fenster, alle irreduziblen 4-Zustands-Kerne, alle Fenster ===
+{'pairs': 32550, 'closed': 25578, 'viol_deaf': 0}; 5.9 s
+
+=== S6 (3): deterministische Dynamik ===
+n=3: {'maps': 27, 'pairs': 81, 'closed': 45, 'viol_bound': 0, 'open_max_period': 3, 'open_period_gt_sigma': 6, 'cyc_pairs': 6, 'cyc_closed': 0, 'viol_cyc_exact': 0, 'open_cyc_period_gt_sigma': 6}
+n=4: {'maps': 256, 'pairs': 3328, 'closed': 1216, 'viol_bound': 0, 'open_max_period': 4, 'open_period_gt_sigma': 264, 'cyc_pairs': 78, 'cyc_closed': 6, 'viol_cyc_exact': 0, 'open_cyc_period_gt_sigma': 72}
+n=5: {'maps': 3125, 'pairs': 156250, 'closed': 33050, 'viol_bound': 0, 'open_max_period': 5, 'open_period_gt_sigma': 12600, 'cyc_pairs': 1200, 'cyc_closed': 0, 'viol_cyc_exact': 0, 'open_cyc_period_gt_sigma': 1200}
+(2.7 s)
+Fenster in Zyklen der Laenge 3..7: {'windows': 238, 'closed': 110, 'viol_arc': 0}

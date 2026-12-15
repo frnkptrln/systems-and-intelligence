@@ -1,0 +1,13 @@
+bg,k,D,result
+0,2,8,rule=37 bg=0 k=2 D=8 steps=35 cycle_start=-1 period=0 maxsetsize=235 maxdepth=8 FAILED: reaches D
+0,4,8,rule=37 bg=0 k=4 D=8 steps=45 cycle_start=-1 period=0 maxsetsize=475 maxdepth=8 FAILED: reaches D
+0,6,8,rule=37 bg=0 k=6 D=8 steps=49 cycle_start=-1 period=0 maxsetsize=863 maxdepth=8 FAILED: reaches D
+0,8,8,rule=37 bg=0 k=8 D=8 steps=49 cycle_start=-1 period=0 maxsetsize=1607 maxdepth=8 FAILED: reaches D
+0,12,8,rule=37 bg=0 k=12 D=8 steps=49 cycle_start=-1 period=0 maxsetsize=5722 maxdepth=8 FAILED: reaches D
+0,16,8,rule=37 bg=0 k=16 D=8 steps=49 cycle_start=-1 period=0 maxsetsize=65536 maxdepth=8 FAILED: reaches D
+1,2,8,rule=37 bg=1 k=2 D=8 steps=36 cycle_start=-1 period=0 maxsetsize=235 maxdepth=8 FAILED: reaches D
+1,4,8,rule=37 bg=1 k=4 D=8 steps=46 cycle_start=-1 period=0 maxsetsize=475 maxdepth=8 FAILED: reaches D
+1,6,8,rule=37 bg=1 k=6 D=8 steps=50 cycle_start=-1 period=0 maxsetsize=863 maxdepth=8 FAILED: reaches D
+1,8,8,rule=37 bg=1 k=8 D=8 steps=50 cycle_start=-1 period=0 maxsetsize=1583 maxdepth=8 FAILED: reaches D
+1,12,8,rule=37 bg=1 k=12 D=8 steps=50 cycle_start=-1 period=0 maxsetsize=5722 maxdepth=8 FAILED: reaches D
+1,16,8,rule=37 bg=1 k=16 D=8 steps=50 cycle_start=-1 period=0 maxsetsize=65536 maxdepth=8 FAILED: reaches D

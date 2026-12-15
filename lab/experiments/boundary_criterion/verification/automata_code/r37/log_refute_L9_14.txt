@@ -1,0 +1,118 @@
+rule=37 L=9 mode=R seed=1 words=512 open_pairs_before=4608 open_pairs_after=0 open_words_after=0 templates=1232 N=201 T=400
+  tpl 0 refuted 3282 pairs: random-a seed=1 #0
+  tpl 1 refuted 843 pairs: random-a seed=1 #1
+  tpl 2 refuted 80 pairs: random-a seed=1 #2
+  tpl 3 refuted 102 pairs: random-a seed=1 #3
+  tpl 4 refuted 10 pairs: random-a seed=1 #4
+  tpl 5 refuted 13 pairs: random-a seed=1 #5
+  tpl 6 refuted 35 pairs: random-a seed=1 #6
+  tpl 7 refuted 42 pairs: random-a seed=1 #7
+  tpl 8 refuted 28 pairs: random-a seed=1 #8
+  tpl 10 refuted 12 pairs: random-a seed=1 #10
+  tpl 11 refuted 3 pairs: random-a seed=1 #11
+  tpl 12 refuted 26 pairs: random-a seed=1 #12
+  tpl 14 refuted 1 pairs: random-a seed=1 #14
+  tpl 15 refuted 1 pairs: random-a seed=1 #15
+  tpl 16 refuted 2 pairs: random-a seed=1 #16
+
+rule=37 L=9 mode=W seed=1 words=0 open_pairs_before=0 open_pairs_after=0 open_words_after=0 templates=2352 N=545 T=1200
+
+rule=37 L=10 mode=R seed=1 words=1024 open_pairs_before=10240 open_pairs_after=12 open_words_after=12 templates=1232 N=202 T=400
+  tpl 0 refuted 6592 pairs: random-a seed=1 #0
+  tpl 1 refuted 2286 pairs: random-a seed=1 #1
+  tpl 2 refuted 188 pairs: random-a seed=1 #2
+  tpl 3 refuted 283 pairs: random-a seed=1 #3
+  tpl 4 refuted 48 pairs: random-a seed=1 #4
+  tpl 5 refuted 45 pairs: random-a seed=1 #5
+  tpl 6 refuted 92 pairs: random-a seed=1 #6
+  tpl 7 refuted 81 pairs: random-a seed=1 #7
+  tpl 8 refuted 88 pairs: random-a seed=1 #8
+  tpl 9 refuted 3 pairs: random-a seed=1 #9
+  tpl 10 refuted 38 pairs: random-a seed=1 #10
+  tpl 11 refuted 3 pairs: random-a seed=1 #11
+  tpl 12 refuted 31 pairs: random-a seed=1 #12
+  tpl 13 refuted 1 pairs: random-a seed=1 #13
+  tpl 14 refuted 7 pairs: random-a seed=1 #14
+
+rule=37 L=10 mode=W seed=1 words=12 open_pairs_before=12 open_pairs_after=0 open_words_after=0 templates=2352 N=546 T=1200
+  tpl 0 refuted 12 pairs: wave pat=###.#.#.....#...####. side=left rot=0 gap=0 fill=0 Lw=252 N=546 P0=260
+
+rule=37 L=11 mode=R seed=1 words=2048 open_pairs_before=22528 open_pairs_after=71 open_words_after=54 templates=1232 N=203 T=400
+  tpl 0 refuted 13538 pairs: random-a seed=1 #0
+  tpl 1 refuted 5240 pairs: random-a seed=1 #1
+  tpl 2 refuted 578 pairs: random-a seed=1 #2
+  tpl 3 refuted 826 pairs: random-a seed=1 #3
+  tpl 4 refuted 176 pairs: random-a seed=1 #4
+  tpl 5 refuted 101 pairs: random-a seed=1 #5
+  tpl 6 refuted 199 pairs: random-a seed=1 #6
+  tpl 7 refuted 189 pairs: random-a seed=1 #7
+  tpl 8 refuted 172 pairs: random-a seed=1 #8
+  tpl 9 refuted 1 pairs: random-a seed=1 #9
+  tpl 10 refuted 180 pairs: random-a seed=1 #10
+  tpl 11 refuted 3 pairs: random-a seed=1 #11
+  tpl 12 refuted 51 pairs: random-a seed=1 #12
+  tpl 13 refuted 5 pairs: random-a seed=1 #13
+  tpl 14 refuted 30 pairs: random-a seed=1 #14
+
+rule=37 L=11 mode=W seed=1 words=54 open_pairs_before=71 open_pairs_after=0 open_words_after=0 templates=2352 N=547 T=1200
+  tpl 0 refuted 71 pairs: wave pat=###.#.#.....#...####. side=left rot=0 gap=0 fill=0 Lw=252 N=547 P0=260
+
+rule=37 L=12 mode=R seed=1 words=4096 open_pairs_before=49152 open_pairs_after=270 open_words_after=172 templates=1232 N=204 T=400
+  tpl 0 refuted 28433 pairs: random-a seed=1 #0
+  tpl 1 refuted 10987 pairs: random-a seed=1 #1
+  tpl 2 refuted 1648 pairs: random-a seed=1 #2
+  tpl 3 refuted 1881 pairs: random-a seed=1 #3
+  tpl 4 refuted 394 pairs: random-a seed=1 #4
+  tpl 5 refuted 244 pairs: random-a seed=1 #5
+  tpl 6 refuted 478 pairs: random-a seed=1 #6
+  tpl 7 refuted 434 pairs: random-a seed=1 #7
+  tpl 8 refuted 452 pairs: random-a seed=1 #8
+  tpl 9 refuted 5 pairs: random-a seed=1 #9
+  tpl 10 refuted 371 pairs: random-a seed=1 #10
+  tpl 11 refuted 2 pairs: random-a seed=1 #11
+  tpl 12 refuted 117 pairs: random-a seed=1 #12
+  tpl 13 refuted 10 pairs: random-a seed=1 #13
+  tpl 14 refuted 85 pairs: random-a seed=1 #14
+
+rule=37 L=12 mode=W seed=1 words=172 open_pairs_before=270 open_pairs_after=0 open_words_after=0 templates=2352 N=548 T=1200
+  tpl 0 refuted 270 pairs: wave pat=###.#.#.....#...####. side=left rot=0 gap=0 fill=0 Lw=252 N=548 P0=260
+
+rule=37 L=13 mode=R seed=1 words=8192 open_pairs_before=106496 open_pairs_after=991 open_words_after=596 templates=1232 N=205 T=400
+  tpl 0 refuted 59935 pairs: random-a seed=1 #0
+  tpl 1 refuted 23165 pairs: random-a seed=1 #1
+  tpl 2 refuted 3513 pairs: random-a seed=1 #2
+  tpl 3 refuted 4063 pairs: random-a seed=1 #3
+  tpl 4 refuted 777 pairs: random-a seed=1 #4
+  tpl 5 refuted 604 pairs: random-a seed=1 #5
+  tpl 6 refuted 1190 pairs: random-a seed=1 #6
+  tpl 7 refuted 1111 pairs: random-a seed=1 #7
+  tpl 8 refuted 1097 pairs: random-a seed=1 #8
+  tpl 9 refuted 10 pairs: random-a seed=1 #9
+  tpl 10 refuted 813 pairs: random-a seed=1 #10
+  tpl 11 refuted 61 pairs: random-a seed=1 #11
+  tpl 12 refuted 334 pairs: random-a seed=1 #12
+  tpl 13 refuted 44 pairs: random-a seed=1 #13
+  tpl 14 refuted 190 pairs: random-a seed=1 #14
+
+rule=37 L=13 mode=W seed=1 words=596 open_pairs_before=991 open_pairs_after=0 open_words_after=0 templates=2352 N=549 T=1200
+  tpl 0 refuted 991 pairs: wave pat=###.#.#.....#...####. side=left rot=0 gap=0 fill=0 Lw=252 N=549 P0=260
+
+rule=37 L=14 mode=R seed=1 words=16384 open_pairs_before=229376 open_pairs_after=3235 open_words_after=1811 templates=1232 N=206 T=400
+  tpl 0 refuted 124462 pairs: random-a seed=1 #0
+  tpl 1 refuted 49115 pairs: random-a seed=1 #1
+  tpl 2 refuted 7312 pairs: random-a seed=1 #2
+  tpl 3 refuted 8529 pairs: random-a seed=1 #3
+  tpl 4 refuted 2296 pairs: random-a seed=1 #4
+  tpl 5 refuted 1409 pairs: random-a seed=1 #5
+  tpl 6 refuted 2667 pairs: random-a seed=1 #6
+  tpl 7 refuted 3031 pairs: random-a seed=1 #7
+  tpl 8 refuted 2553 pairs: random-a seed=1 #8
+  tpl 9 refuted 24 pairs: random-a seed=1 #9
+  tpl 10 refuted 1939 pairs: random-a seed=1 #10
+  tpl 11 refuted 87 pairs: random-a seed=1 #11
+  tpl 12 refuted 875 pairs: random-a seed=1 #12
+  tpl 13 refuted 148 pairs: random-a seed=1 #13
+  tpl 14 refuted 559 pairs: random-a seed=1 #14
+
+rule=37 L=14 mode=W seed=1 words=1811 open_pairs_before=3235 open_pairs_after=0 open_words_after=0 templates=2352 N=550 T=1200
+  tpl 0 refuted 3235 pairs: wave pat=###.#.#.....#...####. side=left rot=0 gap=0 fill=0 Lw=252 N=550 P0=260

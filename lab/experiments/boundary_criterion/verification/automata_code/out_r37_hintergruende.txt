@@ -1,0 +1,30 @@
+W21  in zeros   : Tiefe 65
+W11  in zeros   : Tiefe 44
+W17  in zeros   : Tiefe 30
+W7a  in zeros   : Tiefe 3
+W7b  in zeros   : Tiefe 3
+W21  in ones    : Tiefe 64
+W11  in ones    : Tiefe 43
+W17  in ones    : Tiefe 30
+W7a  in ones    : Tiefe 2
+W7b  in ones    : Tiefe 4
+W21  in stripe6 : Tiefe 504
+W11  in stripe6 : Tiefe 504
+W17  in stripe6 : Tiefe 504
+W7a  in stripe6 : Tiefe 504
+W7b  in stripe6 : Tiefe 504
+W21  in stripe6b: Tiefe 504
+W11  in stripe6b: Tiefe 504
+W17  in stripe6b: Tiefe 504
+W7a  in stripe6b: Tiefe 504
+W7b  in stripe6b: Tiefe 504
+W21  in p3      : Tiefe 504
+W11  in p3      : Tiefe 504
+W17  in p3      : Tiefe 504
+W7a  in p3      : Tiefe 504
+W7b  in p3      : Tiefe 504
+W21  in p3b     : Tiefe 504
+W11  in p3b     : Tiefe 504
+W17  in p3b     : Tiefe 504
+W7a  in p3b     : Tiefe 504
+W7b  in p3b     : Tiefe 504

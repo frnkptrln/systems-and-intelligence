@@ -1,0 +1,111 @@
+=== S2 Fenster: erschoepfende Pruefung, Eintraege in {0,1/2,1} ===
+Je (Kern, Fenster A): abgeschottet (alle h_x gleich) <=> Rang K_BA = 1 <=> gemeinsame Tuer <=> Umlenkungs-Invarianz;
+T_A = K_AA + (K_AB 1) rho^T; Lemma ueber unabhaengig berechnete Spurgesetze; (O) = I(Z1;E|Z0,N)=0 und seine Charakterisierung;
+Delta=0, D=0, e_do=1 jeweils <=> abgeschottet; e_hat=1 <= abgeschottet; Zerlegung h(T_A) = ob + was + Tuerrauschen.
+n=3: 0.2 s
+  pairs: 390
+  closed: 390
+  viol_rank: 0
+  viol_door: 0
+  viol_redirect: 0
+  viol_formula: 0
+  viol_lemma: 0
+  lemma_checked: 195
+  obs: 390
+  obs_not_closed: 0
+  viol_obs_char: 0
+  viol_Delta: 0
+  viol_D: 0
+  viol_edo: 0
+  viol_ehat: 0
+  ehat_one_not_closed: 0
+  viol_decomp: 0
+  viol_numeric: 0
+  ehat_none: 204
+  edo_none: 204
+  abgeschottete Fenster nach |A|: {1: '195/195', 2: '195/195'}
+n=4: 26.4 s
+  pairs: 32550
+  closed: 25578
+  viol_rank: 0
+  viol_door: 0
+  viol_redirect: 0
+  viol_formula: 0
+  viol_lemma: 0
+  lemma_checked: 3330
+  obs: 26634
+  obs_not_closed: 1056
+  viol_obs_char: 0
+  viol_Delta: 0
+  viol_D: 0
+  viol_edo: 0
+  viol_ehat: 0
+  ehat_one_not_closed: 1056
+  viol_decomp: 0
+  viol_numeric: 0
+  ehat_none: 9642
+  edo_none: 9642
+  abgeschottete Fenster nach |A|: {1: '9300/9300', 2: '6978/13950', 3: '9300/9300'}
+  Beispiel (O) ohne Abschottung: [['0', '1', '0', '0'], ['0', '0', '1', '0'], ['0', '0', '0', '1'], ['1', '0', '0', '0']] A= [0, 2]
+  Beispiel (O) ohne Abschottung: [['0', '1', '0', '0'], ['0', '0', '1', '0'], ['0', '0', '0', '1'], ['1', '0', '0', '0']] A= [1, 3]
+  Beispiel (O) ohne Abschottung: [['0', '1', '0', '0'], ['0', '0', '1', '0'], ['0', '0', '0', '1'], ['1/2', '1/2', '0', '0']] A= [1, 3]
+  Beispiel (O) ohne Abschottung: [['0', '1', '0', '0'], ['0', '0', '1', '0'], ['0', '0', '0', '1'], ['1/2', '0', '1/2', '0']] A= [0, 2]
+
+=== Gegenbeispiele zur beobachtenden Fassung ===
+
+--- deterministischer 4-Zyklus: A = [0, 1]
+K = [['0', '0', '1', '0'], ['0', '0', '0', '1'], ['0', '1', '0', '0'], ['1', '0', '0', '0']]
+pi = ['1/4', '1/4', '1/4', '1/4']
+h_x (x in B): {2: ['0', '1'], 3: ['1', '0']}
+Tuer-Zeilen q_x: {2: ['0', '1'], 3: ['1', '0']}
+abgeschottet? False | Pi_A = ((0,), (1,), (2,), (3,))
+T_A = [['0', '1'], ['1', '0']]
+  h_T = 0.0
+  I_ob = 0.0
+  I_was = 0.0
+  H_tuer = 0.0
+  e_hat = 1.0
+  e_do = 0.0
+  Delta = 1.0
+  D = 1.0
+  (O) exakt: I(Z1;E|Z0,N) = 0 ? True
+  C_door (Blahut-Arimoto, Schranken): ['1.0', '1.0']
+  C_h    (Blahut-Arimoto, Schranken): ['1.0', '1.0']
+
+--- stochastisch, aperiodisch (geometrische Exkursionen): A = [0, 1]
+K = [['1/2', '0', '1/2', '0'], ['0', '1/2', '0', '1/2'], ['0', '1/2', '1/2', '0'], ['1/2', '0', '0', '1/2']]
+pi = ['1/4', '1/4', '1/4', '1/4']
+h_x (x in B): {2: ['0', '1'], 3: ['1', '0']}
+Tuer-Zeilen q_x: {2: ['0', '1'], 3: ['1', '0']}
+abgeschottet? False | Pi_A = ((0,), (1,), (2,), (3,))
+T_A = [['1/2', '1/2'], ['1/2', '1/2']]
+  h_T = 1.0
+  I_ob = 1.0
+  I_was = 0.0
+  H_tuer = 0.0
+  e_hat = 1.0
+  e_do = 0.5
+  Delta = 1.0
+  D = 1.0
+  (O) exakt: I(Z1;E|Z0,N) = 0 ? True
+  C_door (Blahut-Arimoto, Schranken): ['1.0', '1.0']
+  C_h    (Blahut-Arimoto, Schranken): ['1.0', '1.0']
+
+--- Vergleich mit gemeinsamer Tuer (abgeschottet): A = [0, 1]
+K = [['1/2', '0', '1/2', '0'], ['0', '1/2', '0', '1/2'], ['1/4', '1/4', '1/2', '0'], ['1/4', '1/4', '0', '1/2']]
+pi = ['1/4', '1/4', '1/4', '1/4']
+h_x (x in B): {2: ['1/2', '1/2'], 3: ['1/2', '1/2']}
+Tuer-Zeilen q_x: {2: ['1/2', '1/2'], 3: ['1/2', '1/2']}
+abgeschottet? True | Pi_A = ((0,), (1,), (2, 3))
+T_A = [['3/4', '1/4'], ['1/4', '3/4']]
+  h_T = 0.811278124459
+  I_ob = 0.311278124459
+  I_was = 0.0
+  H_tuer = 0.5
+  e_hat = 1.0
+  e_do = 1.0
+  Delta = 0.0
+  D = 0.0
+  (O) exakt: I(Z1;E|Z0,N) = 0 ? True
+  C_door (Blahut-Arimoto, Schranken): ['0.0', '0.0']
+  C_h    (Blahut-Arimoto, Schranken): ['0.0', '0.0']

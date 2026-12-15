@@ -1,0 +1,68 @@
+N=3 cycles=4 moving=0
+N=4 cycles=1 moving=0
+N=5 cycles=1 moving=0
+N=6 cyc=1 P=6 shift s=3 after q=3 : #.....
+N=6 cyc=2 P=6 shift s=3 after q=3 : .#....
+N=6 cyc=3 P=2 shift s=3 after q=1 : ##....
+N=6 cyc=4 P=6 shift s=3 after q=3 : ..#...
+N=6 cycles=10 moving=6
+N=7 cyc=7 P=7 shift s=1 after q=4 : ##.#...
+N=7 cyc=9 P=7 shift s=1 after q=3 : #.##...
+N=7 cycles=10 moving=2
+N=8 cyc=1 P=2 shift s=4 after q=1 : ##.....#
+N=8 cyc=2 P=2 shift s=4 after q=1 : ###.....
+N=8 cyc=4 P=2 shift s=4 after q=1 : .###....
+N=8 cyc=6 P=2 shift s=4 after q=1 : ..###...
+N=8 cycles=13 moving=4
+N=9 cycles=22 moving=0
+N=10 cyc=11 P=2 shift s=5 after q=1 : ####......
+N=10 cyc=18 P=2 shift s=5 after q=1 : .####.....
+N=10 cyc=21 P=2 shift s=5 after q=1 : ..####....
+N=10 cyc=24 P=2 shift s=5 after q=1 : ...####...
+N=10 cycles=26 moving=5
+N=11 cyc=15 P=33 shift s=1 after q=21 : ...##.####.
+N=11 cyc=17 P=33 shift s=1 after q=12 : ##....####.
+N=11 cycles=36 moving=2
+N=12 cyc=14 P=6 shift s=3 after q=3 : #.....#.....
+N=12 cyc=16 P=6 shift s=3 after q=3 : .....#.....#
+N=12 cyc=17 P=12 shift s=3 after q=9 : .....##....#
+N=12 cyc=19 P=6 shift s=3 after q=3 : ....#.....#.
+N=12 cycles=58 moving=18
+N=13 cycles=66 moving=0
+N=14 cyc=8 P=2 shift s=7 after q=1 : ......######..
+N=14 cyc=13 P=2 shift s=7 after q=1 : .......######.
+N=14 cyc=25 P=2 shift s=7 after q=1 : ........######
+N=14 cyc=39 P=2 shift s=7 after q=1 : #........#####
+N=14 cycles=103 moving=11
+N=15 cycles=154 moving=0
+N=16 cyc=5 P=2 shift s=8 after q=1 : #####.........##
+N=16 cyc=9 P=2 shift s=8 after q=1 : ######.........#
+N=16 cyc=15 P=2 shift s=8 after q=1 : #######.........
+N=16 cyc=28 P=2 shift s=8 after q=1 : .#######........
+N=16 cycles=231 moving=14
+N=17 cyc=68 P=51 shift s=1 after q=33 : .####...###....##
+N=17 cyc=78 P=51 shift s=1 after q=18 : ...####.##....###
+N=17 cyc=108 P=51 shift s=1 after q=18 : #.#.#.....#....##
+N=17 cyc=127 P=51 shift s=1 after q=33 : ....#.#.###....#.
+N=17 cycles=349 moving=8
+N=18 cyc=24 P=2 shift s=9 after q=1 : ........########..
+N=18 cyc=37 P=2 shift s=9 after q=1 : .........########.
+N=18 cyc=58 P=2 shift s=9 after q=1 : ..........########
+N=18 cyc=68 P=18 shift s=3 after q=15 : ...#.....##....#..
+N=18 cycles=523 moving=33
+N=19 cycles=723 moving=0
+N=20 cyc=109 P=2 shift s=10 after q=1 : ...###....##.....##.
+N=20 cyc=138 P=2 shift s=10 after q=1 : ..........#########.
+N=20 cyc=168 P=2 shift s=10 after q=1 : ....###....##.....##
+N=20 cyc=208 P=2 shift s=10 after q=1 : ...........#########
+N=20 cycles=1046 moving=25
+N=21 cyc=1166 P=21 shift s=1 after q=13 : ..#.....#.#.###.####.
+N=21 cyc=1227 P=21 shift s=1 after q=8 : ###.#.#.....#...####.
+N=21 cyc=1486 P=7 shift s=1 after q=4 : ##.#...##.#...##.#...
+N=21 cyc=1502 P=7 shift s=1 after q=3 : #.##...#.##...#.##...
+N=21 cycles=1527 moving=4
+N=22 cyc=59 P=2 shift s=11 after q=1 : ..........##########..
+N=22 cyc=93 P=2 shift s=11 after q=1 : ...........##########.
+N=22 cyc=148 P=2 shift s=11 after q=1 : ............##########
+N=22 cyc=221 P=2 shift s=11 after q=1 : #............#########
+N=22 cycles=2235 moving=45

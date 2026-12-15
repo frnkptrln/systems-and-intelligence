@@ -1,0 +1,39 @@
+rule=37 L=16 mode=r seed=2 words=65536 open_pairs_before=1048576 open_pairs_after=106086 open_words_after=29027 templates=24 N=208 T=400
+  tpl 0 refuted 643081 pairs: random-lite seed=2 #0
+  tpl 1 refuted 105877 pairs: random-lite seed=2 #1
+  tpl 2 refuted 69260 pairs: random-lite seed=2 #2
+  tpl 3 refuted 33063 pairs: random-lite seed=2 #3
+  tpl 4 refuted 5817 pairs: random-lite seed=2 #4
+  tpl 5 refuted 2746 pairs: random-lite seed=2 #5
+  tpl 6 refuted 20030 pairs: random-lite seed=2 #6
+  tpl 7 refuted 4 pairs: random-lite seed=2 #7
+  tpl 8 refuted 3557 pairs: random-lite seed=2 #8
+  tpl 9 refuted 1112 pairs: random-lite seed=2 #9
+  tpl 10 refuted 14946 pairs: random-lite seed=2 #10
+  tpl 11 refuted 6835 pairs: random-lite seed=2 #11
+  tpl 12 refuted 9367 pairs: random-lite seed=2 #12
+  tpl 13 refuted 1010 pairs: random-lite seed=2 #13
+  tpl 14 refuted 1419 pairs: random-lite seed=2 #14
+
+rule=37 L=16 mode=W seed=1 words=29027 open_pairs_before=106086 open_pairs_after=0 open_words_after=0 templates=2352 N=552 T=1200
+  tpl 0 refuted 106086 pairs: wave pat=###.#.#.....#...####. side=left rot=0 gap=0 fill=0 Lw=252 N=552 P0=260
+
+rule=37 L=20 mode=r seed=2 words=1048576 open_pairs_before=20971520 open_pairs_after=3573973 open_words_after=661051 templates=24 N=212 T=400
+  tpl 0 refuted 11122352 pairs: random-lite seed=2 #0
+  tpl 1 refuted 1957397 pairs: random-lite seed=2 #1
+  tpl 2 refuted 1436189 pairs: random-lite seed=2 #2
+  tpl 3 refuted 714653 pairs: random-lite seed=2 #3
+  tpl 4 refuted 100502 pairs: random-lite seed=2 #4
+  tpl 5 refuted 72719 pairs: random-lite seed=2 #5
+  tpl 6 refuted 420963 pairs: random-lite seed=2 #6
+  tpl 7 refuted 41 pairs: random-lite seed=2 #7
+  tpl 8 refuted 90075 pairs: random-lite seed=2 #8
+  tpl 9 refuted 24146 pairs: random-lite seed=2 #9
+  tpl 10 refuted 346885 pairs: random-lite seed=2 #10
+  tpl 11 refuted 169987 pairs: random-lite seed=2 #11
+  tpl 12 refuted 220606 pairs: random-lite seed=2 #12
+  tpl 13 refuted 31005 pairs: random-lite seed=2 #13
+  tpl 14 refuted 38699 pairs: random-lite seed=2 #14
+
+rule=37 L=20 mode=W seed=1 words=661051 open_pairs_before=3573973 open_pairs_after=0 open_words_after=0 templates=2352 N=556 T=1200
+  tpl 0 refuted 3573973 pairs: wave pat=###.#.#.....#...####. side=left rot=0 gap=0 fill=0 Lw=252 N=556 P0=260

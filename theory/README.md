@@ -81,6 +81,7 @@ Operational hypotheses about continuity, binding, and cognition.
 - **[Psychedelics as Perturbation](identity/psychedelics-as-perturbation.md)** — Working Note: self-intervention as an identity probe; epistemics only.
 - **[The Post-Individual Operator](identity/the-post-individual-operator.md)** — Design fiction adjacent to theory; it predicts nothing.
 - **[Polycontextural Observation](identity/polycontextural-observation.md)** — Reading note: the observer-relative-description warning of an ideas note mapped onto the pages that already state it; no new result.
+- **[The Boundary Criterion](identity/the-boundary-criterion.md)** — Working note with proofs: when one finite Markov dynamics splits into mutually sealed perspectives, why sealed parts are deaf, and why the dynamics singles out no threshold for self-dependence.
 
 ## Symbiotic Organ Hypothesis
 
