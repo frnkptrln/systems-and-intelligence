@@ -1,0 +1,11 @@
+=== P8 (1): 4.3 Fall (i), Umgebung kopiert langsames S ===
+  d=1/4: S abgeschottet=True, E abgeschottet=False, I(Y;E)=0.188722, 1-h(d)=0.188722, Zufluss zu S=0, Zufluss zu E=0.811278, h(d)=0.811278
+  d=1/10: S abgeschottet=True, E abgeschottet=False, I(Y;E)=0.531004, 1-h(d)=0.531004, Zufluss zu S=2.22045e-16, Zufluss zu E=0.468996, h(d)=0.468996
+  d=1/100: S abgeschottet=True, E abgeschottet=False, I(Y;E)=0.919207, 1-h(d)=0.919207, Zufluss zu S=-2.22045e-16, Zufluss zu E=0.0807931, h(d)=0.0807931
+  d=1/1000: S abgeschottet=True, E abgeschottet=False, I(Y;E)=0.988592, 1-h(d)=0.988592, Zufluss zu S=-2.22045e-16, Zufluss zu E=0.0114078, h(d)=0.0114078
+
+=== P8 (2): PR-Kern ===
+  irreduzibel=True, Teil 1 abgeschottet=True, Teil 2 abgeschottet=True, Produkt der Randkerne=False, I(S1;S2)=0.320397 bit
+
+=== P8 (3): 5.5(e), Thermometer mit Produktreferenz ===
+  eps=1/10: k=1: W_k=1; k=2: W_k=0.531004; k=3: W_k=0.319923

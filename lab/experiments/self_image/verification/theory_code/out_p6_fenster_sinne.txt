@@ -1,0 +1,62 @@
+=== P6 (1): Verluste je Sinn von 'Bild' (bit, pro eigenem Schritt bzw. fuer M Schritte) ===
+  14.12.: a->b->c, c->{a,c}; A={c,a}:
+     h(K): 0.5
+     pi(A): 3/4
+     Gegenwart: 0
+     vorheriger Besuch H(Z_m|Z_m+1): 0.666667
+     Weg seit letztem Besuch H(Z_m,E_m|Z_m+1): 0.666667
+     Umgebung allein H(E_m|Z_m+1): 0.666667
+     Exkursion bei zwei Besuchen F_A: 0
+     ganze Spur, M=2: H(E_(0:M-1)|Z_(0:M)): 0
+     ganze Spur, M=3: H(E_(0:M-1)|Z_(0:M)): 0
+     Zufluss p_out*Delta: 0
+  14.12.-Kern, A={c}:
+     h(K): 0.5
+     pi(A): 1/2
+     Gegenwart: 0
+     vorheriger Besuch H(Z_m|Z_m+1): 0
+     Weg seit letztem Besuch H(Z_m,E_m|Z_m+1): 1
+     Umgebung allein H(E_m|Z_m+1): 1
+     Exkursion bei zwei Besuchen F_A: 1
+     ganze Spur, M=2: H(E_(0:M-1)|Z_(0:M)): 2
+     ganze Spur, M=3: H(E_(0:M-1)|Z_(0:M)): 3
+     Zufluss p_out*Delta: 0
+  zwei Wege a->{b1,b2}->a', a'->{a,a'}; A={a,a'}:
+     h(K): 0.75
+     pi(A): 3/4
+     Gegenwart: 0
+     vorheriger Besuch H(Z_m|Z_m+1): 0.666667
+     Weg seit letztem Besuch H(Z_m,E_m|Z_m+1): 1
+     Umgebung allein H(E_m|Z_m+1): 1
+     Exkursion bei zwei Besuchen F_A: 0.333333
+     ganze Spur, M=2: H(E_(0:M-1)|Z_(0:M)): 0.666667
+     ganze Spur, M=3: H(E_(0:M-1)|Z_(0:M)): 1
+     Zufluss p_out*Delta: 0
+  4-Zyklus; A={a1,a2}:
+     h(K): 0
+     pi(A): 1/2
+     Gegenwart: 0
+     vorheriger Besuch H(Z_m|Z_m+1): 0
+     Weg seit letztem Besuch H(Z_m,E_m|Z_m+1): 0
+     Umgebung allein H(E_m|Z_m+1): 0
+     Exkursion bei zwei Besuchen F_A: 0
+     ganze Spur, M=2: H(E_(0:M-1)|Z_(0:M)): 0
+     ganze Spur, M=3: H(E_(0:M-1)|Z_(0:M)): 0
+     Zufluss p_out*Delta: 1
+  Zufallsausgang: a1->{a1,a2}, a2->b->a3, a3->a1; A={a1,a2,a3}:
+     h(K): 0.4
+     pi(A): 4/5
+     Gegenwart: 0
+     vorheriger Besuch H(Z_m|Z_m+1): 0.5
+     Weg seit letztem Besuch H(Z_m,E_m|Z_m+1): 0.5
+     Umgebung allein H(E_m|Z_m+1): 0
+     Exkursion bei zwei Besuchen F_A: 0
+     ganze Spur, M=2: H(E_(0:M-1)|Z_(0:M)): 0
+     ganze Spur, M=3: H(E_(0:M-1)|Z_(0:M)): 0
+     Zufluss p_out*Delta: 0
+
+=== P6 (2): Zaehlungen ueber alle Fenster (Raster 1/2) ===
+n=3: {'pairs': 390, 'hK_pos': 378, 'F0_hKpos': 57, 'envonly0_hKpos': 21, 'open_': 0, 'open_retro_lt_inflow': 0, 'open_lossless_retro': 0}; 0.0 s
+n=4: {'pairs': 32550, 'hK_pos': 32466, 'F0_hKpos': 4692, 'envonly0_hKpos': 1092, 'open_': 6972, 'open_retro_lt_inflow': 60, 'open_lossless_retro': 12}; 2.8 s
+
+Gesamtlaufzeit 2.9 s

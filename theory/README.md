@@ -82,6 +82,7 @@ Operational hypotheses about continuity, binding, and cognition.
 - **[The Post-Individual Operator](identity/the-post-individual-operator.md)** — Design fiction adjacent to theory; it predicts nothing.
 - **[Polycontextural Observation](identity/polycontextural-observation.md)** — Reading note: the observer-relative-description warning of an ideas note mapped onto the pages that already state it; no new result.
 - **[The Boundary Criterion](identity/the-boundary-criterion.md)** — Working note with proofs: when one finite Markov dynamics splits into mutually sealed perspectives, why sealed parts are deaf, and why the dynamics singles out no threshold for self-dependence.
+- **[The Self-Image](identity/the-self-image.md)** — Working note with proofs: whether a part can hold a lossless image of the whole it belongs to; never for simultaneous parts, for windows depending on what the image is of.
 
 ## Symbiotic Organ Hypothesis
 

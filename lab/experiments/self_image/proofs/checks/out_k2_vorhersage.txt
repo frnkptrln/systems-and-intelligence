@@ -1,0 +1,42 @@
+=== K2 (1): Saetze 3.1, 3.3, 3.4, 7.1 auf allen {0,1/2,1}-Kernen, alle echten Faktoren ===
+n=3: {'pairs': 195, 'rows_const': 21, 'viol_31': 0, 'viol_31_closed': 0, 'viol_markov': 0, 'viol_identity': 0, 'viol_chain': 0, 'eq_inflow_Lpred': 99, 'viol_eq_inflow': 0, 'eq_Lpred_HXY': 66, 'viol_eq_Lpred': 0, 'viol_e_bound': 0, 'q_zero': 0, 'viol_q0': 0, 'viol_q0_own': 0, 'viol_q1_e1': 0, 'q_undef': 0, 'kernels_with_equal_rows': 21, 'perm_kernels': 2, 'perm_rows_const': 0}; 0.1 s
+n=4: {'pairs': 30225, 'rows_const': 861, 'viol_31': 0, 'viol_31_closed': 0, 'viol_markov': 0, 'viol_identity': 0, 'viol_chain': 0, 'eq_inflow_Lpred': 11253, 'viol_eq_inflow': 0, 'eq_Lpred_HXY': 8268, 'viol_eq_Lpred': 0, 'viol_e_bound': 0, 'q_zero': 102, 'viol_q0': 0, 'viol_q0_own': 0, 'viol_q1_e1': 0, 'q_undef': 0, 'kernels_with_equal_rows': 795, 'perm_kernels': 6, 'perm_rows_const': 0}; 22.3 s
+
+=== K2 (2): Satz 7.1, q monoton unter Verfeinerung (alle Partitionen) ===
+n=3: {'kernels': 65, 'nested_pairs': 7, 'checks': 455, 'viol': 0, 'q_discrete_not1': 0, 'q_trivial_not0': 0}; 0.0 s
+n=4: {'kernels': 2325, 'nested_pairs': 45, 'checks': 104625, 'viol': 0, 'q_discrete_not1': 0, 'q_trivial_not0': 0}; 1.9 s
+
+=== K2 (3): Satz 3.3(c), Produktraum {0,1}^2 (Zustand 2y+e), S = y, E = e ===
+{'kernels': 2325, 'env_lossless': 250, 'env_lossless_open': 226, 'env_lossless_closed': 24, 'whole_lossless': 5}
+  Beispiel (Zeilen): [['0', '1', '0', '0'], ['0', '0', '0', '1'], ['1', '0', '0', '0'], ['0', '0', '1', '0']]
+  Zufluss = 1.0 bit, I(E1;X0|Y0) = 0, L_pred = 1.0, q = 0.5, e = 0.0
+
+=== K2 (4): Satz 7.2, q am Rand der Rang-1-Kerne (K_t = (1-t) U + t M auf {0,1}^2, S = y) ===
+  M1 (nur y): t=1/10: q=1.0, e=1.0; t=1/100: q=1.0, e=1.0; t=1/1000: q=1.0, e=1.0; t=1/10000: q=1.0, e=1.0
+  M2 (nur e): t=1/10: q=0.0099450199, e=0.0099834607; t=1/100: q=9.9993465e-5, e=9.9998333e-5; t=1/1000: q=9.9999933e-7, e=9.9999983e-7; t=1/10000: q=9.9999999e-9, e=1.0e-8
+  M3 = (M1+M2)/2: t=1/10: q=0.5478612, e=0.54935835; t=1/100: q=0.50497541, e=0.50499373; t=1/1000: q=0.50049975, e=0.50049994; t=1/10000: q=0.50005, e=0.50005
+
+=== K2 (5): Beispiele auf {0,1}^2 (S = y, E = e) ===
+  Thermometer eps=1/4: abgeschottet=False, Zeilen auf Fasern konstant=False
+     e=0.188721875541, q=0.188721875541, H(X|Y)=0.811278124459, Zufluss=0.811278124459, L_pred=0.811278124459, Rest=-5.34552942018e-51, I(X1;X0)=1.0, I(X1;Y0)=0.188721875541
+     1 - h(eps) = 0.188721875541, h(eps) = 0.811278124459
+  Thermometer eps=1/10: abgeschottet=False, Zeilen auf Fasern konstant=False
+     e=0.531004406411, q=0.531004406411, H(X|Y)=0.468995593589, Zufluss=0.468995593589, L_pred=0.468995593589, Rest=0.0, I(X1;X0)=1.0, I(X1;Y0)=0.531004406411
+     1 - h(eps) = 0.531004406411, h(eps) = 0.468995593589
+  Thermometer eps=1/100: abgeschottet=False, Zeilen auf Fasern konstant=False
+     e=0.919206864104, q=0.919206864104, H(X|Y)=0.0807931358959, Zufluss=0.0807931358959, L_pred=0.0807931358959, Rest=-2.67276471009e-51, I(X1;X0)=1.0, I(X1;Y0)=0.919206864104
+     1 - h(eps) = 0.919206864104, h(eps) = 0.0807931358959
+  Thermometer eps=1/1000: abgeschottet=False, Zeilen auf Fasern konstant=False
+     e=0.988592242263, q=0.988592242263, H(X|Y)=0.0114077577375, Zufluss=0.0114077577375, L_pred=0.0114077577375, Rest=-2.67276471009e-51, I(X1;X0)=1.0, I(X1;Y0)=0.988592242263
+     1 - h(eps) = 0.988592242263, h(eps) = 0.0114077577375
+  verrauschter Tausch y' = e+n, e' = y+n, p=1/10: abgeschottet=False, Zeilen auf Fasern konstant=False
+     e=0.0, q=0.5, H(X|Y)=1.0, Zufluss=0.531004406411, L_pred=0.531004406411, Rest=5.34552942018e-51, I(X1;X0)=1.06200881282, I(X1;Y0)=0.531004406411
+     1 - h(p) = 0.531004406411
+  zwei autonome Teile (y kippt 1/4, e kippt 1/100): abgeschottet=True, Zeilen auf Fasern konstant=False
+     e=1.0, q=0.170337557631, H(X|Y)=1.0, Zufluss=-5.34552942018e-51, L_pred=0.919206864104, Rest=0.919206864104, I(X1;X0)=1.10792873964, I(X1;Y0)=0.188721875541
+     Formel q = (1-h(1/4)) / ((1-h(1/4)) + (1-h(1/100))) = 0.170337557631
+  Autor-Welt y' = y + Bern(1/4), e' = y: abgeschottet=True, Zeilen auf Fasern konstant=True
+     e=1.0, q=1.0, H(X|Y)=0.811278124459, Zufluss=0.0, L_pred=0.0, Rest=-5.34552942018e-51, I(X1;X0)=1.0, I(X1;Y0)=1.0
+     H(Y_(t-1) | E_t) = 0.0 bit (E haelt S' Vergangenheit verlustfrei); h(1/4) = 0.811278124459
+
+Gesamtlaufzeit 24.7 s

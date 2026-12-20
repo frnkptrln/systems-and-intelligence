@@ -1,0 +1,33 @@
+=== K3 (1): Satz 4.1, alle {0,1/2,1}-Kerne auf 4 Zustaenden, alle echten Faktoren ===
+{'pairs': 30225, 'closed': 2457, 'viol': 0}; 2.8 s
+
+=== K3 (2): Satz 4.3, Produktraum {0,1}^2 (Zustand 2y+e), beide Rollen ===
+{'cases': 4650, 'S_closed': 530, 'corr': 276, 'corr_E_open': 268, 'corr_E_closed_nonproduct': 8, 'corr_E_closed_product': 0, 'E_open_inflow_zero': 0, 'nocorr': 254, 'product_kernels': 12}; 0.3 s
+  Beispiel (E offen, S=e, E=y): Zeilen [['0', '1', '0', '0'], ['0', '0', '1', '0'], ['0', '1/2', '0', '1/2'], ['1', '0', '0', '0']], I(Y;E) = 0.0817041659455 bit
+  Beispiel (E abgeschottet, nicht Produkt, S=y, E=e): Zeilen [['1/2', '0', '0', '1/2'], ['1/2', '0', '0', '1/2'], ['1/2', '0', '0', '1/2'], ['0', '1/2', '1/2', '0']], I(Y;E) = 0.0817041659455 bit
+
+=== K3 (3): Beispiele ===
+Umgebung kopiert langsames S: y' = y + Bern(d), e' = y. S abgeschottet, I(Y;E) = 1 - h(d) -> 1 = H(Y):
+  d=1/4: S abgeschottet=True, I(Y;E)=0.188721875541, 1-h(d)=0.188721875541, Zufluss zu S=0.0, Zufluss zu E=0.811278124459
+  d=1/10: S abgeschottet=True, I(Y;E)=0.531004406411, 1-h(d)=0.531004406411, Zufluss zu S=-2.67276471009e-51, Zufluss zu E=0.468995593589
+  d=1/100: S abgeschottet=True, I(Y;E)=0.919206864104, 1-h(d)=0.919206864104, Zufluss zu S=0.0, Zufluss zu E=0.0807931358959
+  d=1/1000: S abgeschottet=True, I(Y;E)=0.988592242263, 1-h(d)=0.988592242263, Zufluss zu S=2.67276471009e-51, Zufluss zu E=0.0114077577375
+PR-Kern (16 Zustaende): irreduzibel=True, Teil 1 abgeschottet=True, Teil 2 abgeschottet=True, Produkt der Randkerne=False, I(S1;S2)=0.320396501211 bit
+
+=== K3 (4): Satz 4.4, Thermometer y' = e, e' = e + Bern(eps); Eigenanteil unter pi und mit Produktreferenz ===
+  eps=1/2: e(S) unter pi = 0.0, e_perp = 0.0, Zufluss unter pi = 1.0, Zufluss mit Produktreferenz = 1.0, H(X|Y) = 1.0
+  eps=1/4: e(S) unter pi = 0.188721875541, e_perp = 0.0, Zufluss unter pi = 0.811278124459, Zufluss mit Produktreferenz = 1.0, H(X|Y) = 0.811278124459
+  eps=1/10: e(S) unter pi = 0.531004406411, e_perp = 0.0, Zufluss unter pi = 0.468995593589, Zufluss mit Produktreferenz = 1.0, H(X|Y) = 0.468995593589
+  eps=1/100: e(S) unter pi = 0.919206864104, e_perp = 0.0, Zufluss unter pi = 0.0807931358959, Zufluss mit Produktreferenz = 1.0, H(X|Y) = 0.0807931358959
+  eps=1/1000: e(S) unter pi = 0.988592242263, e_perp = 0.0, Zufluss unter pi = 0.0114077577375, Zufluss mit Produktreferenz = 1.0, H(X|Y) = 0.0114077577375
+Vergleich e_perp an den Beispielen aus K2:
+  Autor-Welt: e = 1.0, e_perp = 1.0
+  zwei autonome Teile: e = 1.0, e_perp = 1.0
+  verrauschter Tausch: e = 0.0, e_perp = 0.0
+
+=== K3 (5): Satz 4.5, Perspektive als Bild ===
+  eta=0, eps=1/10: Pi_S diskret=True; H(X_0|Y_(0:k)): k=0: 0.46899559; k=1: 0.0; k=2: 0.0; k=4: 0.0; k=6: 0.0; k=8: 0.0; k=10: 0.0; untere Schranke H(X_0|Y_0,X_1) = 0.0
+  eta=1/10, eps=1/10: Pi_S diskret=True; H(X_0|Y_(0:k)): k=0: 0.68007705; k=1: 0.34744354; k=2: 0.25282847; k=4: 0.2328488; k=6: 0.23209329; k=8: 0.23206493; k=10: 0.23206387; untere Schranke H(X_0|Y_0,X_1) = 0.18656863
+  eta=1/4, eps=1/100: Pi_S diskret=True; H(X_0|Y_(0:k)): k=0: 0.81910718; k=1: 0.67412811; k=2: 0.56325816; k=4: 0.41517045; k=6: 0.33111124; k=8: 0.28385337; k=10: 0.2573412; untere Schranke H(X_0|Y_0,X_1) = 0.06559137
+
+Gesamtlaufzeit 3.4 s

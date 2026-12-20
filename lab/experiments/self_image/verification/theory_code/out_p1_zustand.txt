@@ -1,0 +1,35 @@
+=== P1 (1): Saetze 2.1, 2.2 ===
+n=3, Raster 1/2: {'kernels': 65, 'pairs': 195, 'lag_checks': 1365, 'viol_21': 0, 'viol_21_eq': 0, 'eq_lag_nonzero': 90, 'viol_21d': 0, 'w_checks': 585, 'w_pos': 390, 'viol_22': 0, 'eq_22': 45, 'viol_22_eq': 0, 'hxy_not_pos': 0}
+   kleinster Abstand H(X_t|Y_s) - H(X|Y) ohne Gleichheit: 0.22222222 bit; 0.1 s
+n=4, Raster 1/2: {'kernels': 2325, 'pairs': 30225, 'lag_checks': 211575, 'viol_21': 0, 'viol_21_eq': 0, 'eq_lag_nonzero': 4158, 'viol_21d': 0, 'w_checks': 90675, 'w_pos': 76440, 'viol_22': 0, 'eq_22': 2079, 'viol_22_eq': 0, 'hxy_not_pos': 0}
+   kleinster Abstand H(X_t|Y_s) - H(X|Y) ohne Gleichheit: 0.095238095 bit; 12.9 s
+n=3, Raster 1/4: {'kernels': 2072, 'pairs': 6216, 'lag_checks': 43512, 'viol_21': 0, 'viol_21_eq': 0, 'eq_lag_nonzero': 270, 'viol_21d': 0, 'w_checks': 18648, 'w_pos': 14172, 'viol_22': 0, 'eq_22': 135, 'viol_22_eq': 0, 'hxy_not_pos': 0}
+   kleinster Abstand H(X_t|Y_s) - H(X|Y) ohne Gleichheit: 0.0927175 bit; 2.2 s
+
+=== P1 (2): Satz 2.2, Umgebung allein (Produktform {0,1}^2, beide Rollen, Raster 1/2) ===
+{'cases': 13950, 'env_lossless': 76, 'viol': 0, 'min_margin': 0.0}
+
+=== P1 (3): Satz 2.3 ===
+  Thermometer eps=1/2: H(X|Y) = 1, h(eps) = 1
+  Thermometer eps=1/4: H(X|Y) = 0.81127812, h(eps) = 0.81127812
+  Thermometer eps=1/10: H(X|Y) = 0.46899559, h(eps) = 0.46899559
+  Thermometer eps=1/100: H(X|Y) = 0.080793136, h(eps) = 0.080793136
+  Thermometer eps=1/1000: H(X|Y) = 0.011407758, h(eps) = 0.011407758
+  Thermometer eps=1/1000000: H(X|Y) = 2.1374263e-05, h(eps) = 2.1374263e-05
+  fester Faktor auf 5 Zustaenden, Fasern {0,1}|{2,3,4}: Kern 'springe zum Vertreter der Zielfaser' + eps-Rauschen
+    eps=1/10: H(X|Y) = 0.365786 bit
+    eps=1/100: H(X|Y) = 0.0567505 bit
+    eps=1/1000: H(X|Y) = 0.00767056 bit
+    eps=1/100000: H(X|Y) = 0.000116571 bit
+  Rauschboden: 720 Zufallskerne (eigener Seed), Verletzungen 0, kleinstes Verhaeltnis zur verfeinerten Schranke 3.1634
+
+=== P1 (4): Satz 2.4 und 7.3, alle Fenster (Raster 1/2, n = 3, 4) ===
+n=3: {'pairs': 390, 'viol_HZ0gZ1': 0, 'viol_dp': 0, 'max_dp_dev': 2.220446049250313e-16, 'lossless': 12, 'perm_pairs': 12, 'viol_lossless_perm': 0, 'acyclic': 168, 'viol_enum': 0, 'viol_enumFA': 0, 'hK_pos': 378, 'viol_eps_range': 0, 'eps1': 57, 'viol_eps1_F0': 0, 'viol_F0_path': 0, 'F0_and_hKpos': 57, 'hT0_and_hKpos': 207}; 0.0 s
+n=4: {'pairs': 32550, 'viol_HZ0gZ1': 0, 'viol_dp': 0, 'max_dp_dev': 5.329070518200751e-15, 'lossless': 84, 'perm_pairs': 84, 'viol_lossless_perm': 0, 'acyclic': 13002, 'viol_enum': 0, 'viol_enumFA': 0, 'hK_pos': 32466, 'viol_eps_range': 0, 'eps1': 4692, 'viol_eps1_F0': 0, 'viol_F0_path': 0, 'F0_and_hKpos': 4692, 'hT0_and_hKpos': 10284}; 3.6 s
+
+Beispiele (Fenster):
+  14.12.: a->b->c, c->{a,c}; A={c,a}: h(K)=0.5, pi(A)=3/4, Verlust h(K)/pi(A)=0.666667, h(T_A)=0.666667, F_A=0
+  zwei Wege a->{b1,b2}->a', a'->{a,a'}; A={a,a'}: h(K)=0.75, pi(A)=3/4, Verlust h(K)/pi(A)=1, h(T_A)=0.666667, F_A=0.333333
+  4-Zyklus; A={a1,a2}: h(K)=0, pi(A)=1/2, Verlust h(K)/pi(A)=0, h(T_A)=0, F_A=0
+
+Gesamtlaufzeit 19.7 s

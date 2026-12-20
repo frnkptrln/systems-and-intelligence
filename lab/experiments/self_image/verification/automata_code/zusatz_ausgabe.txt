@@ -1,0 +1,56 @@
+Ay-Polani-Gewichtung: 9s
+eps=0.001: Front (e_AP, W_AP): 51/204(1.000; 0.000) 200(0.997; 0.000) 50(0.991; 0.051) 76(0.967; 0.112) 140(0.927; 0.201) 4(0.903; 0.229) 132(0.898; 0.244) 36(0.892; 0.247) 172(0.870; 0.366) 108(0.846; 0.517) 3(0.831; 3.090) 27(0.759; 3.306) 15/170(0.750; 3.850) 90(0.500; 3.894); Flaeche/m=0.799
+   bestes W_AP ab e_AP >= 0.95: 0.112 (76)
+   bestes W_AP ab e_AP >= 0.9: 0.229 (4)
+   groesstes e_AP mit W_AP > 0.01: 0.991 ([50])
+          e    e_u   e_AP   W_pi    W_u   W_AP
+rule                                          
+35    0.897  0.864  0.829  2.486  2.815  2.666
+3     0.885  0.830  0.831  3.053  2.872  3.090
+15    0.750  0.750  0.750  3.850  3.850  3.850
+90    0.500  0.500  0.500  3.894  3.894  3.894
+76    0.999  0.858  0.967  0.012  0.494  0.112
+164   0.993  0.598  0.869  0.021  2.100  0.335
+232   0.994  0.706  0.990  0.007  1.053  0.047
+43    0.970  0.742  0.673  0.151  2.863  1.572
+14    0.968  0.723  0.672  0.173  2.671  1.530
+11    0.957  0.714  0.676  0.266  2.773  1.446
+12    0.999  0.825  0.927  0.008  0.494  0.201
+19    0.994  0.841  0.991  0.011  0.687  0.045
+eps=0.01: Front (e_AP, W_AP): 51/204(1.000; -0.000) 200(0.978; 0.010) 76(0.964; 0.112) 19(0.958; 0.208) 50(0.956; 0.238) 23/77/178/232(0.940; 0.245) 172(0.864; 0.357) 108(0.841; 0.505) 35(0.835; 1.466) 3(0.832; 1.918) 34(0.785; 1.976) 162(0.784; 2.090) 15/170(0.750; 3.053) 90(0.500; 3.288); Flaeche/m=0.652
+   bestes W_AP ab e_AP >= 0.95: 0.238 (50)
+   bestes W_AP ab e_AP >= 0.9: 0.245 (23/77/178/232)
+   groesstes e_AP mit W_AP > 0.01: 0.964 ([76])
+          e    e_u   e_AP   W_pi    W_u   W_AP
+rule                                          
+35    0.881  0.865  0.835  1.405  1.535  1.466
+3     0.880  0.830  0.832  1.865  1.769  1.918
+15    0.750  0.750  0.750  3.053  3.053  3.053
+90    0.500  0.500  0.500  3.288  3.288  3.288
+76    0.992  0.858  0.964  0.036  0.460  0.112
+164   0.953  0.597  0.859  0.102  1.782  0.321
+232   0.959  0.707  0.940  0.067  0.919  0.245
+43    0.866  0.742  0.699  0.647  2.016  1.609
+14    0.863  0.724  0.695  0.683  1.800  1.440
+11    0.840  0.715  0.704  0.988  1.932  1.549
+12    0.990  0.826  0.926  0.027  0.460  0.190
+19    0.971  0.843  0.958  0.088  0.601  0.208
+Dichte Rechnung Regel 110, n=8, eps=0.1, m=3, k=0..10, beide Gewichtungen: max Abweichung zur eigenen Rekursion 5.3e-15 (22 Zeilen)
+Dichte Rechnung Regel 232, n=8, eps=0.001, m=4, k=0..10, beide Gewichtungen: max Abweichung zur eigenen Rekursion 2.7e-15 (22 Zeilen)
+Dichte Rechnung Regel 73, n=8, eps=0.01, m=2, k=0..10, beide Gewichtungen: max Abweichung zur eigenen Rekursion 6.2e-15 (22 Zeilen)
+Dichte Rechnung Regel 90, n=8, eps=0.01, m=4, k=0..10, beide Gewichtungen: max Abweichung zur eigenen Rekursion 7.1e-15 (22 Zeilen)
+Symmetrie: Regel 124 gegen Vertreter 110 (n=8, eps=0.01, k<=12): max Abweichung 1.8e-15
+Symmetrie: Regel 137 gegen Vertreter 110 (n=8, eps=0.01, k<=12): max Abweichung 2.7e-15
+Symmetrie: Regel 193 gegen Vertreter 110 (n=8, eps=0.01, k<=12): max Abweichung 1.8e-15
+Symmetrie: Regel 86 gegen Vertreter 30 (n=8, eps=0.01, k<=12): max Abweichung 1.8e-15
+Symmetrie: Regel 135 gegen Vertreter 30 (n=8, eps=0.01, k<=12): max Abweichung 1.8e-15
+Symmetrie: Regel 149 gegen Vertreter 30 (n=8, eps=0.01, k<=12): max Abweichung 1.8e-15
+Symmetrie: Regel 49 gegen Vertreter 35 (n=8, eps=0.01, k<=12): max Abweichung 3.6e-15
+Symmetrie: Regel 59 gegen Vertreter 35 (n=8, eps=0.01, k<=12): max Abweichung 3.6e-15
+Symmetrie: Regel 115 gegen Vertreter 35 (n=8, eps=0.01, k<=12): max Abweichung 4.4e-15
+Symmetrie: Regel 218 gegen Vertreter 164 (n=8, eps=0.01, k<=12): max Abweichung 7.6e-14
+m=2: Faelle mit Bild_1 >= 0.1 bit: 1637; Weltanteil > 0.42: 730; > 0.5: 397; Median 0.40; max 1.00
+m=3: Faelle mit Bild_1 >= 0.1 bit: 1659; Weltanteil > 0.42: 131; > 0.5: 43; Median 0.25; max 0.66
+m=4: Faelle mit Bild_1 >= 0.1 bit: 1674; Weltanteil > 0.42: 29; > 0.5: 0; Median 0.18; max 0.50
+n=12, eps=0.01: max Weltanteil je m: {2: 1.0, 3: 0.579, 4: 0.417}; Faelle > 0.5 je m: {2: 22, 3: 1, 4: 0}
+Red1 < 0 (n=12, m=4, eps=0.01): 154: -4.19e-01, 45: -3.89e-01, 30: -3.47e-01, 106: -2.44e-01, 26: -1.26e-01, 104: -2.24e-03, 72: -4.51e-04, 40: -6.01e-06, 8: -4.14e-06, 168: -2.11e-06, 160: -6.21e-07, 32: -6.02e-07, 136: -3.10e-07, 128: -5.93e-09

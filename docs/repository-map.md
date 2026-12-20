@@ -3,7 +3,7 @@
 **Status:** Orientation page. It describes the public notebook and the working repository behind it.
 
 Systems & Intelligence is a growing collection of essays, stories, logs, models,
-and research. The repository holds roughly 372,000 words across 318 Markdown files
+and research. The repository holds roughly 433,000 words across 325 Markdown files
 (the leads lane's intake files are not counted).
 
 The site offers several ways into that collection. Some pages present measured
@@ -16,7 +16,7 @@ provide selections; the navigation keeps the published collection accessible.
 
 | Layer | On the site | What you will find |
 |---|---|---|
-| Theory | 36 essays of 89 | Formal notes, conceptual essays, and research pages with their own status |
+| Theory | 36 essays of 90 | Formal notes, conceptual essays, and research pages with their own status |
 | Reference | 4, counted within the 36 above | Glossary, open problems, limitations, and claims boundaries |
 | Papers | 2 of 2 | 1 active submission draft and 1 archived early synthesis |
 | Stories | 20 of 20 | The original dossiers and a new standalone story |
@@ -65,7 +65,7 @@ chapters preserve an earlier way of telling the project. The published
 [From Rule to Mind](../book/09_from_rule_to_mind.md) is a course outline.
 [Begin with a Sound](synthesis.md) is the continuous reading entrance.
 
-### Theory essays not on the reading path — 53
+### Theory essays not on the reading path — 54
 
 The [full theory index](../theory/README.md) reaches sketches, specialized notes,
 and historical material as well as the published selection. Their individual

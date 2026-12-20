@@ -1,0 +1,25 @@
+=== K5 (1): Satz 6.2 ===
+  2 Kerne auf 3 Zustaenden: alle irreduzibel=True, paarweise verschieden=True
+     K_0 = [['5/14', '2/7', '5/14'], ['5/6', '0', '1/6'], ['0', '1', '0']], pi = ['35/79', '27/79', '17/79']
+     K_1 = [['4/9', '2/9', '1/3'], ['1/9', '1/3', '5/9'], ['1/9', '1/3', '5/9']], pi = ['1/6', '17/54', '14/27']
+     jede A-posteriori-Verteilung P(theta | X_t = x) nicht entartet: True; H(theta) = 1.0, H(theta | X_t) = 0.906111925679 bit
+     I(theta; X_(0:T)) fuer T = 0..7: 0.0938881, 0.378394, 0.581469, 0.714208, 0.810077, 0.873853, 0.917443, 0.946107
+     I(theta; Y_(0:T)) fuer sigma = {0,1}|{2}: 0.0730776, 0.190213, 0.295086, 0.384937, 0.469301, 0.542726, 0.608065, 0.665485
+     monoton wachsend: True; Teil <= Ganzes: True
+  3 Kerne auf 3 Zustaenden: alle irreduzibel=True, paarweise verschieden=True
+     K_0 = [['0', '1/2', '1/2'], ['1/4', '1/4', '1/2'], ['0', '1', '0']], pi = ['2/15', '8/15', '1/3']
+     K_1 = [['1/6', '0', '5/6'], ['3/4', '0', '1/4'], ['0', '1', '0']], pi = ['9/29', '10/29', '10/29']
+     K_2 = [['0', '5/6', '1/6'], ['4/11', '5/11', '2/11'], ['1/5', '3/5', '1/5']], pi = ['12/49', '253/441', '80/441']
+     jede A-posteriori-Verteilung P(theta | X_t = x) nicht entartet: True; H(theta) = 1.58496250072, H(theta | X_t) = 1.53638722554 bit
+     I(theta; X_(0:T)) fuer T = 0..7: 0.0485753, 0.35223, 0.604254, 0.777605, 0.916824, 1.02712, 1.11402, 1.18669
+     I(theta; Y_(0:T)) fuer sigma = {0,1}|{2}: 0.0205855, 0.110945, 0.252689, 0.364536, 0.459587, 0.549119, 0.627128, 0.695256
+     monoton wachsend: True; Teil <= Ganzes: True
+
+=== K5 (2): Satz 6.3, Beschreibung als Erhaltungsgroesse (reduzible Welt) ===
+  K irreduzibel: False; d ist Erhaltungsgroesse; Mischung der beiden stationaeren Verteilungen ist stationaer: True
+     Q_0 = [['4/9', '4/9', '1/9'], ['5/9', '0', '4/9'], ['1', '0', '0']], pi = ['81/142', '18/71', '25/142']
+     Q_1 = [['0', '1/6', '5/6'], ['1', '0', '0'], ['0', '2/5', '3/5']], pi = ['12/49', '12/49', '25/49']
+  Teil traegt d: H(d | Y_t) = 0.0 bit (H(d) = 1)
+  Teil traegt nur w: H(d | Y_t) = 0.890484306221 bit (H(d) = 1)
+
+Gesamtlaufzeit 0.2 s

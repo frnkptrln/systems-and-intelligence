@@ -13,7 +13,7 @@ Draft of 11 December 2026 (Frank, with Claude). Given a dynamics and in it a par
 
 Consequences sketched at the time: forgetting becomes formal (a perspective is a lossy map); in reversible dynamics the whole loses nothing, and loss exists only for parts; the whole has no environment and therefore no perspective; access to another perspective runs only through differences that cross the boundary ("I would have to listen to you").
 
-Left open then: the threshold in clause 2 ("self-dependence comes in degrees, and where the cut lies is the boundary criterion"), measurable in cellular automata; experience, which would need a postulate of its own; novelty. Added later: a fourth clause, Self-image (S carries an image of a whole in which S occurs), with the claim "a part cannot hold a lossless image of the whole to which it belongs". Clause 4 is not treated here.
+Left open then: the threshold in clause 2 ("self-dependence comes in degrees, and where the cut lies is the boundary criterion"), measurable in cellular automata; experience, which would need a postulate of its own; novelty. Added later: a fourth clause, Self-image (S carries an image of a whole in which S occurs), with the claim "a part cannot hold a lossless image of the whole to which it belongs". Clause 4 is treated in [`../self_image/`](../self_image/README.md).
 
 The question of the boundary criterion, as posed on 11 December: when does a single dynamics split into many mutually sealed perspectives?
 
