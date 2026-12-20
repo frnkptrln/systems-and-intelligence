@@ -1,0 +1,4 @@
+deterministischer 4-Zyklus a1->b1->a2->b2->a1, A={a1,a2} {'closed': False, 'e_hat': '1.0', 'e_do': '0.0', 'ob': '0.0', 'TE_ohne_N': '0.0', 'was': '0.0'}
+stochastisch (alle 1/2): a1->{a1,b1}, b1->{b1,a2}, a2->{a2,b2}, b2->{b2,a1} {'closed': False, 'e_hat': '1.0', 'e_do': '0.5', 'ob': '1.0', 'TE_ohne_N': '1.0', 'was': '0.0'}
+gemeinsame Tuer (abgeschottet) {'closed': True, 'e_hat': '1.0', 'e_do': '1.0', 'ob': '0.31127812', 'TE_ohne_N': '0.31127812', 'was': '0.0'}
+Spalten: e_hat = I(Z1;Z0,N0)/I(Z1;Z0,E0); e_do = Eigenanteil unter Eingriff; ob = I(Z1;N0|Z0); TE_ohne_N = I(Z1;E0|Z0) (Transferentropie in eigener Zeit, nur auf die eigene Spur bedingt); was = I(Z1;E0|Z0,N0)

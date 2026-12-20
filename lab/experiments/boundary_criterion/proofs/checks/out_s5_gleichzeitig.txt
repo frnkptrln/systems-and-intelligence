@@ -1,0 +1,50 @@
+=== S5 (1): erschoepfend, Omega = {0,1}^2, Eintraege in {0,1/2,1} ===
+{'kernels': 2325, 'both_closed': 23, 'viol_ns': 0, 'viol_autonomy': 0, 'corr_equal_time': 4, 'corr_process': 17, 'kernel_not_product': 17}; 0.6 s
+
+=== S5 (2)+(3): PR-Kern und Vergleichskerne mit gleichen Raendern ===
+Kontrolle: Kern zur Box a=b irreduzibel? False | CHSH = 2
+Isotrope Box v=1/2 ist Gleichmischung von 8 deterministischen lokalen Boxen: True
+--- PR: irreduzibel=True, nichtsignalisierend=True
+  CHSH unter Eingriff = 4  (E00,E01,E10,E11 = ['1', '1', '1', '-1'], unabhaengig von a1,a2: True)
+  CHSH beobachtet unter pi = 4
+  S1: abgeschottet=True, e=1.0, I(Y1;Y0)=0.188721875541 bit, I(Y1;X0)=0.188721875541 bit, Rand pi_i=['1/4', '1/4', '1/4', '1/4']
+  S2: abgeschottet=True, e=1.0, I(Y1;Y0)=0.188721875541 bit, I(Y1;X0)=0.188721875541 bit, Rand pi_i=['1/4', '1/4', '1/4', '1/4']
+  I(S1_t; S2_t) unter pi = 0.320396501211 bit
+--- isotrop v=7/10 (quantenrealisierbar): irreduzibel=True, nichtsignalisierend=True
+  CHSH unter Eingriff = 14/5  (E00,E01,E10,E11 = ['7/10', '7/10', '7/10', '-7/10'], unabhaengig von a1,a2: True)
+  CHSH beobachtet unter pi = 14/5
+  S1: abgeschottet=True, e=1.0, I(Y1;Y0)=0.188721875541 bit, I(Y1;X0)=0.188721875541 bit, Rand pi_i=['1/4', '1/4', '1/4', '1/4']
+  S2: abgeschottet=True, e=1.0, I(Y1;Y0)=0.188721875541 bit, I(Y1;X0)=0.188721875541 bit, Rand pi_i=['1/4', '1/4', '1/4', '1/4']
+  I(S1_t; S2_t) unter pi = 0.145495606512 bit
+--- isotrop v=1/2 (lokal): irreduzibel=True, nichtsignalisierend=True
+  CHSH unter Eingriff = 2  (E00,E01,E10,E11 = ['1/2', '1/2', '1/2', '-1/2'], unabhaengig von a1,a2: True)
+  CHSH beobachtet unter pi = 2
+  S1: abgeschottet=True, e=1.0, I(Y1;Y0)=0.188721875541 bit, I(Y1;X0)=0.188721875541 bit, Rand pi_i=['1/4', '1/4', '1/4', '1/4']
+  S2: abgeschottet=True, e=1.0, I(Y1;Y0)=0.188721875541 bit, I(Y1;X0)=0.188721875541 bit, Rand pi_i=['1/4', '1/4', '1/4', '1/4']
+  I(S1_t; S2_t) unter pi = 0.0722367547219 bit
+Klausel-Daten (Pi_S, Randkerne, Randverteilungen, e, I(Y1;Y0)) bei allen drei Kernen gleich: True
+Gesetz von (S^i_1..S^i_3) unter jedem do(X_0=w) bei allen drei Kernen gleich: True
+
+=== S5 (4): Leser R mit r' = a1 xor a2 (32 Zustaende) ===
+--- PR: irreduzibel=True
+  S1 abgeschottet: True | S2 abgeschottet: True | R abgeschottet: False
+  Klassen von Pi_R: 12
+--- isotrop v=1/2 (lokal): irreduzibel=True
+  S1 abgeschottet: True | S2 abgeschottet: True | R abgeschottet: False
+  Klassen von Pi_R: 12
+Start x1=x2=1, a1=a2=0, r=0: Gesetz von (R_1,R_2,R_3) unter PR: {(0, 1, 0): '7/16', (0, 1, 1): '9/16'}
+                                   unter isotrop v=1/2 (lokal): {(0, 0, 0): '15/128', (0, 0, 1): '17/128', (0, 1, 0): '45/128', (0, 1, 1): '51/128'}
+Gesetze von S1-, S2-Zukunft unter jedem Start bei beiden Boxen gleich: True
+
+=== S5 (5): lokal erzeugte Kerne (Mischung von Produkten lokaler Kerne): max CHSH <= 2 ===
+4 zufaellige lokal erzeugte Kerne: groesstes CHSH = 2 (2.0); 18.3 s
+Kontrolle des Optimierers: max CHSH(PR) = 4
+Kontrolle des Optimierers: max CHSH(isotrop v=7/10 (quantenrealisierbar)) = 14/5
+Kontrolle des Optimierers: max CHSH(isotrop v=1/2 (lokal)) = 2
+(10.9 s)
+
+=== S5 (6): Abschottung von Koordinatenmengen: Durchschnitt ja, Vereinigung nein ===
+abgeschottet: {'1': True, '2': True, '3': True, '12': False, '13': True, '23': True}
+  Teil 1: e = 1.0, I(Y1;Y0) = 0.188721875541 bit
+  Teil 2: e = 1.0, I(Y1;Y0) = 0.188721875541 bit
+Zufallskerne (bedingt unabhaengige Bits; Durchschnitt muss abgeschottet sein): {'kernels': 400, 'closed_pairs': 423, 'viol_intersection': 0, 'union_not_closed': 0}

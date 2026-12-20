@@ -1,0 +1,11 @@
+automata/pi_cache/
+automata/code/walls
+automata/code/markov
+automata/code/penetrate
+automata/code/halfset
+automata/code/setsim
+verification/automata_code/refute_bs
+verification/automata_code/wallprove
+verification/automata_code/r37_ringcycles
+verification/automata_code/r73_compartment
+*.witness*

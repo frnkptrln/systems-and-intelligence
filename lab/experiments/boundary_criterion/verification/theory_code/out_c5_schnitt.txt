@@ -1,0 +1,28 @@
+=== Tabelle e(S) gegen c: P(s'=1|s,e) = 1/4 + s/2 + c(2e-1)/8, e' = e mit 3/4 (bedingt unabhaengig) ===
+c=     0: e(S) = 1.0  Pi_S = [[0, 1], [2, 3]]  B = [[0, 1], [2, 3]]
+c=1/1000: e(S) = 0.9999996815  Pi_S = [[0], [1], [2], [3]]  B = [[0], [1], [2], [3]]
+c= 1/100: e(S) = 0.9999681492  Pi_S = [[0], [1], [2], [3]]  B = [[0], [1], [2], [3]]
+c=  1/10: e(S) = 0.9968296798  Pi_S = [[0], [1], [2], [3]]  B = [[0], [1], [2], [3]]
+c=   1/4: e(S) = 0.9806608835  Pi_S = [[0], [1], [2], [3]]  B = [[0], [1], [2], [3]]
+c=   1/2: e(S) = 0.9287510037  Pi_S = [[0], [1], [2], [3]]  B = [[0], [1], [2], [3]]
+c=     1: e(S) = 0.7833553761  Pi_S = [[0], [1], [2], [3]]  B = [[0], [1], [2], [3]]
+
+=== Beispiele aus 7.3 ===
+(a) symmetrisch: e = {'1': np.float64(0.0), '2': np.float64(0.0), '3': np.float64(0.0), '12': np.float64(0.55633), '13': np.float64(0.0), '23': np.float64(0.55633)}; strikte lokale Maxima = ['12', '23']; unvertraeglich = True; globales Maximum eindeutig = False
+(b) Symmetrie gebrochen: e = {'1': np.float64(-0.0), '2': np.float64(0.0), '3': np.float64(0.0), '12': np.float64(0.51761), '13': np.float64(0.0), '23': np.float64(0.32394)}; strikte lokale Maxima = ['12', '23']; unvertraeglich = True; globales Maximum eindeutig = True
+(c) b2 autonom, b1 und b3 von b2 getrieben: e = {'1': np.float64(0.29028), '2': np.float64(1.0), '3': np.float64(0.29028), '12': np.float64(1.0), '13': np.float64(0.34511), '23': np.float64(1.0)}; strikte lokale Maxima = ['13']; unvertraeglich = False; globales Maximum eindeutig = False
+
+=== Gegenbeispiel: exakte Abschottung mit eindeutigem globalem Maximum ===
+b2 autonom (Rauschen 1/8), b1' und b3' haengen von allen drei Bits ab: e = {'1': np.float64(0.22512), '2': np.float64(1.0), '3': np.float64(0.22512), '12': np.float64(0.78288), '13': np.float64(0.83746), '23': np.float64(0.78288)}; globales Maximum eindeutig = True (bei {2}, e = 1)
+  exakt: 2 abgeschottet (lumpbar) = True
+  exakt: 12 abgeschottet (lumpbar) = False
+  exakt: 23 abgeschottet (lumpbar) = False
+  exakt: 13 abgeschottet (lumpbar) = False
+
+=== Stichproben: 300 Kerne je Lauf ===
+A: Bits bedingt unabhaengig, P(b_i'=1|x) gleichverteilt aus {1/8..7/8} (wie Verfasser): 10 Laeufe zu 300; (min, Mittel, max): {'ge2': (297, 298.5, 300), 'inc': (268, 279.3, 288), 'uni': (300, 300.0, 300), 'allpairs': (206, 227.4, 245), 'none_strict': (0, 0.0, 0)}
+B: Bits bedingt unabhaengig, P(b_i'=1|x) ~ U(0,1): 10 Laeufe zu 300; (min, Mittel, max): {'ge2': (296, 297.9, 300), 'inc': (270, 278.5, 286), 'uni': (300, 300.0, 300), 'allpairs': (207, 230.4, 246), 'none_strict': (0, 0.0, 0)}
+C: allgemeine Kerne auf 8 Zustaenden, Zeilen ~ Dirichlet(1,...,1): 10 Laeufe zu 300; (min, Mittel, max): {'ge2': (293, 296.3, 299), 'inc': (259, 265.6, 275), 'uni': (300, 300.0, 300), 'allpairs': (197, 212.5, 228), 'none_strict': (0, 0.0, 0)}
+D: allgemeine Kerne, Zeilen ~ Dirichlet(0.3,...,0.3) (duenner): 10 Laeufe zu 300; (min, Mittel, max): {'ge2': (292, 295.3, 298), 'inc': (261, 267.9, 275), 'uni': (300, 300.0, 300), 'allpairs': (205, 221.4, 234), 'none_strict': (0, 0.0, 0)}
+(2.7 s)
+ge2: >= 2 strikte lokale Maxima; inc: zwei davon ueberlappen ohne Inklusion; uni: globales Maximum eindeutig; allpairs: alle drei Paare strikte lokale Maxima; Nachbarn ohne leere Menge und ohne das Ganze (wie Verfasser).

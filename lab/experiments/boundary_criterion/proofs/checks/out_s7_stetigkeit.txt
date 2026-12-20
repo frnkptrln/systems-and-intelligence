@@ -1,0 +1,35 @@
+=== S7 (1): K_eps; a1=0, a2=1 (Fenster A), x=2, y=3 ===
+a1 -> a2, x je 1/2; a2 -> a1, x je 1/2; x -> a2 (eps), y (1-eps); y -> a1 (1)
+eps=      1/2: abgeschottet=False C_door in [1.0, 1.0]  C_h in [0.321928, 0.321928]  Delta=0.251629  D=1.0  e_do=0.805402  F_A=0.68872188  pi=['2/7', '2/7', '2/7', '1/7']
+eps=     1/10: abgeschottet=False C_door in [1.0, 1.0]  C_h in [0.0548374, 0.0548374]  Delta=0.0506325  D=0.468996  e_do=0.968521  F_A=0.50072842  pi=['38/117', '22/117', '10/39', '3/13']
+eps=    1/100: abgeschottet=False C_door in [1.0, 1.0]  C_h in [0.00532423, 0.00532423]  Delta=0.00500691  D=0.0807931  e_do=0.997215  F_A=0.36182147  pi=['398/1197', '202/1197', '100/399', '33/133']
+eps=   1/1000: abgeschottet=False C_door in [1.0, 1.0]  C_h in [0.000530906, 0.000530906]  Delta=0.00050007  D=0.0114078  e_do=0.999727  F_A=0.33730094  pi=['3998/11997', '2002/11997', '1000/3999', '333/1333']
+eps=1/1000000: abgeschottet=False C_door in [1.0, 1.0]  C_h in [5.00673e-7, 7.19145e-7]  Delta=5.0e-7  D=2.13743e-5  e_do=1.0  F_A=0.33334062  pi=['3999998/11999997', '2000002/11999997', '1000000/3999999', '333333/1333333']
+eps=        0: abgeschottet=True  C_door in [0.0, 0.0]  C_h in [0.0, 0.0]  Delta=0.0  D=0.0  e_do=1.0  F_A=0.33333333  pi=['1/3', '1/6', '1/4', '1/4']
+
+=== S7 (2): e(S) nahe der iid-Menge; Zustand (s,e); P(s'=1|s,e) = 1/2 + alpha(s-1/2) + beta(e-1/2); e' ~ Bern(1/2) ===
+(alpha, beta) = t*(1,1), t = 1/10 .. 1/10000: e = ['0.49746602', '0.499975', '0.49999975', '0.5']  (Grenzwert 1^2/(1^2+1^2) = 1/2)
+(alpha, beta) = t*(1,2), t = 1/10 .. 1/10000: e = ['0.197534', '0.19997599', '0.19999976', '0.2']  (Grenzwert 1^2/(1^2+2^2) = 1/5)
+(alpha, beta) = t*(2,1), t = 1/10 .. 1/10000: e = ['0.7941608', '0.79994398', '0.79999944', '0.79999999']  (Grenzwert 2^2/(2^2+1^2) = 4/5)
+
+=== S7 (3): Familie c in [0,1]: P(s'=1|s,e) = 1/4 + s/2 + c(2e-1)/8; e behaelt seinen Wert mit 3/4 ===
+c=     0: e=1.0  I(Y1;X0|Y0)=-5.34553e-51  Pi_S=((0, 1), (2, 3))  Bisim=((0, 1), (2, 3))  lumpbar=True
+c=1/1000: e=0.9999996815  I(Y1;X0|Y0)=6.01123e-8  Pi_S=((0,), (1,), (2,), (3,))  Bisim=((0,), (1,), (2,), (3,))  lumpbar=False
+c= 1/100: e=0.9999681492  I(Y1;X0|Y0)=6.01124e-6  Pi_S=((0,), (1,), (2,), (3,))  Bisim=((0,), (1,), (2,), (3,))  lumpbar=False
+c=  1/10: e=0.9968296798  I(Y1;X0|Y0)=0.000601262  Pi_S=((0,), (1,), (2,), (3,))  Bisim=((0,), (1,), (2,), (3,))  lumpbar=False
+c=   1/4: e=0.9806608835  I(Y1;X0|Y0)=0.00376252  Pi_S=((0,), (1,), (2,), (3,))  Bisim=((0,), (1,), (2,), (3,))  lumpbar=False
+c=   1/2: e=0.9287510037  I(Y1;X0|Y0)=0.0151191  Pi_S=((0,), (1,), (2,), (3,))  Bisim=((0,), (1,), (2,), (3,))  lumpbar=False
+c=     1: e=0.7833553761  I(Y1;X0|Y0)=0.0617957  Pi_S=((0,), (1,), (2,), (3,))  Bisim=((0,), (1,), (2,), (3,))  lumpbar=False
+
+=== S7 (4): Maximum-Kriterium ueber Koordinatenteilmengen von {1,2,3} ===
+--- (a) b1'=b2+n1, b2'=b1+b3+n2, b3'=b2+n3 (mod 2), Rauschen je 1/8
+  e: {'1': '1.3958331e-50', '2': '0.0', '3': '1.3958331e-50', '12': '0.55633129', '13': '-9.2868208e-51', '23': '0.55633129'} | e(Ganzes) = 1
+  strikte lokale Maxima: ['12', '23'] | schwache: ['12', '13', '23'] | unvertraeglich (strikt): True
+--- (b) wie (a), aber Rauschen n1 = 1/8, n3 = 1/4 (Symmetrie gebrochen)
+  e: {'1': '0.0', '2': '6.705402e-51', '3': '0.0', '12': '0.51761098', '13': '0.0', '23': '0.32394454'} | e(Ganzes) = 1
+  strikte lokale Maxima: ['12', '23'] | schwache: ['12', '13', '23'] | unvertraeglich (strikt): True
+--- (c) b2'=b2+n2 autonom, b1'=b2+n1, b3'=b2+n3: Gleichstand bei e = 1
+  e: {'1': '0.29027727', '2': '1.0', '3': '0.29027727', '12': '1.0', '13': '0.34510692', '23': '1.0'} | e(Ganzes) = 1
+  strikte lokale Maxima: ['13'] | schwache: ['2', '12', '13', '23'] | unvertraeglich (strikt): False
+
+Zufallssuche (300 Kerne, Bits bedingt unabhaengig, P(b_i'=1|x) in {1/8..7/8}): {'kernels': 300, 'ge2_strict': 298, 'incompatible_strict': 281, 'unique_global': 300, 'no_strict': 0}; 1.9 s

@@ -1,0 +1,53 @@
+=== S1 Faktor: erschoepfende Pruefung auf Kernen mit Eintraegen in {0,1/2,1} ===
+Pruefungen je (Kern, Faktor sigma mit 2..n-1 Bloecken):
+  closed (Pi_S = sigma, ueber Zukunftsgesetze) == stark lumpbar == I(Y1;X0|Y0)=0 exakt;
+  e(S)=1 (hochgenau) <=> lumpbar bei Nenner>0; Nenner=0 => lumpbar;
+  Bisim feiner/gleich Pi_S feiner/gleich sigma; Pi_S lumpbar <=> Pi_S = Bisim;
+  Pi_S unabhaengig nachgerechnet ueber direkte Gesetze von (Y_1..Y_{n-1});
+  zwei-Schritt-Fassung: I(Y1,Y2;X0|Y0)=0 <=> lumpbar; Zaehlung 'schwach (Y Markov unter pi), nicht stark'.
+n=3: 65 irreduzible Kerne, 3 nichttriviale Faktoren je Kern, 0.1 s
+  pairs: 195
+  closed: 39
+  viol_equiv: 0
+  viol_e: 0
+  den_zero: 12
+  viol_order: 0
+  viol_lumpPi: 0
+  Pi_ne_bis: 0
+  Pi_lumpable_cases: 195
+  viol_prefix: 0
+  weak_not_strong: 6
+  viol_e2: 0
+  Beispiel schwach, nicht stark lumpbar: [['0', '1', '0'], ['1/2', '0', '1/2'], ['1/2', '0', '1/2']] sigma= ((0, 2), (1,))
+  Beispiel schwach, nicht stark lumpbar: [['0', '0', '1'], ['1/2', '1/2', '0'], ['1/2', '1/2', '0']] sigma= ((0, 1), (2,))
+n=4: 2325 irreduzible Kerne, 13 nichttriviale Faktoren je Kern, 20.1 s
+  pairs: 30225
+  closed: 2457
+  viol_equiv: 0
+  viol_e: 0
+  den_zero: 462
+  viol_order: 0
+  viol_lumpPi: 0
+  Pi_ne_bis: 0
+  Pi_lumpable_cases: 30225
+  viol_prefix: 0
+  weak_not_strong: 600
+  viol_e2: 0
+  Beispiel schwach, nicht stark lumpbar: [['0', '1', '0', '0'], ['0', '0', '1', '0'], ['1/2', '0', '0', '1/2'], ['0', '0', '1', '0']] sigma= ((0, 3), (1,), (2,))
+  Beispiel schwach, nicht stark lumpbar: [['0', '1', '0', '0'], ['0', '0', '1', '0'], ['1/2', '0', '0', '1/2'], ['1/2', '0', '0', '1/2']] sigma= ((0, 3), (1,), (2,))
+
+=== Beispiel: Pi_S ist nicht lumpbar (6 Zustaende) ===
+sigma-Bloecke: ((0, 1), (2, 3, 4), (5,))
+Pi_S      : ((0, 1), (2,), (3,), (4,), (5,))
+Bisim     : ((0,), (1,), (2,), (3,), (4,), (5,))
+Pi_S lumpbar? False | K(u,{y}) = 0  K(v,{y}) = 1
+Gesetz von (Y_1..Y_5) aus u und aus v gleich: True | Woerter mit P>0: 4
+abgeschottet (Pi_S = sigma)? False
+
+=== Zusatz: externes Gedaechtnis beim Faktor (Beobachtung ueber eigene Vergangenheit != Eingriff) ===
+pi = ['3/8', '1/8', '1/8', '3/8']
+abgeschottet (lumpbar)? False | Pi_S = ((0,), (1,), (2,), (3,))
+e(S) = I(Y1;Y0)/I(Y1;X0) = 0.5335374126   I(Y1;X0|Y0) = 0.164996291328 bit
+I(Y_{t+1}; X_t | Y_t)          = 0.164996291328 bit; exakt 0? False
+I(Y_{t+1}; X_t | Y_{t-1}, Y_t) = -5.34552942018e-51 bit; exakt 0? True
+Y Markov (Ordnung 1) unter pi? False
