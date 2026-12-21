@@ -1,0 +1,9 @@
+=== P7 (1): ECA, n=12, m=4, eps=0.01 ===
+  Regel 76: e(pi) = 0.9921, e_u = 0.8585, e_perp = 0.9643  (Iterationen 855, Residuum 9.7e-15, 0.1 s)
+  Regel 164: e(pi) = 0.9527, e_u = 0.5969, e_perp = 0.8593  (Iterationen 477, Residuum 9.3e-15, 0.1 s)
+  Regel 34: e(pi) = 0.7640, e_u = 0.8260, e_perp = 0.7846  (Iterationen 612, Residuum 9.3e-15, 0.1 s)
+  Regel 170: e(pi) = 0.7500, e_u = 0.7500, e_perp = 0.7500  (Iterationen 0, Residuum 0.0e+00, 0.0 s)
+  Regel 204: e(pi) = 1.0000, e_u = 1.0000, e_perp = 1.0000  (Iterationen 0, Residuum 0.0e+00, 0.0 s)
+
+=== P7 (2): Vorzeichen von e - e_u im Bericht (zusammenfassung.csv, n=12, m=4, eps=0.01) ===
+  e > e_u: 67 Klassen; e < e_u: 7 Klassen (18, 34, 38, 110, 126, 146, 154); gleich: 6

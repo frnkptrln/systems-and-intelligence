@@ -1,0 +1,13 @@
+[A0] eps=0.001: 344 Konfigurationen gemeinsam, nA/nO gleich: True; max |eigen - Bericht|: P_A 1.7e-11, I_BO_A 3.2e-13, I_BE 5.0e-12, H_B_A 5.0e-12, maxD 4.9e-08, maxF 4.9e-08, maxL 4.3e-09
+[A0] eps=0.01: 344 Konfigurationen gemeinsam, nA/nO gleich: True; max |eigen - Bericht|: P_A 5.0e-13, I_BO_A 2.6e-13, I_BE 4.8e-12, H_B_A 5.0e-12, maxD 4.9e-07, maxF 4.9e-08, maxL 4.5e-08
+[A0] eps=0.1: 344 Konfigurationen gemeinsam, nA/nO gleich: True; max |eigen - Bericht|: P_A 5.0e-13, I_BO_A 4.9e-14, I_BE 5.0e-13, H_B_A 5.0e-12, maxD 3.6e-07, maxF 4.8e-09, maxL 5.0e-09
+[A0] Bericht eps=0: 344 Konfigurationen, Starts 105528, Abweichungen 0/0
+[A1] max I(B;O|A) bei eps=0.001: 0.322 (Regel 94, n=10, m=2); ueber alle eps: 0.322 (Regel 94, n=10, m=2)
+[A2] max I(B;E): 1.995 (Regel 73, n=12, m=3)
+[A3] eps=0.001: groesstes F_k (k<=24) 1.15e-02 (Regel 33), groesstes D_k 0.061 (Regel 94)
+[A3] eps=0.01: groesstes F_k (k<=24) 4.15e-02 (Regel 13), groesstes D_k 0.255 (Regel 13)
+[A3] eps=0.1: groesstes F_k (k<=24) 8.29e-03 (Regel 13), groesstes D_k 0.136 (Regel 13)
+[A4] eps=0.001: I(B;O|A) > 0.001 bit in 136 Konfigurationen; davon I > max F in 133 (97.8%); Median I/maxF = 2037; Verhaeltnis < 3 bei Regeln [np.int64(33), np.int64(164)]; < 1 bei [{'rule': 33, 'n': 10, 'm': 3}, {'rule': 33, 'n': 11, 'm': 3}, {'rule': 33, 'n': 12, 'm': 3}]
+[A5] eps=0.001, alle 344: max F > I(B;O|A) in 174 Faellen
+[A6] Tabelle 9: 429 von 429 Zellen stimmen
+[A7] Regel 73, n=12, m=3: |O|=1, Starts=16, I(B;E)=1.995, I(B;O|A)=6.6e-05, P(A)=0.029

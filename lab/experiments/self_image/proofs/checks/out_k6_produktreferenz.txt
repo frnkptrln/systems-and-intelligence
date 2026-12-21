@@ -1,0 +1,12 @@
+=== K6 (1): e_perp = 1 <=> abgeschottet, Produktraum {0,1}^2 ===
+{'cases': 4650, 'eperp_def': 4390, 'e_def': 4390, 'viol_eperp1_closed': 0, 'viol_e1_closed': 0, 'closed': 530, 'eperp_gt_e': 1468, 'eperp_lt_e': 1928, 'eperp_eq_e': 994}; groesste |e - e_perp| = 0.34037540078
+
+=== K6 (2): Schieberegister unter Produktreferenz ===
+  m=1, m'=2, eps=1/10: e_perp = 0.0, Zufluss (Produktreferenz) = 1.0, k=1: W_k = 1.0, I(Y_k;Y_0) = 0.0; k=2: W_k = 1.0, I(Y_k;Y_0) = 0.0; k=3: W_k = 0.713603042884, I(Y_k;Y_0) = 0.0
+  m=2, m'=4, eps=1/10: e_perp = 0.5, Zufluss (Produktreferenz) = 1.0, k=1: W_k = 1.0, I(Y_k;Y_0) = 1.0; k=2: W_k = 2.0, I(Y_k;Y_0) = 0.0; k=3: W_k = 2.0, I(Y_k;Y_0) = 0.0
+
+=== K6 (3): Thermometer unter Produktreferenz ===
+  eps=1/10: k=1: W_k = 1.0, I(Y_k;Y_0) = 0.0; k=2: W_k = 0.531004406411, I(Y_k;Y_0) = 0.0; k=3: W_k = 0.319922954272, I(Y_k;Y_0) = 0.0
+  eps=1/1000: k=1: W_k = 1.0, I(Y_k;Y_0) = 0.0; k=2: W_k = 0.988592242263, I(Y_k;Y_0) = 0.0; k=3: W_k = 0.979203855903, I(Y_k;Y_0) = 0.0
+
+Gesamtlaufzeit 3.5 s

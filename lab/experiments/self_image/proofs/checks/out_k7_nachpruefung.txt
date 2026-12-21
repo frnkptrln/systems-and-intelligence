@@ -1,0 +1,34 @@
+=== K7 (1): B1, gutes Zustandsbild bei e = 0 ===
+  eta=1/10: H(X|Y) = 0.468995593589 (h(eta) = 0.468995593589), I(Y1;Y0) = 0 exakt: True, e = 0.0, q = 0.0, Zufluss = 0.211081452139, I(Y1;X0) = 0.211081452139, Schranke 1 - H(X|Y)/I(Y1;X0) = -1.22187022515
+  eta=1/100: H(X|Y) = 0.0807931358959 (h(eta) = 0.0807931358959), I(Y1;Y0) = 0 exakt: True, e = 5.37603733314e-50, q = 0.0, Zufluss = 0.0248581301102, I(Y1;X0) = 0.0248581301102, Schranke 1 - H(X|Y)/I(Y1;X0) = -2.25016948329
+  eta=1/1000: H(X|Y) = 0.0114077577375 (h(eta) = 0.0114077577375), I(Y1;Y0) = 0 exakt: True, e = 0.0, q = 0.0, Zufluss = 0.00253082252872, I(Y1;X0) = 0.00253082252872, Schranke 1 - H(X|Y)/I(Y1;X0) = -3.50752970941
+
+=== K7 (2): B5, Fall (i) von 4.3 mit gemeinsamem Zufall ===
+  r=0: S abgeschottet=True, E abgeschottet=True, P(Y=E) = 3/4, I(Y;E) = 0.188721875541, Zufluss zu E = 0.0
+  r=1/20: S abgeschottet=True, E abgeschottet=False, P(Y=E) = 15/22, I(Y;E) = 0.097606717205, Zufluss zu E = 0.00195114859684
+  r=1/10: S abgeschottet=True, E abgeschottet=False, P(Y=E) = 5/8, I(Y;E) = 0.045565997075, Zufluss zu E = 0.0080164012527
+
+=== K7 (3): B12, Infimum 0 fuer einen festen echten Faktor (5 Zustaende, Fasern {0,1}|{2,3,4}) ===
+  eps=1/10: H(X|Y) = 0.365786 bit; pi(Nicht-Vertreter) = eps/5 exakt: True
+  eps=1/100: H(X|Y) = 0.0567505 bit; pi(Nicht-Vertreter) = eps/5 exakt: True
+  eps=1/1000: H(X|Y) = 0.00767056 bit; pi(Nicht-Vertreter) = eps/5 exakt: True
+  eps=1/100000: H(X|Y) = 0.000116571 bit; pi(Nicht-Vertreter) = eps/5 exakt: True
+
+=== K7 (4): B9, periodische irreduzible Kette (Klassen {0,1} -> {2,3} -> {0,1}) ===
+  irreduzibel=True; I(X_t;X_0), t = 1..20: 1.0337, 1.0013, 1.0001, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0
+  kleinster Wert ab t = 3: 1.0 bit
+
+=== K7 (5): B6, Schaerfe von W_k <= k Z fuer k >= 2 ===
+  n=3: {'pairs': 195, 'Zpos': 156, 'W_eq_kZ': 0, 'C_eq_kZ': 0}; 0.1 s
+  n=4: {'pairs': 30225, 'Zpos': 27768, 'W_eq_kZ': 0, 'C_eq_kZ': 48}; 31.7 s
+
+=== K7 (6): B2/B3, Fenster auf 4 Zustaenden ===
+  {'windows': 32550, 'open': 6972, 'retro_lt_inflow': 60, 'retro_lt_inflow_lossless': 12, 'hK_pos': 32466, 'F0': 4692, 'hT0': 10284, 'Eimg0': 1092, 'enum_checked': 12918, 'viol_enum': 0}; 13.8 s
+  Beispiele (bit): h(K), h(T_A) [letzter Besuch], H(E_m|Z_(m+1)) [Umgebung], h(K)/pi(A) [Weg], F_A [Exkursion bei bekanntem Vorzustand]
+   14.12., A = {c, a}: h(K) = 0.5, h(T_A) = 0.666666666667, H(E_m|Z_(m+1)) = 0.666666666667, h(K)/pi(A) = 0.666666666667, F_A = 0.0
+   14.12., A = {c}: h(K) = 0.5, h(T_A) = 0.0, H(E_m|Z_(m+1)) = 1.0, h(K)/pi(A) = 1.0, F_A = 1.0
+   zwei Wege, A = {a, a'}: h(K) = 0.75, h(T_A) = 0.666666666667, H(E_m|Z_(m+1)) = 1.0, h(K)/pi(A) = 1.0, F_A = 0.333333333333
+   a1 -> {a1, a2}, a2 -> b -> a3 -> a1, A = {a1, a2, a3}: h(K) = 0.4, h(T_A) = 0.5, H(E_m|Z_(m+1)) = 0.0, h(K)/pi(A) = 0.5, F_A = 0.0
+   4-Zyklus, A = {a1, a2}: h(K) = 0.0, h(T_A) = 0.0, H(E_m|Z_(m+1)) = 0.0, h(K)/pi(A) = 0.0, F_A = 0.0
+
+Gesamtlaufzeit 45.6 s
