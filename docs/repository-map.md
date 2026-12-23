@@ -20,7 +20,7 @@ provide selections; the navigation keeps the published collection accessible.
 | Reference | 4, counted within the 36 above | Glossary, open problems, limitations, and claims boundaries |
 | Papers | 2 of 2 | 1 active submission draft and 1 archived early synthesis |
 | Stories | 20 of 20 | The original dossiers and a new standalone story |
-| Logs | 21 working entries | The full numbered sequence, with its draft statuses retained |
+| Logs | 24 working entries | The full numbered sequence, with its draft statuses retained |
 | Benchmarks | 6 result pages | Five carry measured evidence; the sixth is a frozen, not-yet-run protocol |
 | Experiments | 5 result pages | Bounded experiments with committed results and stated limits |
 | Interactive | 3 | Browser pieces that invite you to change something |

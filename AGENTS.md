@@ -7,7 +7,7 @@ with the essays, stories and working logs that grew around it.
 
 ```bash
 python -m pip install -r requirements.txt -r requirements-dev.txt -r requirements-docs.txt
-python -m pytest -q                              # ~450 tests, a few minutes
+python -m pytest -q                              # ~500 tests, a few minutes
 python lab/tools/validate_links.py
 python lab/tools/validate_indexes.py
 python lab/tools/validate_math.py

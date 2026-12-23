@@ -137,7 +137,7 @@ def plot_veto_results():
         # Analyze terminal state
         if S[-1] < 0.05:
             ax.text(10, 0.5, "SYSTEM COLLAPSE", color='red', fontsize=14, fontweight='bold', alpha=0.8)
-        elif S[-1] > S_CRIT and scenario_name == "biological_veto":
+        elif S[-1] > S_CRIT and scen_id == "biological_veto":
             ax.text(10, 0.5, "HOMEOSTASIS STABILIZED", color='green', fontsize=14, fontweight='bold', alpha=0.8)
             
     axs[-1].set_xlabel("Time (Arbitrary Units)")

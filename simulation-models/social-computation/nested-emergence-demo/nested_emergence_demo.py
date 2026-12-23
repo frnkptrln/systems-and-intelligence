@@ -142,7 +142,8 @@ def bilinear_sample(field: np.ndarray, x: np.ndarray, y: np.ndarray, world_size:
 
 def lag_correlation(a: np.ndarray, b: np.ndarray, max_lag: int) -> tuple[np.ndarray, np.ndarray]:
     """
-    Compute correlation corr(a_t, b_{t-lag}) for lag in [-max_lag, +max_lag].
+    Compute correlation corr(a_t, b_{t+lag}) for lag in [-max_lag, +max_lag].
+    A positive lag means a leads b. Lags with fewer than 5 overlapping steps are 0.
     Returns (lags, corrs). Uses z-scored arrays.
     """
     if len(a) != len(b) or len(a) < 5:
@@ -156,6 +157,8 @@ def lag_correlation(a: np.ndarray, b: np.ndarray, max_lag: int) -> tuple[np.ndar
     corrs = np.zeros_like(lags, dtype=np.float64)
     n = len(aa)
     for i, lag in enumerate(lags):
+        if n - abs(lag) < 5:
+            continue
         if lag < 0:
             x = aa[-lag:]
             y = bb[: n + lag]
@@ -165,10 +168,7 @@ def lag_correlation(a: np.ndarray, b: np.ndarray, max_lag: int) -> tuple[np.ndar
         else:
             x = aa
             y = bb
-        if len(x) < 5:
-            corrs[i] = 0.0
-        else:
-            corrs[i] = float(np.mean(x * y))
+        corrs[i] = float(np.mean(x * y))
     return lags, corrs
 
 
