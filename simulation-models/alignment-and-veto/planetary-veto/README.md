@@ -62,12 +62,43 @@ We track three scenarios:
      threshold.
    - The run approaches a bounded regime under the chosen equations; this does not establish
      real-world homeostasis.
+   - *(Corrected 2026-12-24: the run does not approach a bounded regime. The substrate is depleted, as in
+     the other two scenarios. The veto stops the growth of $U$ but not the extraction, which is
+     proportional to the $U$ already reached. Regeneration is at most $0.02/4 = 0.005$ per time unit;
+     extraction starts at $0.05 \cdot 0.5 = 0.025$ or more, because five agents start at 0.1 or
+     above, and it cannot fall while $S > 0.01$. So every start the script can draw ends in collapse.
+     Over 30 seeds, $S$ falls below 0.05 at time 11.2 on average without regulation, 11.5 with the soft
+     constraint and 11.4 with the hard one.)*
 
 ### Running the Code
 
 ```bash
 python planetary_veto_simulation.py
 ```
+
+The numbers in the correction above come from this command, run in this directory:
+
+```bash
+python - <<'EOF'
+import numpy as np
+import planetary_veto_simulation as sim
+
+t = np.linspace(0, 20, 2001)
+times = []
+for seed in range(30):
+    np.random.seed(seed)
+    sim.GROWTH_RATES = np.random.uniform(0.08, 0.15, sim.N_AGENTS)
+    start = np.append(np.random.uniform(0.1, 0.3, sim.N_AGENTS), 1.0)
+    row = []
+    for scenario in ("unregulated", "semantic", "biological_veto"):
+        S = sim.odeint(sim.system_dynamics, start, t, args=(scenario,), hmax=0.05, mxstep=20000)[:, -1]
+        row.append(t[np.argmax(S < 0.05)] if (S < 0.05).any() else np.nan)
+    times.append(row)
+print("mean collapse time:", np.mean(times, axis=0).round(1), "depleted runs:", np.isfinite(times).sum(), "of 90")
+EOF
+```
+
+The solver may print a warning. It concerns the time after the collapse, where the equations are cut off at $S = 0$.
 
 ### A constraint-layer intuition, not a law
 
