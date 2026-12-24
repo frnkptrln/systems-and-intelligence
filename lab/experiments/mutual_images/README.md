@@ -1,7 +1,7 @@
 # Information for S: mutual images
 
 **Status:** Bounded working study with proofs and exact computations, 23–24 December 2026, independently verified with the exceptions named under [Checks](#checks). Not a repository claim.
-**Note:** [Mutual Images: When Two Parts Hold Each Other Without Loss](../../../theory/identity/mutual-images.md) states the results and what they mean. This folder holds the proofs, the cellular-automata study, both verification reports, the literature check, and the code and data behind them.
+**Note:** [Mutual Images: When Two Parts Hold Each Other Without Loss](../../../theory/identity/mutual-images.md) states the results and what they mean. This folder holds the proofs, a part of them also in Lean, the cellular-automata study, both verification reports, the literature check, and the code and data behind them.
 
 ## The question
 
@@ -31,7 +31,7 @@ Part 1 holds part 2 at offset k, or carries a lossless image of it, if the state
 | [`verification/theory.md`](verification/theory.md) | Independent verification of the theorems, with its own code in `verification/theory_code/` |
 | [`verification/automata.md`](verification/automata.md) | Independent verification of the automata study, with its own code and data in `verification/automata_code/` |
 | [`literature.md`](literature.md) | What is known, where, and what was not found |
-| [`lean/`](lean/README.md) | The theorems that depend only on which transitions are possible, stated and proved in Lean 4, with each statement beside the sentence of the note that it stands for |
+| [`lean/`](lean/README.md) | Most of the theorems that depend only on which transitions are possible, stated and proved in Lean 4, with each statement beside the sentence of the note that it stands for and a list of what is left out |
 
 The two verification reports and the literature check were written before their findings were worked into the proofs, the report and the note; the findings are marked *[after verification, …]* and *Literature:* in the proofs and *[after verification, finding …]* in the report. Section 7 of the theory verification is the later check of the corrected proofs.
 
@@ -96,7 +96,7 @@ The proofs and the automata study were each checked by an agent that had no part
 
 Theorems 2.8, 7.5 and 7.6, with the script `m8_round_trips.py` and the sentences that refer to them, were added later on 24 December, after all these readings; so far nobody but their author has checked them, except that the author of the literature supplement had reached 7.5 independently and read its proof. Three verdicts of the literature check (2.3, 6.2, 7.2) were compared with the literature a second time; for 6.2 the cited source could not be opened. Nobody has checked the others again or, with separate code, the counts over random families in the proofs and the walls. The two verifiers and the two readers are agents of one and the same model, so shared blind spots are not excluded. The reports mention no check by a human.
 
-The proofs of the theorems that depend only on which transitions are possible were written a second time in Lean and are checked by its kernel ([`lean/`](lean/README.md)). The statements held. The note lacked one hypothesis that the proofs name, that windows are nonempty; it has been added. Lean does not check that its statements say what the note says; they have to be read.
+Most of the theorems that depend only on which transitions are possible were proved a second time in Lean, whose kernel checks the proofs ([`lean/`](lean/README.md) lists the rest). The statements held. The note lacked one hypothesis that the proofs name, that windows are nonempty; it has been added. Lean does not check that its statements say what the note says; they have to be read.
 
 ## Provenance
 

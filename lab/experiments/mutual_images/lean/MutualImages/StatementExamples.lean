@@ -5,8 +5,8 @@ import MutualImages.StatementWindows
 # Mutual images: the examples of the note, statements
 
 Definitions and statements only; the proofs are in `Examples.lean`. The worlds are given by their possible steps,
-without probabilities. "The world generates randomness" (`h(K) > 0`) is: from some state two different next states
-are possible. The values of `h(K)` in the note are not formalized.
+without probabilities. That the world generates randomness (`h(K) > 0`) means here: from some state two different
+next states are possible. The values of `h(K)` in the note are not formalized.
 -/
 
 namespace MutualImages

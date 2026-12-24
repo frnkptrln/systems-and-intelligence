@@ -1,6 +1,6 @@
 # Mutual images in Lean
 
-The theorems of the note [Mutual Images](../../../../theory/identity/mutual-images.md) that depend only on which transitions of the world are possible, stated and proved in Lean 4. The project uses nothing but Lean itself, no Mathlib and no other library.
+Most of the theorems of the note [Mutual Images](../../../../theory/identity/mutual-images.md) that depend only on which transitions of the world are possible, stated and proved in Lean 4; the rest is listed under [Not formalized](#not-formalized). The project uses nothing but Lean itself, no Mathlib and no other library.
 
 Lean checks that the proofs prove the statements. It does not check that the statements say what the note says. For that reason the statements stand in three files without proofs, and the tables below set each one beside the sentence it stands for.
 
@@ -39,7 +39,7 @@ Statements in [`MutualImages/Statement.lean`](MutualImages/Statement.lean).
 | Lean | Sentence of the note, or place in the proofs | Difference |
 | --- | --- | --- |
 | `Theorem_3_1` | 3.1: "Part 1 holds part 2 at offset 0 if and only if part 2 is a coarsening of part 1. Two parts that hold each other at the same time are one part under two names; free parts never do." | none |
-| `Theorem_2_1_a` | 2.1: "Part 1 holds part 2 at offset k ≥ 1 if and only if no state of part 1 can be reached in k steps from world states in which part 2 differs." | for every integer k |
+| `Theorem_2_1_a` | 2.1: "Part 1 holds part 2 at offset k ≥ 1 if and only if no state of part 1 can be reached in k steps from world states in which part 2 differs." | for every integer k; close to the definition of `Holds`, because the step from zero loss to this condition is Lemma 1.1, which is not in Lean |
 | `Theorem_2_1_b` | proofs, 2.1(b) | only the counting (part 2 has at most as many states as part 1), not the inequality between the entropies |
 | `Theorem_2_1_c` | 2.1: "At an offset k ≥ 1, a sealed part holds at most its own coarsenings." | stronger: assumes only the weaker condition `Sealed` |
 | `Theorem_2_1_e` | 2.1, strictly positive kernel: "No part then holds any part at an offset k ≠ 0, not even itself" | none |
@@ -57,7 +57,7 @@ Statements in [`MutualImages/Statement.lean`](MutualImages/Statement.lean).
 | `Theorem_2_6_b` | 2.5, 2.6: exactly q steps occur "for no odd q" | adds that both offsets are q/2 modulo q, and that p = q is enough |
 | `Theorem_7_1` | 7.1: "If N parts all hold each other, with at least one round trip that is not zero, they read one periodic sequence at N positions" | adds 7.1(b) of the proofs: one lag p for all parts, and exactly at which offsets a part holds another |
 | `Theorem_7_3` | 7.3: "If the world consists of the N parts alone, every positive round trip takes at least q^(N−1) steps" | also for negative round trips; adds the deterministic cycle through q^N states, that p ≥ q^(N−1), and that p divides q^N (for two parts 2.5(b)) |
-| `Theorem_7_4_three_bits` | 7.4, on this bound: "three bits cannot" attain it | says more: every round trip that is not zero takes at least 8 steps, the bound is 4 |
+| `Theorem_7_4_three_bits` | 7.4: the bound is attained "with a single exception, three bits" | says more about three bits: every round trip that is not zero takes at least 8 steps, the bound is 4; nothing about the other cases |
 
 `HoldsBy_iff_runs`, in the same file, is a check of the definition of holding, not a statement of the note.
 
@@ -90,7 +90,8 @@ Statements in [`MutualImages/StatementExamples.lean`](MutualImages/StatementExam
 ## Not formalized
 
 - Everything that contains a probability or an entropy: that the loss of an image is zero exactly under the condition of Lemma 1.1; the entropy rate in the definition of news; 2.2; 2.3(b) and (h); sections 4, 5 and 8 of the proofs; the hitting distribution in 6.1(a); every value of h(K).
-- 2.4(a); the case of a prime q in 2.5(d); 2.6(c); 2.7; the example in 6.1(d); the classes in 6.2(a) and (b), 6.2(d), and the list of all examples on four states in 6.2(e); 6.3(c); 7.1(c); 7.2 except for three bits; 7.4(a), and the general condition in 7.4(b).
+- 1.2; 1.3(b); 1.4(ii), and in 1.4 that in a deterministic world no part carries news; 2.3(c); in 2.4(b), that 4 divides the period; in 2.6(b), that the pair runs through a cycle of length q²; 3.1(d).
+- 2.4(a); the case of a prime q in 2.5(d); 2.6(c); 2.7; 2.8; the example in 6.1(d); the classes in 6.2(a) and (b), 6.2(d), and the list of all examples on four states in 6.2(e); 6.3(c); 7.1(c); 7.2 except for three bits; 7.4(a), and the general condition in 7.4(b); 7.5; 7.6.
 - The automata section of the note.
 
 ## The proofs
@@ -120,7 +121,7 @@ Some proofs take another way than the appendix:
 
 ## Check outside Lean
 
-The definitions of a world, of holding at an offset, of free and sealed parts, of the phase, and of the last visit and the last sojourn of a window were written again as a short Python program, which is not in the repository. It evaluates them on all 65 and 2325 irreducible relations on 3 and 4 states that the study uses. (For the last visit it uses the criterion of `Theorem_6_1_b`.) The counts agree with those of the study, which come from exact probabilities and from entropies (`../proofs/checks/out_m1_state_images.txt`, `../proofs/checks/out_m4_windows.txt`):
+The definitions of a world, of holding at an offset, of free and sealed parts, of the phase, and of the last visit and the last sojourn of a window were written again as a short Python program, which is not in the repository. It evaluates them on the 65 and 2325 irreducible relations on 3 and 4 states with at most two possible next states per state, those that the study uses; without this restriction there are 144 and 25,696. (For the last visit it uses the criterion of `Theorem_6_1_b`.) The counts agree with those of the study, which come from exact probabilities and from entropies (`../proofs/checks/out_m1_state_images.txt`, `../proofs/checks/out_m4_windows.txt`):
 
 | Count | 3 states | 4 states |
 | --- | --- | --- |

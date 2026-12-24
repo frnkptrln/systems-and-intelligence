@@ -8,11 +8,12 @@ Sources: the note `theory/identity/mutual-images.md` ("note") and its proof appe
 `lab/experiments/mutual_images/proofs/proofs.md` ("proofs"). Theorem numbers are those of the proofs. Every
 statement quotes the sentence of the note that it stands for, or names the place in the proofs.
 
-What is formalized is the part of the theory that depends only on which transitions are possible. The note has a
-finite irreducible Markov chain with kernel `K`; here the world is a finite nonempty set of states with an
-irreducible relation `step`, and `step x z` stands for `K(x, z) > 0`. Every irreducible kernel gives such a
-relation, and every such relation comes from an irreducible kernel (for instance the uniform distribution on the
-possible next states). There are no probabilities, no entropies and no stationary distribution in this file.
+What is formalized is most of the part of the theory that depends only on which transitions are possible; the
+README of this folder lists the rest. The note has a finite irreducible Markov chain with kernel `K`; here the
+world is a finite nonempty set of states with an irreducible relation `step`, and `step x z` stands for
+`K(x, z) > 0`. Every irreducible kernel gives such a relation, and every such relation comes from an irreducible
+kernel (for instance the uniform distribution on the possible next states). There are no probabilities, no
+entropies and no stationary distribution in this file.
 
 Integers "modulo `P`" are written as integers together with the condition `(P : Int) ∣ a - b`, that is,
 `a ≡ b (mod P)`.
@@ -377,7 +378,8 @@ def Theorem_7_3 : Prop :=
       (∀ i j, i ≠ j → k i j + k j i ≠ 0 → q ^ (N - 1) ≤ (k i j + k j i).natAbs) ∧
       ∀ i p, IsSelfLag step (σ i) p → q ^ (N - 1) ≤ p ∧ p ∣ q ^ N
 
-/-- Note, on the bound `q^(N-1)` of 7.3: "three bits cannot" attain it "(7.4)". For three bits the bound is 4.
+/-- Note, on the bound `q^(N-1)` of 7.3: for `N ≥ 3` it is attained "with a single exception, three bits". For
+three bits the bound is 4.
 Here: in a closed world of three parts with two states each that all hold each other, every round trip that is not
 zero takes at least 8 steps, and the smallest self-determining lag is 8. -/
 def Theorem_7_4_three_bits : Prop :=
