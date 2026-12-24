@@ -357,7 +357,7 @@ Searched with alphaXiv and Consensus for mutual information between blocks, inte
 
 - Ay, N., Polani, D. (2008). Information flows in causal networks. *Adv. Complex Syst.* 11(1), 17–41. https://doi.org/10.1142/S0219525908001465 [EX, version SFI 06-05-014; the journal version and its example numbers not compared]
 - Breuer, T. (1995). The impossibility of accurate state self-measurements. *Philos. Sci.* 62(2), 197–214. https://doi.org/10.1086/289852 [EX]
-- de Bruijn, N. G. (1946). A combinatorial problem. *Nederl. Akad. Wetensch. Proc.* 49, 758–764. No DOI. [EX; text, author and session of 29 June 1946 checked, volume and pages not]
+- de Bruijn, N. G. (1946). A combinatorial problem. *Nederl. Akad. Wetensch. Proc.* 49, 758–764. No DOI. [EX; text, author and session of 29 June 1946 checked, volume and pages after the list of his publications at TU Eindhoven]
 - Derpich, M. S., Silva, E. I., Østergaard, J. (2013). Fundamental inequalities and identities involving mutual and directed informations in closed-loop systems. arXiv:1301.6427 [FT searched]. **Does not carry 2.3.**
 - El Gamal, A., Cover, T. M. (1980). Multiple user information theory. *Proc. IEEE* 68(12), 1466–1483. https://doi.org/10.1109/PROC.1980.11897 [NR]. DOI and last page now checked, content not.
 - Goguen, J. A., Meseguer, J. (1982). Security policies and security models. *1982 IEEE Symp. Security and Privacy*, 11–20. https://doi.org/10.1109/SP.1982.10014 [EX]. Last page according to dblp; Crossref lists only p. 11.
@@ -412,7 +412,7 @@ Seen only in abstracts and marked so above: Aldini, Bravetti and Gorrieri 2004; 
 ## What remains unchecked
 
 - **Content not seen:** El Gamal and Cover 1980; El Gamal 1981; Reichenbach 1956 (only excerpts through a search hit); Adler, Shields and Smorodinsky 1972; Rajski 1961; Focardi and Gorrieri 1995; Köpf and Basin 2007; Landauer and Redmond 1993; Penrose and Percival 1962.
-- **Bibliographically open:** the pages 303–305 of Massey; volume and pages of de Bruijn; the last page 460 of Leibniz in Loemker.
+- **Bibliographically open:** the pages 303–305 of Massey; the last page 460 of Leibniz in Loemker.
 - **DOI resolution** through doi.org itself.
 - **Example 6 of Ay and Polani** according to the working-paper version; whether it carries the same number in the journal is not checked.
 - **Fields with a thin search:** aggregated chains and Markov renewal processes (6.2, 6.3), stochastic realization (1.2), shift registers and counters (2.4), orthomorphisms and parity arguments (2.5), linear secret sharing (automata).

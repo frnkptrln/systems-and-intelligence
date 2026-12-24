@@ -61,7 +61,7 @@ The question of 16 December had four parts: when can one part hold the state of 
 | 1.4 | A part carries no news exactly when it is a function of the phase | proved; recomputed; added after verification (F7) | – | `m1` |
 | 2.1 | One-way image: criterion, counting, a sealed holder gains nothing, possible with news; never lossless at k ≠ 0 if K is strictly positive | proved; recomputed; (e) added after verification (U14) | not listed | `m1`, `m7` |
 | 2.2 | Self-memory ≤ I(Y¹;Y²) + H(Y¹) − H(Y²) + loss; a full image of a part of equal size is a replacement | rewriting (triangle inequality of conditional entropy); recomputed | not listed ("theorem about the swap" in the automata summary) | `m1` |
-| 2.3 | Mutually lossless ⇒ renamed delayed copies; with a nonzero round trip also readings of one clock, pair process deterministic, impossible if aperiodic, both open if the partitions differ; losses ≥ self-forgetting over the round trip | proved; recomputed | listed (2.3), "not found as a theorem"; made more precise | `m1` |
+| 2.3 | Mutually lossless ⇒ renamed copies, shifted in time; with a nonzero round trip also readings of one clock, pair process deterministic, impossible if aperiodic, both open if the partitions differ; losses ≥ self-forgetting over the round trip | proved; recomputed | listed (2.3), "not found as a theorem"; made more precise | `m1` |
 | 2.4 | Offsets (1,1): union sealed; free parts are two bits | proved; recomputed | listed (2.4), "not found" | `m1`, `m5` |
 | 2.5 | Closed two-part world: m ≥ q, equality iff q even | proved; recomputed | not listed | `m5` |
 | 2.6 | Free parts beside any rest: round trip ≥ q, equality only for even q; with a rest p need not divide q² | proved; recomputed; added after verification, from the verifier (E1) | not listed | `m7`, `m1` |
@@ -327,7 +327,7 @@ In words: what part 1 still knows about its own state k steps ago is at most wha
 
 Let $\sigma_1,\sigma_2$ be two factors and k, l ∈ ℤ with $L^{1\leftarrow2}_k=0$ and $L^{2\leftarrow1}_l=0$; let f, g be the functions with $Y^2_t=f(Y^1_{t+k})$ and $Y^1_t=g(Y^2_{t+l})$, and m = k + l. Then:
 
-- (a) **Renamed copies.** f: Σ₁ → Σ₂ and g: Σ₂ → Σ₁ are bijections. In particular $|\Sigma_1|=|\Sigma_2|$, $H(Y^1)=H(Y^2)$, and $Y^1_{t+k}=f^{-1}(Y^2_t)$: each part is a delayed, renamed copy of the other.
+- (a) **Renamed copies.** f: Σ₁ → Σ₂ and g: Σ₂ → Σ₁ are bijections. In particular $|\Sigma_1|=|\Sigma_2|$, $H(Y^1)=H(Y^2)$, and $Y^1_{t+k}=f^{-1}(Y^2_t)$: each part is a renamed copy of the other, shifted in time *[corrected after the reading of the English page]*.
 - (b) **Self-memory.** $I(Y^1_{t+k};Y^1_t)=I(Y^2_{t+l};Y^2_t)=I(Y^1;Y^2)$.
 
 If moreover m ≠ 0:
@@ -1041,13 +1041,13 @@ Only as far as the theorems reach. The strong thesis says that there is one cons
 
 4. **News goes one way at a time** *[F7]*. A lossless image of a part that carries news exists in one direction, for simultaneous parts (thermometer, 2.1(d)) and for windows (6.1(d)). It cannot be returned: if part 1 holds part 2 without loss at an offset k ≥ 0 and part 2 holds part 1 at an offset l ≥ 0 with k + l ≥ 1, then both are functions of the phase and neither carries news (2.3(d), Lemma 1.4). Quantitatively, the two losses together are at least what either part has forgotten about itself over the round trip (2.3(h)). For windows this is 6.3(a), without a quantitative form so far. The sentence depends on what "news" is measured against. With news as in Definition 7, new against the part's whole own past, it is a theorem. With "not determined by the part's own previous state", the measure that the first version used in its count for 2.1, it is false: by that measure the twisted swap carries something new in both directions at every step.
 
-5. **What of the other is private.** What never makes a difference for a perspective is private for it, and every image under intervention loses at least that (5.1, 5.3). No state of a perspective may hold an image of something that its trajectory still reveals (X3 in 5.2). For two windows that make up the whole world, the other is entirely private exactly when the perspective is sealed (5.4(d)): the privacy of the one is the deafness of the other. And whatever a window goes through during a sojourn reaches others only through the state in which it leaves (5.4(e)).
+5. **What of the other is private.** What never makes a difference for a perspective is private for it, and every image under intervention loses at least that (5.1, 5.3). No state of a perspective may hold an image of something that its trajectory still reveals (X3 in 5.2). For two windows that make up the whole world, the other is entirely private exactly when the perspective is sealed (5.4(d)): the privacy of the one is the deafness of the other. And whatever a window goes through during a sojourn reaches the other window only through the state in which it leaves (5.4(e)) *[corrected after the reading of the English page]*.
 
 6. **Correlation is not access** *[F1, U10]*. Perspectives can be correlated without holding images of each other under intervention: through a common source, through randomness that their hulls share in a step, be it between the two or between one of them and something the other hears (8.1(d)), or as readings of one clock (8.1, 8.2). A pure common source screens them off from each other by its whole path, not by its present state (8.2(b)). For the thesis this separates two things that "being perspectives of one process" might be taken to give: correlation, which does not need that the two listen to each other, though a common source must be heard by both; and an image of the other, which does.
 
 **What does not follow.**
 - None of the theorems mentions experience; they neither support nor refute the strong thesis. They say which mutual relations between perspectives a finite Markov dynamics allows.
-- Whether a deterministic exchange of exit states deserves to be called "knowing each other" is not decided here. The theorems say that it is all that mutual losslessness leaves.
+- Whether a deterministic exchange of exit states deserves to be called "knowing each other" is not decided here. The theorems say that it is all that mutual losslessness leaves two windows *[corrected after the reading of the English page]*.
 - The whole has no environment and, in the draft of 11 December, no perspective; nothing here concerns its image of itself (C section 8).
 - The numerical values of sections 4 and 5 depend on the reference. Independent of it, among references with full support, are $W_k=0$, losslessness and never-separation; $\bar W_k=0$ is not (X4) *[F4]*. The statements on windows are under the actual dynamics, except 5.4(d) and 6.2(d), which are about interventions *[U13]*.
 - The points above were checked against the theorems by the verifier, for the first version and again for this one; the additions after verification (Lemma 1.4, 2.6, 2.7, 7.4 and the parts named in section 0) have since been re-read and found correct (report, section 7). Points 2 and 4 rest on Lemma 1.4.
@@ -1081,7 +1081,7 @@ I have read none of the sources below. Bibliographic data, and what each source 
 
 - Ay, N., Polani, D. (2008). Information flows in causal networks. *Adv. Complex Syst.* 11(1), 17–41. doi:10.1142/S0219525908001465
 - Breuer, T. (1995). The impossibility of accurate state self-measurements. *Philosophy of Science* 62(2), 197–214. doi:10.1086/289852
-- de Bruijn, N. G. (1946). A combinatorial problem. *Nederl. Akad. Wetensch. Proc.* 49, 758–764. (Two letters only; volume and pages unconfirmed.)
+- de Bruijn, N. G. (1946). A combinatorial problem. *Nederl. Akad. Wetensch. Proc.* 49, 758–764. (Two letters only; volume and pages after the list of his publications at TU Eindhoven.)
 - Derpich, M. S., Silva, E. I., Østergaard, J. (2013). Fundamental inequalities and identities involving mutual and directed informations in closed-loop systems. arXiv:1301.6427. (According to the check it does not bear on 2.3.)
 - El Gamal, A., Cover, T. M. (1980). Multiple user information theory. *Proc. IEEE* 68(12), 1466–1483. doi:10.1109/PROC.1980.11897. (Not opened by the check; for the cut bound see El Gamal 1981, Xu and Raginsky 2017.)
 - Goguen, J. A., Meseguer, J. (1982). Security policies and security models. *1982 IEEE Symposium on Security and Privacy*, 11–20. doi:10.1109/SP.1982.10014

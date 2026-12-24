@@ -203,7 +203,7 @@ if __name__ == '__main__':
       f'code and confirms them ({VER}).')
     w(f'3. **Near blocks see each other.** For adjacent blocks the image after one step is λ_r(1 − h(ε)) in one direction and '
       f'λ_l(1 − h(ε)) in the other, with the rest averaged out or held fixed, exactly (proof in 3.1). All {len(two)} classes whose rule '
-      f'depends on both neighbours carry a mutual image of at least {0.25 * h01:.3f} bit per direction at ε = 0.01. With the gap the mutual '
+      f'depends on both neighbours carry a mutual image of at least {0.25 * h01:.4f} bit per direction at ε = 0.01. With the gap the mutual '
       f'image becomes rarer: on 12 cells with m = 2 it exceeds 0.01 bit in {ints(c01)} classes for d = 0 to 4, at ε = 0.1 in {ints(c1)}. '
       f'*Qualifier:* these counts are numbers for this ring, this threshold and this horizon. With k ≤ 48 they are {ints(c48)} at ε = 0.01. '
       f'Through the gap between the blocks alone, at horizons k ≤ d′ at which nothing can have come the other way round the ring, '
