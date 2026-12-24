@@ -1,0 +1,29 @@
+row,statement,value_in_the_section,recomputed,rounded,reproduced
+2,Classes whose rule depends on both neighbours,78,78,78,1
+3,"Their mutual image per direction, at least",0.230,0.229801716,0.230,1
+4,"Classes with a mutual image, d = 0 to 4",82,82,82,1
+4,"Classes with a mutual image, d = 0 to 4",74,74,74,1
+4,"Classes with a mutual image, d = 0 to 4",53,53,53,1
+4,"Classes with a mutual image, d = 0 to 4",42,42,42,1
+4,"Classes with a mutual image, d = 0 to 4",46,46,46,1
+5,The same at ε = 0.1,80,80,80,1
+5,The same at ε = 0.1,42,42,42,1
+5,The same at ε = 0.1,8,8,8,1
+5,The same at ε = 0.1,7,7,7,1
+5,The same at ε = 0.1,10,10,10,1
+8,"Shifts in symmetric position, 6 cells, ε = 0.001",0.971,0.9705861823,0.971,1
+9,"Shifts in symmetric position, 12 cells, ε = 0.01",0.684,0.6842619556,0.684,1
+12,One-sided classes,7,7,7,1
+15,Two-phase rules: correlation of the blocks,0.643,0.6426356581,0.643,1
+16,Two-phase rules: every image stays below,0.11,0.1043723998,upper bound,1
+17,Two-phase rules: correlation given the rest,0.0023,0.002269796827,0.0023,1
+19,G reaches up to,2.709,2.709371119,2.709,1
+23,"Without noise, behind walls, private in most states",23,23,23,1
+23,"Without noise, behind walls, private in most states",23,23,23,1
+23,"Without noise, behind walls, private in most states",24,24,24,1
+25,Kink under the product of the marginals from d = 2 on,0.704,0.7035535838,0.704,1
+25,Kink under the product of the marginals from d = 2 on,0.704,0.7035535838,0.704,1
+25,Kink under the product of the marginals from d = 2 on,0.704,0.7035535838,0.704,1
+26,Kink under u,0.737,0.7370640588,0.737,1
+28,"Rule 7, self-share under π",0.910,0.9104830437,0.910,1
+29,"Rule 7, mutual image at m = 3",0.661,0.6614426691,0.661,1

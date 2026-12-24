@@ -1,0 +1,5 @@
+rule,n,m,g,arrangement,G_positive_at_k,F_positive_at_k
+170,12,2,1,"with the flow, d = 1",2 3 4 14 15 16,2 3 4 14 15 16
+15,12,2,7,"with the flow, d = 1",2 3 4 14 15 16,2 3 4 14 15 16
+60,12,2,8,"with the flow, d = 0",1 2 3 5 6 7 9 10 11 17 18 19 21 22 23,1 2 3
+60,12,2,4,d = 4 (symmetric),5 6 7 13 14 15 17 18 19,

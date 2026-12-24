@@ -1,0 +1,4 @@
+eps,cases,G_exactly_zero,G_exactly_positive,positive_but_DG_below_1e12,positive_but_G_below_1e12_bit,positive_but_G_below_001_bit,largest_DG_on_exact_zeros,F_exactly_zero,F_zero_G_positive
+0.001,147840,14819,133021,2162,3515,19826,9.280770596e-16,18793,3974
+0.01,147840,14819,133021,1562,2453,20982,8.465450563e-16,18793,3974
+0.1,147840,14819,133021,774,6149,108329,2.91433544e-16,18793,3974

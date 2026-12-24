@@ -1,0 +1,17 @@
+n=13,14: {'verschluesselt': 252, 'davon vorhergesagt': 252, 'Vorhersage falsch': 0, 'gemischt': 0}
+Privatheit ohne Rauschen gegen Autor 4048 groesste Abw 0
+ohne Wand >.1 [(2, np.float64(0.125)), (37, np.float64(0.1201171875)), (57, np.float64(0.1171875)), (58, np.float64(0.10546875)), (62, np.float64(0.1259765625))] null 32
+Rauschfall bei k=24 [(12, np.int64(2), np.float64(7.778146346892873e-16))]
+232 k48 0.04709114806321118 0.10437239975664088
+schwellennah [(np.float64(4.941514784002378e-05), 41, 4), (np.float64(0.0003201829639844639), 30, 3), (np.float64(0.0003760923579403247), 54, 4)]
+['n', 'eps', 'best_same_horizon', 'classes', 'arrangements', 'k', 'self_at_k', 'best_separate_horizons', 'classes_separate', 'shift_symmetric_formula']
+7 0.001 (np.float64(0.649), 90, 3, 0, 2) (np.float64(0.9625), 170, 3, 0)
+7 0.01 (np.float64(0.5481), 90, 3, 0, 2) (np.float64(0.7632), 170, 3, 0)
+7 0.1 (np.float64(0.2655), 150, 2, 0, 1) (np.float64(0.2655), 150, 2, 0)
+9 0.001 (np.float64(0.6416), 170, 3, 1, 4) (np.float64(0.9547), 170, 3, 1)
+9 0.01 (np.float64(0.5088), 170, 3, 1, 4) (np.float64(0.722), 170, 3, 1)
+9 0.1 (np.float64(0.2655), 150, 2, 0, 1) (np.float64(0.2655), 150, 2, 0)
+11 0.001 (np.float64(0.6365), 170, 3, 2, 5) (np.float64(0.9473), 170, 3, 2)
+11 0.01 (np.float64(0.4813), 170, 3, 2, 5) (np.float64(0.6843), 170, 3, 2)
+11 0.1 (np.float64(0.2655), 150, 2, 0, 1) (np.float64(0.2655), 150, 2, 0)
+F im Kegel pi/pm2 2.7574933510958206 positiv aber G<=0.01 bei eps .01: 20982

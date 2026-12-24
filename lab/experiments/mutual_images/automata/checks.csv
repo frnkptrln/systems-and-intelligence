@@ -1,0 +1,64 @@
+check,quantities,cases,largest_deviation,tolerance,passed
+"Rule 204: Self = Rec = m(1 - h(eps_k)), F = G = FR = 0 (all references)","Rec, Self, F, G, FR",26250,2.7544633240950134e-13,1e-09,yes
+Rule 0: everything 0 for k >= 1 (all references),"Rec, Self, F, G, FR",25200,1.6239016324785599e-13,1e-09,yes
+"Rule 170: overlap formula (shift), uniform reference","Rec, Self, F, G, FR",5250,3.015365734881925e-13,1e-09,yes
+"Rule 15: overlap formula (shift), uniform reference","Rec, Self, F, G, FR",5250,3.015365734881925e-13,1e-09,yes
+"Additive classes (0, 15, 51, 60, 90, 105, 150, 170, 204): closed form over GF(2), uniform reference","Rec, Self, F, G",181440,3.3329502215201893e-13,1e-09,yes
+"Unconditional image, additive classes: closed form over GF(2), uniform reference",U,45360,1.3154070081290201e-14,1e-09,yes
+"Unconditional image: F recomputed by unbedingt.c agrees with wechsel.c (u, pi, pm3)",F,1386000,0.0,1e-10,yes
+Unconditional image at k = 0 under pi equals I(B1;B2) of the stationary rows,U,18480,3.29934948524858e-14,1e-10,yes
+"Unconditional image: U <= F under product references (u, pm3); U >= 0",largest excess,887040,1.8416229932655678e-13,1e-10,yes
+"Rules 15, 170: all references agree with u (pi uniform)","Rec, Self, F, G, FR",42000,0.0,1e-09,yes
+"Adjacent blocks, k = 1: F = G = lam_r (1 - h(eps)) and lam_l (1 - h(eps)); zero for d >= 1","F, G (u)",18480,9.781064846947629e-14,1e-09,yes
+"Light cone: G = 0 for k <= min(d, d') (all references)","G, DG",95040,6.834810495349999e-16,1e-12,yes
+"Light cone: F = 0 for k <= min(d, d') (product references u, pm3, pc)","F, DF",57024,3.7123082385899996e-15,1e-12,yes
+"For comparison, not a check: largest F inside the light cone under pi and pm2 (correlation, no image)",F,38016,2.75749335109581,inf,yes
+"Self-image study (m = 2, 3; n = 6..12): I1",I1,3696,5.080158516079791e-12,1e-10,yes
+"Self-image study (m = 2, 3; n = 6..12): Z",Z,3696,5.112577028398846e-12,1e-10,yes
+"Self-image study (m = 2, 3; n = 6..12): e",e,3696,9.030887149208411e-12,1e-10,yes
+"Self-image study (m = 2, 3; n = 6..12): I1_u",I1_u,3696,5.790035118025116e-12,1e-10,yes
+"Self-image study (m = 2, 3; n = 6..12): Z_u",Z_u,3696,5.0250914540583835e-12,1e-10,yes
+"Self-image study (m = 2, 3; n = 6..12): e_u",e_u,3696,5.057509966377438e-12,1e-10,yes
+"Self-image study (m = 2, 3; n = 6..12): Z_ap",Z_ap,3696,5.005995618034831e-12,1e-10,yes
+"Self-image study (m = 2, 3; n = 6..12): e_ap",e_ap,3696,8.905653992030693e-12,1e-10,yes
+"Self-image study (m = 2, 3; n = 6..12): W_u",W_u,3696,6.016520615048648e-12,1e-10,yes
+"Self-image study (m = 2, 3; n = 6..12): W_pi",W_pi,3696,5.25002263884744e-12,1e-10,yes
+"Self-image study (m = 2, 3; n = 6..12): W_ap",W_ap,3696,5.25002263884744e-12,1e-10,yes
+"Self-image study (m = 2, 3; n = 6..12): C",C,3696,4.9900084064802286e-12,1e-10,yes
+"Self-image study (m = 2, 3; n = 6..12): H_B",H_B,3696,5.000000413701855e-12,1e-10,yes
+"Self-image study (m = 2, 3; n = 6..12): H_pi",H_pi,3696,0.0,1e-10,yes
+Chain rule Rec = Self + FR + G,Rec - Self - FR - G,2217600,3.3679837976148083e-13,1e-10,yes
+Capacity: Rec <= m (1 - h(eps)),largest excess,2217600,1.13464793116691e-13,1e-10,yes
+Own memory plus image: Self + F <= Rec and Self + G <= Rec,largest excess,2217600,3.3304170542048076e-13,1e-10,yes
+"Product references (u, pm3, pc): F <= G",largest excess,1330560,2.9976021664879227e-13,1e-10,yes
+Non-negativity (rounding only),most negative value,2217600,1.63480054630347e-13,1e-10,yes
+Stationary: I(B1;B2) and I(B1;B2|R) symmetric under d <-> d',"I_OS, I_OS_R",18480,2.400857290751901e-14,1e-10,yes
+Residual ||pi P - pi||_1 (recomputed by wechsel),all pi,1848,5.809785e-14,1e-12,yes
+"Dense transition matrix: rule 110, n = 7, eps = 0.1, m = 3, k <= 6","Rec, Self, F, G, FR, DF, DG, stationary quantities; 5 references; U (u, pi, pm3)",532,4.98e-13,1e-09,yes
+"Dense transition matrix: rule 73, n = 8, eps = 0.01, m = 2, k <= 6","Rec, Self, F, G, FR, DF, DG, stationary quantities; 5 references; U (u, pi, pm3)",1330,4.99e-13,1e-09,yes
+"Dense transition matrix: rule 184, n = 6, eps = 0.001, m = 2, k <= 8","Rec, Self, F, G, FR, DF, DG, stationary quantities; 5 references; U (u, pi, pm3)",1026,4.82e-13,1e-09,yes
+"Dense transition matrix: rule 232, n = 6, eps = 0.01, m = 3, k <= 5","Rec, Self, F, G, FR, DF, DG, stationary quantities; 5 references; U (u, pi, pm3)",228,4e-13,1e-09,yes
+"Dense transition matrix: rule 30, n = 8, eps = 0.01, m = 3, k <= 5","Rec, Self, F, G, FR, DF, DG, stationary quantities; 5 references; U (u, pi, pm3)",684,4.99e-13,1e-09,yes
+"Forward batch (numpy): rule 110, n = 12, eps = 0.01, m = 2, k <= 6","Rec, Self, F, G, FR (u, pm3); U (u, pm3, pi)",702,4.685e-14,1e-09,yes
+"Forward batch (numpy): rule 232, n = 12, eps = 0.01, m = 2, k <= 6","Rec, Self, F, G, FR (u, pm3); U (u, pm3, pi)",702,2.243e-14,1e-09,yes
+"Forward batch (numpy): rule 7, n = 12, eps = 0.01, m = 3, k <= 6","Rec, Self, F, G, FR (u, pm3); U (u, pm3, pi)",546,4.863e-14,1e-09,yes
+"Forward batch (numpy): rule 30, n = 12, eps = 0.1, m = 2, k <= 6","Rec, Self, F, G, FR (u, pm3); U (u, pm3, pi)",702,4.108e-14,1e-09,yes
+"Forward batch (numpy): rule 90, n = 12, eps = 0.001, m = 3, k <= 6","Rec, Self, F, G, FR (u, pm3); U (u, pm3, pi)",546,2.252e-13,1e-09,yes
+"Forward batch (numpy): rule 73, n = 12, eps = 0.001, m = 2, k <= 6","Rec, Self, F, G, FR (u, pm3); U (u, pm3, pi)",702,5.462e-14,1e-09,yes
+"Forward batch (numpy): rule 7, n = 12, eps = 0.001, m = 2, k <= 12","Rec, Self, F, G, FR (u, pm3); U (u, pm3, pi)",1404,5.64e-14,1e-09,yes
+"Forward batch (numpy): rule 7, n = 12, eps = 0.01, m = 2, k <= 12","Rec, Self, F, G, FR (u, pm3); U (u, pm3, pi)",1404,4.863e-14,1e-09,yes
+"Forward batch (numpy): rule 5, n = 12, eps = 0.1, m = 2, k <= 6","Rec, Self, F, G, FR (u, pm3); U (u, pm3, pi)",702,6.04e-14,1e-09,yes
+Reflection and complement: non-representatives of 10 classes on 9 cells,"Rec, Self, F, G, FR; 5 references",412500,7.646590245732361e-14,1e-09,yes
+Exact tests: eps = 1/4 (CRT) and identity in eps (random residues) agree,"zG, zF",295680,0.0,0.0,yes
+Exact: first horizon with G > 0 = entry of S into the dependency cone of O,first horizon,6160,0.0,0.0,yes
+Exact: G = 0 at every horizon before the cone is entered,zG,11881,0.0,0.0,yes
+Exact: non-additive classes have G > 0 at every horizon from the entry on,zG,126620,0.0,0.0,yes
+Additive classes: GF(2) criterion (A_S = 0; Im A_S in Im A_R) against the exact tests,"zG, zF",15120,0.0,0.0,yes
+"Additive classes: ""F = 0 at all horizons, G > 0 at some"" for k <= 24 is the same set as over the full period",arrangements,420,0.0,0.0,yes
+"Unconditional image, additive classes: zero exactly where Im A_S lies in Im A_O + Im A_R (values <= 1e-12 there, >= 1e-4 elsewhere at eps <= 0.01)",U,45360,0.0,0.0,yes
+One-time-pad lemma (permutive classes): predicted zeros of F are exact zeros,zF,993,0.0,0.0,yes
+"Rules 30, 45, 106, 154: every exact zero of F with G > 0 is predicted by the lemma",zF,244,0.0,0.0,yes
+Floating point on exact zeros of G: total variation DG,DG,44457,9.28077059648e-16,1e-12,yes
+Floating point on exact zeros of G: |G|,G,44457,3.32697327242977e-16,1e-12,yes
+Floating point on exact zeros of F (u): total variation DF,DF,56379,3.66373598126e-15,1e-12,yes
+Floating point on exact zeros of F (u): |F|,F,56379,2.66785363520836e-15,1e-12,yes

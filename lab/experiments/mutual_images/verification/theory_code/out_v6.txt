@@ -1,0 +1,5 @@
+3 {'Paare': 16, 'wechselseitig': 10, 'verschieden': 6, 'frei': 0, 'frei (1,1)': 0, 'V (f)': 0, 'direkt gezaehlt': 10}
+4 {'Paare': 196, 'wechselseitig': 42, 'verschieden': 28, 'frei': 2, 'frei (1,1)': 2, 'V (f)': 0, 'direkt gezaehlt': 42}
+5 {'Paare': 2601, 'wechselseitig': 251, 'verschieden': 200, 'frei': 20, 'frei (1,1)': 0, 'V (f)': 0, 'direkt gezaehlt': 251}
+6 {'Paare': 40804, 'wechselseitig': 1100, 'verschieden': 898, 'frei': 60, 'frei (1,1)': 0, 'V (f)': 0}
+7 {'Paare': 767376, 'wechselseitig': 6126, 'verschieden': 5250, 'frei': 210, 'frei (1,1)': 0, 'V (f)': 0}

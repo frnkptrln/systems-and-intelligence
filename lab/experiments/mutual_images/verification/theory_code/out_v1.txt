@@ -1,0 +1,79 @@
+n=3
+  Kerne: 65
+  periodisch: 5
+  Tripel: 7280
+  einseitig verlustfrei, gleich gross: 362
+  verlustfrei: 647
+  wechselseitig: 632
+  wechselseitig m!=0: 270
+    verschiedene Partitionen: 24
+    davon h(K)>0: 0
+  verlustfrei k=0: 455
+  freie Paare: 0
+  verlustfrei k>=1: 96
+  "news" (Def. des Textes): 66
+  "news", aber gehaltener Teil liest nur die Phase (Rate 0): 30
+  "news" und wechselseitig verlustfrei mit l in 0..3: 12
+  "news" in deterministischer Welt: 30
+  (1,1): 5
+  k,l>=1: 63
+  VERLETZUNGEN:
+    1.1: 0
+    2.1b: 0
+    2.2: 0
+    2.2b nur gleiche Groesse: H gleich, Selbstgedaechtnis = I: 0
+    2.3h: 0
+    2.3a: 0
+    2.3b: 0
+    2.3c: 0
+    2.3e aperiodisch: 0
+    2.3d Phase: 0
+    2.3f: 0
+    3.1a: 0
+    3.1c: 0
+    2.1c: 0
+    4.3b einseitig, gleich gross: 0
+    2.4a: 0
+    4.3b: 0
+  0 s
+n=4
+  Kerne: 2325
+  periodisch: 117
+  Tripel: 3189900
+  einseitig verlustfrei, gleich gross: 36744
+  verlustfrei: 122361
+  wechselseitig: 42990
+  wechselseitig m!=0: 6246
+    verschiedene Partitionen: 720
+    davon h(K)>0: 144
+  verlustfrei k=0: 104625
+  freie Paare: 13950
+  verlustfrei k>=1: 8814
+  "news" (Def. des Textes): 7404
+  "news", aber gehaltener Teil liest nur die Phase (Rate 0): 1164
+  "news" und wechselseitig verlustfrei mit l in 0..3: 264
+  "news" in deterministischer Welt: 696
+  (1,1): 147
+  (1,1) frei: 12
+  k,l>=1: 1479
+  VERLETZUNGEN:
+    1.1: 0
+    2.1b: 0
+    2.2: 0
+    2.2b nur gleiche Groesse: H gleich, Selbstgedaechtnis = I: 0
+    2.3h: 0
+    2.3a: 0
+    2.3b: 0
+    2.3c: 0
+    2.3e aperiodisch: 0
+    2.3d Phase: 0
+    2.3f: 0
+    Rundweg |m|>=q (freie Teile): 0
+    3.1a: 0
+    3.1c: 0
+    2.1c: 0
+    4.3b einseitig, gleich gross: 0
+    2.4a: 0
+    2.4b: 0
+    4.3b: 0
+  13 s

@@ -1,0 +1,55 @@
+Checks for section 5 (privacy)
+==============================================================================
+
+F1: 2500 random kernels on {0,1}^3, conditionally independent coordinates, each bit depends on a random set of coordinates, transition probabilities in {0, 1/2, 1}
+  worlds 2500: P0 539, P1 896, P2 896, P3 897, P4(uniform) 916, P4(marginals of pi) 915, P5 1209
+  5.2 violations of P0=>P1: 0, P1=>P2: 0, P2=>P3: 0, P3=>P4(u): 0, P3=>P4(pi): 0, P3=>P5: 0
+  strictness seen in the family: P1 without P0: 357, P2 without P1: 0, P3 without P2: 1, P4(u) without P3: 19, P5 without P3: 312
+  5.1 equal on the observability space <=> equal laws of (Y1_1..Y1_(n-1)), all pairs of states: 250 worlds, violations 0
+  5.3 trajectory image <= H(class); loss of every image >= local private share >= global private share: violations 0 in 3750 checks
+  5.4(a) part 1 sealed but not everything private: 0; 5.4(c) lossless image at k = 1..3: 60, with something private left: 0
+  time 21.3 s
+
+F2: 800 random sparse kernels on {0,1}^3 (out-degree 1 to 3; common noise allowed)
+  worlds 800: P0 0, P1 0, P2 0, P3 0, P4(uniform) 0, P4(marginals of pi) 0, P5 1
+  5.2 violations of P0=>P1: 0, P1=>P2: 0, P2=>P3: 0, P3=>P4(u): 0, P3=>P4(pi): 0, P3=>P5: 0
+  strictness seen in the family: P1 without P0: 0, P2 without P1: 0, P3 without P2: 0, P4(u) without P3: 0, P5 without P3: 1
+  5.1 equal on the observability space <=> equal laws of (Y1_1..Y1_(n-1)), all pairs of states: 80 worlds, violations 0
+  5.3 trajectory image <= H(class); loss of every image >= local private share >= global private share: violations 0 in 1200 checks
+  5.4(a) part 1 sealed but not everything private: 0; 5.4(c) lossless image at k = 1..3: 0, with something private left: 0
+  time 29.1 s
+
+F3: 500 random kernels on {0,1} x {0,1} x {0,1,2}, conditionally independent coordinates
+  worlds 500: P0 110, P1 165, P2 165, P3 165, P4(uniform) 165, P4(marginals of pi) 165, P5 236
+  5.2 violations of P0=>P1: 0, P1=>P2: 0, P2=>P3: 0, P3=>P4(u): 0, P3=>P4(pi): 0, P3=>P5: 0
+  strictness seen in the family: P1 without P0: 55, P2 without P1: 0, P3 without P2: 0, P4(u) without P3: 0, P5 without P3: 71
+  5.1 equal on the observability space <=> equal laws of (Y1_1..Y1_(n-1)), all pairs of states: 20 worlds, violations 0
+  5.3 trajectory image <= H(class); loss of every image >= local private share >= global private share: violations 0 in 600 checks
+  5.4(a) part 1 sealed but not everything private: 0; 5.4(c) lossless image at k = 1..3: 6, with something private left: 0
+  time 111.5 s
+
+Explicit examples separating the notions (5.2)
+  X1 (P1 without P0): r1' = b, r2' = coin, a' = r2, b' = coin: 16 states, irreducible True, pi product: True
+    P0 False, P1 True, P2 True, P3 True, P4(u) True, P4(pi) True, P5 True; classes of 'never separated' on Sigma_2: [[0, 1]]
+    uniform reference: W_k (rest fixed) k=1..3: ['0', '0', '0']; Wbar_k (rest averaged): ['0', '0', '0']; I(Y1_(1:n);Y2_0|Y1_0,R_0), n=1..3: ['0', '0', '0']; H(class) = 0, private share 1
+  X2 (P2 without P1): rest undecided/stored 0/stored 1; b decides whether the coin for part 1 is drawn early or late: 12 states, irreducible True, pi product: True
+    P0 False, P1 False, P2 True, P3 True, P4(u) True, P4(pi) True, P5 True; classes of 'never separated' on Sigma_2: [[0, 1]]
+    uniform reference: W_k (rest fixed) k=1..3: ['0', '0', '0']; Wbar_k (rest averaged): ['0', '0', '0']; I(Y1_(1:n);Y2_0|Y1_0,R_0), n=1..3: ['0', '0', '0']; H(class) = 0, private share 1
+  X3 (P3 without P2): if the rest is idle, part 1 draws a coin and the rest stores b; then part 1 keeps or flips: 12 states, irreducible True, pi product: True
+    P0 False, P1 False, P2 False, P3 True, P4(u) True, P4(pi) True, P5 True; classes of 'never separated' on Sigma_2: [[0], [1]]
+    uniform reference: W_k (rest fixed) k=1..3: ['0', '0', '0']; Wbar_k (rest averaged): ['0', '0', '0']; I(Y1_(1:n);Y2_0|Y1_0,R_0), n=1..3: ['0', '0.333333', '0.333333']; H(class) = 1, private share 0
+  X4 (P4 without P3): one-time pad a' = b xor r, b' = coin, r' = coin: 8 states, irreducible True, pi product: True
+    P0 False, P1 False, P2 False, P3 False, P4(u) True, P4(pi) True, P5 False; classes of 'never separated' on Sigma_2: [[0], [1]]
+    uniform reference: W_k (rest fixed) k=1..3: ['1', '0', '0']; Wbar_k (rest averaged): ['0', '0', '0']; I(Y1_(1:n);Y2_0|Y1_0,R_0), n=1..3: ['1', '1', '1']; H(class) = 1, private share 0
+    X4 with a biased key, rho_R = (1/4, 3/4): Wbar_1 = 0.188722 bit (= 1 - h(1/4) = 0.188722), W_1 = 1
+  X5 (P5 without P3): relay a' = r, r' = b, b' = coin: 8 states, irreducible True, pi product: True
+    P0 False, P1 False, P2 False, P3 False, P4(u) False, P4(pi) False, P5 True; classes of 'never separated' on Sigma_2: [[0], [1]]
+    uniform reference: W_k (rest fixed) k=1..3: ['0', '1', '0']; Wbar_k (rest averaged): ['0', '1', '0']; I(Y1_(1:n);Y2_0|Y1_0,R_0), n=1..3: ['0', '1', '1']; H(class) = 1, private share 0
+  thermometer y' = e, e' = e + Bern(1/10), part 1 = y, part 2 = e (no rest): 4 states, irreducible True, pi product: False
+    P0 False, P1 False, P2 False, P3 False, P4(u) False, P4(pi) False, P5 False; classes of 'never separated' on Sigma_2: [[0], [1]]
+    uniform reference: W_k (rest fixed) k=1..3: ['1', '0.531004', '0.319923']; Wbar_k (rest averaged): ['1', '0.531004', '0.319923']; I(Y1_(1:n);Y2_0|Y1_0,R_0), n=1..3: ['1', '1', '1']; H(class) = 1, private share 0
+  thermometer with the roles exchanged, part 1 = e, part 2 = y: 4 states, irreducible True, pi product: False
+    P0 True, P1 True, P2 True, P3 True, P4(u) True, P4(pi) True, P5 True; classes of 'never separated' on Sigma_2: [[0, 1]]
+    uniform reference: W_k (rest fixed) k=1..3: ['0', '0', '0']; Wbar_k (rest averaged): ['0', '0', '0']; I(Y1_(1:n);Y2_0|Y1_0,R_0), n=1..3: ['0', '0', '0']; H(class) = 0, private share 1
+
+total time 111.8 s

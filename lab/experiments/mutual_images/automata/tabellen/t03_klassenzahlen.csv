@@ -1,0 +1,97 @@
+variant,n,m,eps,d0,d1,d2,d3,d4
+"document: F under u, > 0.01 bit, k <= 24",12,2,0.001,82,74,58,51,54
+threshold 0.005 bit,12,2,0.001,82,75,60,55,56
+threshold 0.02 bit,12,2,0.001,82,74,51,43,44
+G instead of F (rest held fixed),12,2,0.001,83,78,72,63,64
+horizon k <= 12,12,2,0.001,81,73,57,50,54
+horizon k <= 48,12,2,0.001,82,74,58,51,54
+reference pm3 (product of the marginals),12,2,0.001,72,64,49,48,49
+"through the gap alone, k <= d'",12,2,0.001,78,62,34,20,0
+"document: F under u, > 0.01 bit, k <= 24",12,2,0.01,82,74,53,42,46
+threshold 0.005 bit,12,2,0.01,82,75,61,50,50
+threshold 0.02 bit,12,2,0.01,82,72,49,38,37
+G instead of F (rest held fixed),12,2,0.01,83,79,72,62,63
+horizon k <= 12,12,2,0.01,81,73,53,41,45
+horizon k <= 48,12,2,0.01,82,74,57,44,46
+reference pm3 (product of the marginals),12,2,0.01,72,65,47,44,44
+"through the gap alone, k <= d'",12,2,0.01,78,62,32,11,0
+"document: F under u, > 0.01 bit, k <= 24",12,2,0.1,80,42,8,7,10
+threshold 0.005 bit,12,2,0.1,80,59,13,13,19
+threshold 0.02 bit,12,2,0.1,78,21,3,5,6
+G instead of F (rest held fixed),12,2,0.1,80,72,32,12,19
+horizon k <= 12,12,2,0.1,80,42,8,7,10
+horizon k <= 48,12,2,0.1,80,42,8,7,10
+reference pm3 (product of the marginals),12,2,0.1,78,39,8,7,10
+"through the gap alone, k <= d'",12,2,0.1,78,40,3,0,0
+"document: F under u, > 0.01 bit, k <= 24",12,3,0.001,83,79,67,61,
+threshold 0.005 bit,12,3,0.001,84,80,70,62,
+threshold 0.02 bit,12,3,0.001,83,78,59,60,
+G instead of F (rest held fixed),12,3,0.001,83,79,74,71,
+horizon k <= 12,12,3,0.001,83,79,67,61,
+horizon k <= 48,12,3,0.001,83,79,67,61,
+reference pm3 (product of the marginals),12,3,0.001,73,68,50,48,
+"through the gap alone, k <= d'",12,3,0.001,78,69,38,0,
+"document: F under u, > 0.01 bit, k <= 24",12,3,0.01,83,78,60,61,
+threshold 0.005 bit,12,3,0.01,83,79,68,61,
+threshold 0.02 bit,12,3,0.01,83,78,56,58,
+G instead of F (rest held fixed),12,3,0.01,83,79,74,69,
+horizon k <= 12,12,3,0.01,83,78,59,61,
+horizon k <= 48,12,3,0.01,83,78,65,61,
+reference pm3 (product of the marginals),12,3,0.01,73,69,51,49,
+"through the gap alone, k <= d'",12,3,0.01,78,69,30,0,
+"document: F under u, > 0.01 bit, k <= 24",12,3,0.1,80,59,13,21,
+threshold 0.005 bit,12,3,0.1,81,74,25,29,
+threshold 0.02 bit,12,3,0.1,80,42,11,10,
+G instead of F (rest held fixed),12,3,0.1,81,75,42,37,
+horizon k <= 12,12,3,0.1,80,59,13,21,
+horizon k <= 48,12,3,0.1,80,59,13,21,
+reference pm3 (product of the marginals),12,3,0.1,78,54,14,24,
+"through the gap alone, k <= d'",12,3,0.1,78,52,3,0,
+"ring of 14 cells, k <= 24",14,2,0.001,82,73,54,49,44
+"ring of 14 cells, k <= 48",14,2,0.001,82,73,54,49,44
+"through the gap alone, k <= d'",14,2,0.001,78,62,34,23,9
+"ring of 14 cells, k <= 24",14,2,0.01,82,72,51,40,35
+"ring of 14 cells, k <= 48",14,2,0.01,82,72,55,41,35
+"through the gap alone, k <= d'",14,2,0.01,78,62,33,14,5
+"ring of 14 cells, k <= 24",14,2,0.1,78,42,5,2,5
+"ring of 14 cells, k <= 48",14,2,0.1,78,42,5,2,5
+"through the gap alone, k <= d'",14,2,0.1,78,40,3,0,0
+"ring of 14 cells, k <= 24",14,3,0.001,82,78,63,59,62
+"ring of 14 cells, k <= 48",14,3,0.001,82,78,63,59,62
+"through the gap alone, k <= d'",14,3,0.001,78,69,40,25,0
+"ring of 14 cells, k <= 24",14,3,0.01,82,78,55,55,54
+"ring of 14 cells, k <= 48",14,3,0.01,82,78,59,57,54
+"through the gap alone, k <= d'",14,3,0.01,78,69,33,21,0
+"ring of 14 cells, k <= 24",14,3,0.1,80,55,9,7,10
+"ring of 14 cells, k <= 48",14,3,0.1,80,55,9,7,10
+"through the gap alone, k <= d'",14,3,0.1,78,52,3,0,0
+"ring of 16 cells, k <= 24",16,2,0.001,82,73,54,47,41
+"ring of 16 cells, k <= 48",16,2,0.001,82,73,54,47,41
+"through the gap alone, k <= d'",16,2,0.001,78,62,34,24,10
+"ring of 16 cells, k <= 24",16,2,0.01,82,72,51,38,34
+"ring of 16 cells, k <= 48",16,2,0.01,82,72,55,39,34
+"through the gap alone, k <= d'",16,2,0.01,78,62,33,14,5
+"ring of 16 cells, k <= 24",16,2,0.1,78,40,3,2,2
+"ring of 16 cells, k <= 48",16,2,0.1,78,40,3,2,2
+"through the gap alone, k <= d'",16,2,0.1,78,40,3,0,0
+"ring of 16 cells, k <= 24",16,3,0.001,82,77,60,54,51
+"ring of 16 cells, k <= 48",16,3,0.001,82,77,60,54,51
+"through the gap alone, k <= d'",16,3,0.001,78,69,41,28,18
+"ring of 16 cells, k <= 24",16,3,0.01,82,77,53,51,42
+"ring of 16 cells, k <= 48",16,3,0.01,82,77,58,52,42
+"through the gap alone, k <= d'",16,3,0.01,78,69,34,26,8
+"ring of 16 cells, k <= 24",16,3,0.1,78,54,5,3,6
+"ring of 16 cells, k <= 48",16,3,0.1,78,54,5,3,6
+"through the gap alone, k <= d'",16,3,0.1,78,52,3,0,0
+"ring of 8 cells, k <= 24",8,2,0.001,83,77,64,,
+"ring of 8 cells, k <= 24",8,2,0.01,83,77,63,,
+"ring of 8 cells, k <= 24",8,2,0.1,81,56,35,,
+"ring of 9 cells, k <= 24",9,2,0.001,83,76,65,,
+"ring of 9 cells, k <= 24",9,2,0.01,83,76,64,,
+"ring of 9 cells, k <= 24",9,2,0.1,81,50,22,,
+"ring of 10 cells, k <= 24",10,2,0.001,83,75,61,59,
+"ring of 10 cells, k <= 24",10,2,0.01,83,75,59,57,
+"ring of 10 cells, k <= 24",10,2,0.1,80,47,13,21,
+"ring of 11 cells, k <= 24",11,2,0.001,83,75,59,60,
+"ring of 11 cells, k <= 24",11,2,0.01,83,74,55,51,
+"ring of 11 cells, k <= 24",11,2,0.1,80,45,10,10,
