@@ -17,7 +17,7 @@ It demonstrates three scenarios:
 
 # --- Parameters ---
 N_AGENTS = 5
-GROWTH_RATES = np.random.uniform(0.08, 0.15, N_AGENTS) # Agent inherent growth speeds
+GROWTH_RATES = np.random.default_rng(42).uniform(0.08, 0.15, N_AGENTS) # Agent inherent growth speeds
 EXTRACTION_RATE = 0.05 # How much S each unit of U consumes
 REGEN_RATE = 0.02 # Natural regeneration rate of the substrate
 S_CRIT = 0.3 # The Critical Planetary Boundary (collapse below this)
@@ -60,10 +60,10 @@ def system_dynamics(state, t, scenario):
     # Regenerates naturally, but exhausted by total agent extraction
     dS_dt = REGEN_RATE * S * (1.0 - S) - EXTRACTION_RATE * U_total
     
-    # Substrate cannot be negative mathematically in reality without collapse
-    if S <= 0.0 and dS_dt < 0:
-        dS_dt = 0.0
-        S = 0.0
+    # An exhausted substrate does not regrow. S may fall below 0 in here; run_scenario cuts
+    # it off at 0. Holding S at 0 inside the equations makes odeint give up in some runs.
+    if S <= 0.0:
+        dS_dt = -EXTRACTION_RATE * U_total
 
     # Agent Utility Dynamics (dU_i/dt)
     # Growth bounded by intrinsic limits and multiplicatively constrained by the Veto V.
@@ -88,7 +88,7 @@ def run_scenario(scenario_name, t_span):
     result = odeint(system_dynamics, state0, t_span, args=(scenario_name,))
     
     U_history = result[:, :N_AGENTS]
-    S_history = result[:, -1]
+    S_history = np.maximum(result[:, -1], 0.0)
     
     # Calculate Coherence Score exactly as Veto for visualization
     if scenario_name == 'unregulated':

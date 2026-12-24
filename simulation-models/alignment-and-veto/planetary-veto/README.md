@@ -100,8 +100,6 @@ print("hard constraint depleted before soft:", int((np.array(times)[:, 2] < np.a
 EOF
 ```
 
-The solver may print a warning. It concerns the time after the collapse, where the equations are cut off at $S = 0$.
-
 ### A constraint-layer intuition, not a law
 
 If a system's continued operation depends on measured substrate variables, an independently enforced
