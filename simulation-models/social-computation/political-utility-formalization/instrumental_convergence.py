@@ -4,8 +4,8 @@ from matplotlib.animation import FuncAnimation
 import sys
 import os
 
-# Ensure core module can be imported
-sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..')))
+# The `core` package lives in lab/ at the repository root
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..', 'lab')))
 from core.minimal_agent import ConstrainedAgent
 from core.constraints import ThermodynamicState
 

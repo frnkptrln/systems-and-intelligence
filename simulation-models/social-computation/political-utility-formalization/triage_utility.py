@@ -19,7 +19,7 @@ def state_utility(economy, lives_saved, alpha=0.5, beta=0.5):
     """
     # Using log weighting to represent diminishing marginal returns
     # (The first 1% drop in GDP hurts less than the 10th 1% drop)
-    return alpha * np.log(max(economy, 0.01)) + beta * np.log(max(lives_saved, 0.01))
+    return alpha * np.log(np.maximum(economy, 0.01)) + beta * np.log(np.maximum(lives_saved, 0.01))
 
 def simulate_crisis():
     # A crisis restricts the total available "capacity" of the system.
