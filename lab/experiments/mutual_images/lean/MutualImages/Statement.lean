@@ -352,11 +352,13 @@ def ClosedAll (σ : (i : Fin N) → Ω → S i) : Prop :=
 end NParts
 
 /-- Note, Theorem 7.1: "If `N` parts all hold each other, with at least one round trip that is not zero, they read
-one periodic sequence at `N` positions".
+one periodic sequence at `N` positions; the offset at which one part holds another is the difference of their
+positions, up to multiples of the smallest positive round trip".
 Here: with the phase `D` of the world and any part `i₀` as the reference, there are a sequence `s` of period `d`,
 positions `θ j` and bijections `r j` (new names for the states) with `Y^j_t = r j (s (D (X_t) + θ j))` for every
 part `j`; `θ i₀ = 0`, and `θ j = k i₀ j` for the other parts. As in the proofs, 7.1(b): all parts have the same
-smallest self-determining lag `p`, and part `i` holds part `j` exactly at the offsets `n ≡ θ j - θ i (mod p)`. -/
+smallest self-determining lag `p`, and part `i` holds part `j` exactly at the offsets `n ≡ θ j - θ i (mod p)`. So
+the round trips of two parts are the multiples of `p`. -/
 def Theorem_7_1 : Prop :=
   ∀ (N : Nat) (Ω : Type u) (S : Fin N → Type u) (step : Ω → Ω → Prop) (σ : (i : Fin N) → Ω → S i)
     (k : Fin N → Fin N → Int), AllHoldEachOther step σ k →
