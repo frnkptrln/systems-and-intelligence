@@ -159,6 +159,8 @@
             image-rendering: pixelated;
             border: 1px solid var(--border-glass);
             transition: box-shadow 0.3s ease;
+            max-width: 100%;
+            height: auto;
         }
 
         #game-canvas:hover {
@@ -345,7 +347,7 @@
         /* ─── Responsive ─── */
         @media (max-width: 800px) {
             .container {
-                grid-template-columns: 1fr;
+                grid-template-columns: minmax(0, 1fr);
             }
         }
     </style>
