@@ -308,6 +308,17 @@
             box-shadow: 0 0 10px rgba(96, 160, 255, 0.4);
         }
 
+        /* Firefox; a shared selector list would void the rule in every browser */
+        input[type="range"]::-moz-range-thumb {
+            width: 14px;
+            height: 14px;
+            border: 0;
+            border-radius: 50%;
+            background: var(--accent-blue);
+            cursor: pointer;
+            box-shadow: 0 0 10px rgba(96, 160, 255, 0.4);
+        }
+
         .slider-value {
             font-family: 'JetBrains Mono', monospace;
             font-size: 0.75rem;
