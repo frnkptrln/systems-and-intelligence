@@ -1,6 +1,6 @@
 # Literature check: mutual images
 
-As of 24 December 2026. Checked against [`proofs/proofs.md`](proofs/proofs.md) (at that time 21 theorems, 3 lemmas), [`automata/report.md`](automata/report.md) and the table "What is new and what is known" in the German document of 16 December (not in this repository). Form as in the checks on the boundary criterion and the self-image ([`../boundary_criterion/literature.md`](../boundary_criterion/literature.md), here **LC-G**, and [`../self_image/literature.md`](../self_image/literature.md), here **LC-S**). The checker had no part in the note. Statements that were added to the proofs after this check have no verdict here; section 0 of the proofs lists them.
+As of 24 December 2026. Checked against [`proofs/proofs.md`](proofs/proofs.md) (at that time 21 theorems, 3 lemmas), [`automata/report.md`](automata/report.md) and the table "What is new and what is known" in the German document of 16 December (not in this repository). Form as in the checks on the boundary criterion and the self-image ([`../boundary_criterion/literature.md`](../boundary_criterion/literature.md), here **LC-G**, and [`../self_image/literature.md`](../self_image/literature.md), here **LC-S**). The checker had no part in the note. Statements that were added to the proofs after this check have no verdict here; section 0 of the proofs lists them. *[Added later on the same day: the [supplement](#supplement-24-december-2026) has a verdict for 1.4, 2.1(e), 2.6 to 2.8, 4.2(f), 7.4 to 7.6 and 8.1(d).]*
 
 **Verdicts:** *known* (stated as such in the literature, with the place) · *known in its core* (the step that carries the statement is there; wording or framework differ; "known in substance" in LC-G) · *not found in this form* (with a note of what was searched for, and where). "Not found" means only that; it says nothing about priority.
 
@@ -417,3 +417,213 @@ Seen only in abstracts and marked so above: Aldini, Bravetti and Gorrieri 2004; 
 - **Example 6 of Ay and Polani** according to the working-paper version; whether it carries the same number in the journal is not checked.
 - **Fields with a thin search:** aggregated chains and Markov renewal processes (6.2, 6.3), stochastic realization (1.2), shift registers and counters (2.4), orthomorphisms and parity arguments (2.5), linear secret sharing (automata).
 - **Own derivations** (assignment of 2.5, 7.2, 7.3 to I-cycles; short proof of 2.3(d), (e); side finding on 7.3) have been cross-checked by no one.
+
+---
+
+## Supplement, 24 December 2026
+
+Added later on the same day by another checker, who had no part in the note, the proofs or the check above. It covers the statements written after that check (1.4, 2.1(e), 2.6 to 2.8, 4.2(f), 7.4 to 7.6, 8.1(d)), the fields in which the search was thin, and a second reading of the sources behind 2.3, 6.2 and 7.2. The text above is unchanged except for one dated pointer. Verdicts, reading depth and "own derivation" are used as above; the own derivations of this supplement have not been cross-checked either.
+
+### Result
+
+**Known, or known in its core:**
+
+1. **2.1(e) is known,** in the language of common information: two variables whose joint law leaves out no combination have no non-constant function in common (Yu and Tan 2022).
+2. **1.4 is known in its core.** It is standard for tail σ-fields and Markov shifts, as the proofs say themselves.
+3. **7.4(a) is known in its core for two letters, and there for every N ≥ 4.** The object has a name, *self-dual sequence*: a shift turns the sequence into itself plus a constant (Etzion 2025a, 2025b). For other alphabets single examples are printed; the answer for every (q, N), now Theorem 7.5, I did not find; it is not in Cooper and Graham 2004 or in the papers citing it that were read.
+4. **4.2(f) and 8.1(d) are known in their core** (Xu and Raginsky 2017; Eichler 2012).
+5. **The criterion im A₂ ⊆ im A_R for additive rules**, above "not found in this form", is known in its core: the leakage of a linear scheme is a difference of two dimensions.
+
+**Not found in this form:** 2.6, 2.7, 2.8, 7.4(b), 7.5 for every (q, N), and 7.6; the parity step in 2.6(b) is known, and so are most steps in the proof of 7.5. For 6.2 and 6.3 the verdict stays, now on excerpts from the neighbouring field instead of abstracts.
+
+**The three verdicts read again hold.** For 7.2 the credit was incomplete: existence for every alphabet goes back to Martin 1934, before de Bruijn. For 6.2 the source named above could again not be opened.
+
+**Nothing that was read contradicts** the statements concerned.
+
+**Count.** Of now 31 statements (27 theorems, 4 lemmas), **1 is known, 16 are known in their core, 14 were not found in this form**. One verdict counts per theorem, as above; 2.1, 4.2 and 8.1 were counted already, so their added parts change nothing.
+
+### Procedure
+
+- Each statement was first put into the terms of the neighbouring fields: tail σ-fields and zero-entropy factors; common information and zero-error capacity; complete mappings and transversals; de Bruijn cycles with gaps, perfect factors and perfect maps, linear complexity, self-dual sequences, single-track codes; cut bounds and transfer entropy; graphical models for time series; aggregated Markov chains, gateway states and semi-Markov models; linear secret sharing and network coding.
+- Searched with web search and Consensus; full texts read through alphaXiv or from open pages of the authors. Citations followed in both directions from Cooper and Graham 2004 (10 citing papers at Semantic Scholar, 7 at OpenAlex, gone through by title; those that bear on the question were read, except Freij 2015) and from the papers on perfect factors and self-dual sequences.
+- Bibliographic data compared with Crossref and arXiv; none of the records is marked as retracted. `doi.org` itself is still blocked in this environment.
+- **Could not be opened:** the publisher's full texts at ScienceDirect (abstract pages only), Freij 2015 at Springer, Colquhoun and Hawkes 1987, and copies at DTIC, CORE and a university repository. None of this was circumvented.
+
+### 1.4 News
+
+**Verdict:** known in its core. The proof in the text is elementary and complete.
+
+- (i) ⇔ (iii), the parts of entropy rate 0 are the functions of the phase: Daon 2013 [EX], Theorem 1.1 (p. 3) with Lemma 2.1 (p. 4, credited to Adler, Shields and Smorodinsky 1972): an irreducible Markov measure is a Bernoulli scheme times a finite rotation; a factor of entropy 0 lies in the rotation (own derivation). For period 1: Bradley 2005 [EX], Theorem 3.1.
+- What the remote past fixes: Blackwell and Freedman 1964 [NR], given in Grabchak and Sonin 2020 [EX] as Fact 2 (p. 3): for a recurrent chain started in one state, every tail event has probability 0 or 1.
+- The inequality H(Y_t | X_(t−j)) ≤ j·h(Y) is one line with the chain rule and the known lower bound H(Y_n | Y_1, …, Y_(n−1), X_0) ≤ h(Y): Cover and Thomas, Theorem 4.5.1, read as Lemma 8 (p. 7) in Geiger and Temmel 2014 [EX] (own derivation).
+
+### 2.1(e) No lossless image under a strictly positive kernel
+
+**Verdict:** known, in the language of common information.
+
+- Yu and Tan 2022 [EX], Proposition 3.2.3 (pp. 45 f.): the common information of Gács and Körner is positive exactly if f(X) = g(Y) for two non-constant functions. The remark that closes Section 3.2.3 (p. 46): it is zero for every law with full support on the product. For X = X_t and Y = X_(t+k) this is 2.1(e).
+- The same follows from Shannon 1956 through 1.1: if every input can give every output, no two inputs can be told apart.
+
+### 2.6 Round trip of free parts beside any rest
+
+**Verdict:** not found in this form.
+
+- (a) counts the orbits of a product of two permutations. I found no source that says it of two factors of a chain, or of two positions in one periodic sequence.
+- (b) The parity step is known. The sum of all elements of ℤ_q is q/2 for even q and 0 for odd q; for this reason a cyclic group of even order has no transversal: Wanless 2007 [EX], Theorem 2 (after Maillet) and the sentence after it (p. 3). For p = q the two parts read a self-dual sequence, see 7.4.
+- Searched: complete mappings, orthomorphisms and transversals; self-dual sequences; two positions in periodic sequences.
+
+### 2.7 Closed two-part worlds: which lags occur
+
+**Verdict:** not found in this form.
+
+- Cooper and Graham 2004 [FT] settle for which offsets such a sequence exists (Theorem 1, see 2.5). Which shifts of it are a renaming of its letters is not asked there, nor in the citing papers that were read.
+- The tool behind (d) is standard: the weight of a cycle, the sum of its letters, and its lift. A cycle of length l and weight λ ≠ 0 is the sequence of differences of c, c + λ, c + 2λ, … with q/gcd(λ, q) copies of a word c of length l: Alhakim and Akinwande 2011 [EX, arXiv version], Proposition 3.1(b) (p. 4); for two letters Lempel 1970 [NR], quoted there as Facts 2.1 and 2.2. The congruence for k I did not find.
+- (b) and (c) are computed examples.
+
+### 2.8 Closed two-part worlds: which round trips occur
+
+**Verdict:** not found in this form; the case e = q is known.
+
+- e = q, no condition on the lag: Cooper and Graham 2004, Theorem 1, as the text says.
+- For the other e, step 1 of the proof turns the question into one about closed trails of one length with a prescribed label sum, in a digraph whose arcs carry labels from ℤ_L. Digraphs of this kind are known as voltage graphs. I found work on closed trails of prescribed lengths without labels (Cooper and Graham, Theorem 19; Balister 2003 [NR, title only]), none with the label sum.
+- Searched: Euler circuits with a symmetry, voltage graphs, closed trails of equal length (by title only); the papers citing Cooper and Graham.
+
+### 4.2(f) Other references: the sum of the one-step inflows
+
+**Verdict:** known in its core; the two counterexamples not found.
+
+- Xu and Raginsky 2017 [EX, arXiv version 3], inequality (13) in the proof of Lemma 2 (p. 6): what crosses a cut in T steps is at most the sum, over the steps, of what the inputs of one side say about the outputs of the other, given the inputs of that side. Only after this is every term replaced by the capacity. With the world state for the inputs this is (f); the step uses no stationarity (own derivation).
+- On the overview in 4.2: that a directed measure misses an influence hidden by a second coin is known. James, Barnett and Crutchfield 2016 [EX], second example (p. 3), is the one-time pad of the note, with transfer entropy 0.
+- Thermometer and lock as examples in which k times one outflow is too small: not found.
+
+### 7.4 The bound of 7.3 is attained; a necessary condition
+
+**Verdict:** (a) known in its core; (b) not found in this form.
+
+The question behind 7.4, put for sequences: for which (q, N) is there a cyclic sequence of length q^N over q letters whose N-tuples at fixed positions run through all q^N tuples, and which a shift by p = q^(N−1) turns into itself plus 1? The papers found settle this much:
+
+| Alphabet | Without a condition on p | With p = q^(N−1) |
+|---|---|---|
+| two letters | every N: Cooper and Graham 2004, Proposition 3 | every N ≥ 4: Etzion 2025a, proof of Lemma 15, with the interleaving of Cooper and Graham (own derivation) |
+| q an odd prime | every N, same place | every N ≥ 3, if the abstract of Blackburn, Etzion and Paterson 1996 is read rightly (own derivation); printed for (3, 3) in Etzion 2025b, Example 2; announced for q = p, N = p^t in its abstract |
+| other q | every N, same place | printed for (4, 4) in Etzion 2025b, Example 3; otherwise not found |
+
+- **What Cooper and Graham settle [FT].** Existence, not the lag. For two positions Theorem 1 (with Theorem 19) names all offsets. For more positions, Proposition 3 gives the positions 0, q, …, (N − 1)q for every q and N; for the rest there are tables, and equally spaced positions are named as the simpler open case (p. 16).
+- **Equally spaced positions** at distance d (d a divisor of q^N) ask for d closed sequences of length q^N/d that together contain every word of length N once (p. 3 there). This is the question of *perfect factors*, which they do not cite. For two letters (Etzion 1988 [NR]) and prime powers (Paterson 1995 [NR]) one exists exactly if q^N/d > N, both as quoted by Mitchell and Paterson 1998 [EX, author's copy]; there also for windows up to 6 over every alphabet, and the conjecture that it holds always (Conjecture 1.4). Mitchell 1994 [EX, author's copy], Theorem 7.1: over every alphabet, if a prime power that divides q^N/d exactly is larger than N.
+- **The papers that cite them** do not ask for the lag. Horan and Stevens 2016 [FT] and, cited there, Alhakim, Butler and Graham 2014 [FT, author's copy] treat two letters: position sets that are impossible (Section 4 of the latter) and complete lists for N = 4 and 5.
+- **Two letters, with the lag.** Etzion 2025a [EX], proof of Lemma 15 (p. 21): a de Bruijn sequence of order k − 1 whose linear complexity is the largest possible, 2^(k−1) − 1, is lifted twice; the result is two self-dual sequences of length 2^k that together contain every word of length k + 1 once. Such de Bruijn sequences exist (Theorem 1 there, p. 5, for orders from 3 on). Read alternately, the two sequences are a world of N = k + 1 bits at the positions 0, 2, …, 2k with p = 2^k (own derivation). For N = 4 by hand: 0011 lifts to 0001 and 1110, these to 00001111 and 01011010, and read alternately 0001000111101110.
+- **Single-track codes.** A cyclic list of all q^N words in which every column is a shift of the first is a closed world in which every part holds every other. The first columns of Etzion's Examples 2 and 3 attain the bound (own computation: positions 0, 21, 15 with p = 9; positions 0, 240, 224, 208 with p = 64). He also asks that neighbouring words differ in one letter. That is more than 7.4 needs: for two letters and N = 2^t, t > 1, such a code with all words does not exist (Schwartz and Etzion 1999 [NR], quoted there), while the worlds do.
+- **Prime alphabets.** What the construction needs is a de Bruijn sequence of order N − 2 with the largest possible linear complexity, q^(N−2) − 1. According to its abstract, Blackburn, Etzion and Paterson 1996 [AB] show that this value is always reached over finite fields.
+- **(b)** For two letters and consecutive positions, (b) is contained in a known bound: p = 2^(N−1) would force a linear complexity of at most 2^(N−1) + 1, while a de Bruijn sequence of order N ≥ 3 has at least 2^(N−1) + N (Chan, Games and Key 1982 [AB]; Etzion 2025a, Theorem 1; own derivation). The congruence for arbitrary positions and alphabets I did not find.
+- **Every (q, N):** see 7.5.
+
+### 7.5 For N ≥ 3 the bound of 7.3 is attained, except by three bits
+
+**Verdict:** not found for every (q, N). Known in its core for two letters (see 7.4), and for prime q if the abstract of Blackburn, Etzion and Paterson 1996 is read rightly.
+
+- Step 1: reading the walks alternately is the proof of Proposition 3 of Cooper and Graham 2004. That the lift of a closed walk closes only after q rounds if its letter sum is a unit: Alhakim and Akinwande 2011, Proposition 3.1(b); see also Mitchell and Paterson 1998, Theorem 5.6.
+- Step 2: for prime q, a de Bruijn sequence whose moment is not 0 is one with the largest possible linear complexity (own derivation); that such sequences exist, see 7.4. Prime powers and composite q I did not find; there the letters are taken in ℤ_q, while the papers on linear complexity take them in a field.
+- Step 3, N = 3 with even q: not found.
+- The remark on the twisted rotation is known in its core. The map is the shift register m-CCR_n of Etzion 2025b (pp. 3 f., with m = q and n = N), its orbits of full length are his self-dual sequences of full order, and listing them one after the other is his Theorem 7 (p. 4) without the condition that neighbours differ in one letter. That all orbits have full length exactly if every prime factor of N divides q I did not find there.
+- I had reached the theorem on the same day without knowing this proof, by the same route, with another sequence for prime powers and other walks in step 3. I followed the proof given in the text line by line and found no error; a program of my own, written from that text, confirms the statement for the 83 pairs with q^N ≤ 70,000.
+
+### 7.6 Closed worlds of N ≥ 3 parts: which lags occur
+
+**Verdict:** not found in this form.
+
+- e = q, no condition on the lag, is 7.2; e = 1 is 7.5.
+- For the lags between, the question in the language of the field is which closed worlds are carried into themselves by adding a constant that generates only a part of ℤ_q (own derivation). The papers on perfect factors and self-dual sequences that were read consider the constant 1 or none.
+- Searched: de Bruijn cycles and perfect factors that are invariant under adding a constant (by title only); the papers citing Cooper and Graham.
+
+### 8.1(d) With a rest: randomness shared between a part and the rest
+
+**Verdict:** known in its core; the numerical example not found.
+
+- Eichler 2012 [EX, arXiv version 2] draws two kinds of edges between the components of a time series: directed ones for an influence on the next step, undirected ones for dependence within a step given the past (Definition 2.1, p. 3). Theorem 4.3 (p. 13): components that no open path connects are independent as whole processes. If nothing is conditioned on, three kinds of path are open: a directed path, a common ancestor, and undirected edges between the one component or an ancestor of it and the other or an ancestor of it. The third contains b — r → a, the way named in (d); so the three complete the list of 8.1 for worlds made of coordinates (own derivation).
+- Conditions: for an empty conditioning set the proof (pp. 26 f.) uses that the remote past is trivial, which holds in aperiodic worlds. The copy a′ = r in the example violates his condition (S); that condition serves to make his three Markov properties equivalent (Theorem 2.5) and is not named in Theorem 4.3.
+- In continuous time, with correlated noise: Mogensen and Hansen 2022 [EX].
+
+### The fields with a thin search
+
+- **Aggregated Markov chains, Markov renewal processes (6.2, 6.3).** Verdicts unchanged: not found in this form.
+  - The field asks what the *durations* of the sojourns reveal. Flomenbom, Klafter and Szabo 2005 [EX, arXiv version], p. 5, characterize the schemes in which successive durations are independent: each class is always entered in the same way, through gateway states. That is the opposite pole of 6.2, where each exit state fixes the next. Flomenbom and Silbey 2006 [EX, arXiv version], pp. 4 f., tie the rank of the joint law of two successive durations to the connections between the classes.
+  - Siekmann 2025 [EX, arXiv version], p. 14: the joint law of two successive durations contains all that such a record contains (Fredkin, Montal and Rice 1985, Theorem 4.1; Fredkin and Rice 1986 [NR], Theorem A). Neither original was read; the degenerate case could still be there.
+  - Marzen and Crutchfield 2017 [EX]: unifilar hidden semi-Markov processes; a fixed cycle of modes with random durations, the shape of example 6.2(e), is a special case (own remark). Two windows that hold each other do not occur.
+- **Stochastic realization (1.2).** Unchanged: not found, elementary. The place to look is van Putten and van Schuppen 1985 [NR, title and search hit only].
+- **Shift registers (2.4).** Unchanged. The twisted swap is also the *complemented cycling register* of order 2 (Etzion 2025b, p. 1). That free parts admit only the two maps I did not find.
+- **Orthomorphisms and parity (2.5), closed worlds (7.1, 7.3).** Unchanged; for the parity argument see 2.6. Further names for closed worlds are perfect factors and single-track codes (Hiltgen, Paterson and Brandestini 1996 [NR]).
+- **Linear secret sharing (additive automata).** *Changed:* the criterion im A₂ ⊆ im A_R is known in its core. Byrne et al. 2026 [EX], Proposition 18 (p. 9), after Martínez-Peñas and Matsumoto 2016 [NR], Proposition 4: what an observer learns in a linear scheme is a difference of two dimensions; it is zero exactly if the message moves the observation only inside the space of the randomness (own derivation). That independent noise on the observation does not change this is in the automata report. That blocks of automata realize it I did not find.
+- **Synchronizing automata.** García and García 2011 [EX] couple two automata until they agree; nothing on blocks of one automaton that hold each other.
+
+### Verdicts read again
+
+- **2.3 holds.** Bradley 2005, Theorem 3.1 (p. 12 of the arXiv file) and consequence (a) of Section 2 (p. 10), and Daon 2013, Theorem 1.1 (p. 3), say what they are cited for. Neither speaks of two parts.
+- **6.2 holds as far as it could be tested:** the search was repeated in the field itself (above), but of Colquhoun and Hawkes 1987 still only the abstract is known.
+- **7.2 holds; the source gets sharper.** Existence for every order and every alphabet was first proved by Martin 1934 [NR], according to Nellore and Ward 2022 [EX, arXiv version], p. 14; there also: van Aardenne-Ehrenfest and de Bruijn 1951 for the number over every alphabet, and Flye Sainte-Marie 1894 for the number over two letters, before de Bruijn 1946.
+
+### Table: added and changed rows
+
+| Statement | Status | Place |
+|---|---|---|
+| Parts without news are functions of the phase (1.4) | known in its core | Daon 2013, Theorem 1.1; Blackwell and Freedman 1964; Cover and Thomas, Theorem 4.5.1 |
+| No lossless image at an offset k ≠ 0 under a strictly positive kernel (2.1(e)) | known, in the language of common information | Yu and Tan 2022, Proposition 3.2.3 and p. 46 |
+| Free parts beside any rest: round trip ≥ q, equality only for even q (2.6) | not found in this form, parity step known | Wanless 2007, Theorem 2 |
+| Closed two-part worlds: which lags occur, offset tied to the lag (2.7) | not found in this form | tool: Alhakim and Akinwande 2011, Proposition 3.1 |
+| Closed two-part worlds: which round trips occur, and at which offsets (2.8) | not found in this form, the case e = q known | Cooper and Graham 2004, Theorem 1 |
+| Flow bounds under other references (4.2(f)) | known in its core, counterexamples not found | Xu and Raginsky 2017, Eq. (13) |
+| Each of N parts holds each with an offset of its own (7.2) | construction known, reading not found | Martin 1934 (every alphabet); de Bruijn 1946 (two letters); Cooper and Graham 2004 |
+| p = q^(N−1) is attained (7.4(a)) | known in its core for two letters, N ≥ 4; not found for every (q, N) | Etzion 2025a, Lemma 15; Etzion 2025b, Examples 2 and 3; Cooper and Graham 2004, Proposition 3 |
+| Positions congruent modulo q, hence q^(N−2) ≥ N (7.4(b)) | not found in this form | special case: Chan, Games and Key 1982 |
+| p = q^(N−1) for every (q, N) with N ≥ 3 except (2, 3) (7.5) | not found in this form, for two letters known in its core | Etzion 2025a, Lemma 15; steps: Cooper and Graham 2004, Proposition 3; Alhakim and Akinwande 2011, Proposition 3.1 |
+| Closed worlds of N ≥ 3 parts: p = e·q^(N−1), every divisor e of q except e = 1 for (2, 3) (7.6) | not found in this form | – |
+| Correlation through randomness shared between a part and the rest (8.1(d)) | known in its core, example not found | Eichler 2012, Definition 2.1 and Theorem 4.3 |
+| Criterion im A₂ ⊆ im A_R for additive rules | known in its core, occurrence in automata not found | Byrne et al. 2026, Proposition 18 |
+
+### Sources, added
+
+DOI compared with the record at Crossref, arXiv numbers with arXiv, unless said otherwise.
+
+- Alhakim, A., Akinwande, M. (2011). A recursive construction of nonbinary de Bruijn sequences. *Des. Codes Cryptogr.* 60(2), 155–169. https://doi.org/10.1007/s10623-010-9423-7. Read as arXiv:0812.4012 (2008), De Bruijn graph homomorphisms and recursive De Bruijn sequences, by the same authors [EX]; the two texts were not compared.
+- Alhakim, A., Butler, S., Graham, R. (2014). De Bruijn sequences with varying combs. *Integers* 14A, #A1. No DOI. https://mathweb.ucsd.edu/~ronspubs/14_03_combs.pdf [FT, author's copy]
+- Balister, P. (2003). Packing digraphs with directed closed trails. *Combin. Probab. Comput.* 12(1), 1–15. https://doi.org/10.1017/S0963548302005461 [NR]
+- Blackburn, S. R., Etzion, T., Paterson, K. G. (1996). Permutation polynomials, de Bruijn sequences, and linear complexity. *J. Combin. Theory Ser. A* 76(1), 55–82. https://doi.org/10.1006/jcta.1996.0088 [AB]
+- Blackwell, D., Freedman, D. (1964). The tail σ-field of a Markov chain and a theorem of Orey. *Ann. Math. Stat.* 35(3), 1291–1295. https://doi.org/10.1214/aoms/1177703284 [NR]
+- Byrne, E., Dinesen, J. V., Freij-Hollanti, R., Hollanti, C. (2026). A q-polymatroid framework for information leakage in secure linear network coding. arXiv:2601.07567 [EX]
+- Chan, A. H., Games, R. A., Key, E. L. (1982). On the complexities of de Bruijn sequences. *J. Combin. Theory Ser. A* 33(3), 233–246. https://doi.org/10.1016/0097-3165(82)90038-3 [AB]
+- Eichler, M. (2012). Graphical modelling of multivariate time series. *Probab. Theory Relat. Fields* 153(1–2), 233–268. https://doi.org/10.1007/s00440-011-0345-8; arXiv:math/0610654 [EX]
+- Etzion, T. (1988). Constructions for perfect maps and pseudorandom arrays. *IEEE Trans. Inf. Theory* 34(5), 1308–1316. https://doi.org/10.1109/18.21260 [NR]
+- Etzion, T. (2025a). On de Bruijn array codes—Part I: Nonlinear codes. *IEEE Trans. Inf. Theory* 71(2), 1434–1449. https://doi.org/10.1109/TIT.2024.3518434; arXiv:2407.18122 [EX, version 2]
+- Etzion, T. (2025b). Binary and non-binary self-dual sequences and maximum period single-track Gray codes. arXiv:2512.09655 [FT, version 3 of 29 June 2026]
+- Flomenbom, O., Klafter, J., Szabo, A. (2005). What can one learn from two-state single-molecule trajectories? *Biophys. J.* 88(6), 3780–3783. https://doi.org/10.1529/biophysj.104.055905; arXiv:q-bio/0502006 [EX]
+- Flomenbom, O., Silbey, R. J. (2006). Utilizing the information content in two-state trajectories. *PNAS* 103(29), 10907–10910. https://doi.org/10.1073/pnas.0604546103; arXiv:q-bio/0703013 [EX]. A correction exists (https://doi.org/10.1073/pnas.0606646103), not opened.
+- Fredkin, D. R., Rice, J. A. (1986). On aggregated Markov processes. *J. Appl. Probab.* 23(1), 208–214. https://doi.org/10.2307/3214130 [NR]
+- Freij, R. (2015). Shifted de Bruijn graphs. *CIM Series in Mathematical Sciences*, Springer, 195–202. https://doi.org/10.1007/978-3-319-17296-5_20 [NR]
+- García, J., García, P. (2011). A deterministic approach to the synchronization of cellular automata. arXiv:1103.2119 [EX]
+- Geiger, B. C., Temmel, C. (2014). Lumpings of Markov chains, entropy rate preservation, and higher-order lumpability. *J. Appl. Probab.* 51(4), 1114–1132. https://doi.org/10.1017/S0021900200012018; arXiv:1212.4375 [EX]
+- Grabchak, M., Sonin, I. M. (2020). A zero-one law for Markov chains. arXiv:2011.04063 [EX]
+- Hiltgen, A. P., Paterson, K. G., Brandestini, M. (1996). Single-track Gray codes. *IEEE Trans. Inf. Theory* 42(5), 1555–1561. https://doi.org/10.1109/18.532900 [NR]
+- Horan, V., Stevens, B. (2016). Locating patterns in the de Bruijn torus. *Discrete Math.* 339(4), 1274–1282. https://doi.org/10.1016/j.disc.2015.11.015; arXiv:1505.04065 [FT]
+- James, R. G., Barnett, N., Crutchfield, J. P. (2016). Information flows? A critique of transfer entropies. *Phys. Rev. Lett.* 116(23), 238701. https://doi.org/10.1103/PhysRevLett.116.238701; arXiv:1512.06479 [EX]
+- Lempel, A. (1970). On a homomorphism of the de Bruijn graph and its applications to the design of feedback shift registers. *IEEE Trans. Comput.* C-19(12), 1204–1209. https://doi.org/10.1109/T-C.1970.222859 [NR]
+- Martin, M. H. (1934). A problem in arrangements. *Bull. Amer. Math. Soc.* 40(12), 859–864. https://doi.org/10.1090/S0002-9904-1934-05988-3 [NR]
+- Martínez-Peñas, U., Matsumoto, R. (2016). Unifying notions of generalized weights for universal security on wire-tap networks. *Allerton 2016*, 800–807. https://doi.org/10.1109/ALLERTON.2016.7852315 [NR]
+- Marzen, S. E., Crutchfield, J. P. (2017). Structure and randomness of continuous-time, discrete-event processes. *J. Stat. Phys.* 169(2), 303–315. https://doi.org/10.1007/s10955-017-1859-y; arXiv:1704.04707 [EX]
+- Mitchell, C. J. (1994). Constructing c-ary perfect factors. *Des. Codes Cryptogr.* 4(3), 341–368. https://doi.org/10.1007/BF01388650 [EX, author's copy]
+- Mitchell, C. J., Paterson, K. G. (1998). Perfect factors from cyclic codes and interleaving. *SIAM J. Discrete Math.* 11(2), 241–264. https://doi.org/10.1137/S089548019630649X [EX, author's copy]
+- Mogensen, S. W., Hansen, N. R. (2022). Graphical modeling of stochastic processes driven by correlated noise. *Bernoulli* 28(4), 3023–3050. https://doi.org/10.3150/21-BEJ1446; arXiv:2005.07568 [EX]
+- Nellore, A., Ward, R. (2022). Arbitrary-length analogs to de Bruijn sequences. *CPM 2022*. https://doi.org/10.4230/LIPIcs.CPM.2022.9 (registered, no record at Crossref); arXiv:2108.07759 [EX]
+- Paterson, K. G. (1995). Perfect factors in the de Bruijn graph. *Des. Codes Cryptogr.* 5(2), 115–138. https://doi.org/10.1007/BF01397666 [NR]
+- Schwartz, M., Etzion, T. (1999). The structure of single-track Gray codes. *IEEE Trans. Inf. Theory* 45(7), 2383–2396. https://doi.org/10.1109/18.796379 [NR]
+- Siekmann, I. (2025). Modelling ion channels with a view towards identifiability. *Bull. Math. Biol.* 88(1), 2. https://doi.org/10.1007/s11538-025-01558-3; arXiv:2510.26728 [EX]
+- van Putten, C., van Schuppen, J. H. (1985). Invariance properties of the conditional independence relation. *Ann. Probab.* 13(3), 934–945. https://doi.org/10.1214/aop/1176992915 [NR]
+- Wanless, I. M. (2007). Transversals in Latin squares. *Quasigroups Related Systems* 15, 169–190. No DOI. arXiv:0903.5142 [EX]
+- Yu, L., Tan, V. Y. F. (2022). Common information, noise stability, and their extensions. *Found. Trends Commun. Inf. Theory* 19(2), 107–389. https://doi.org/10.1561/0100000122; arXiv:2211.01788 [EX]
+
+Named only after the source that quotes them, not verified: Fredkin, Montal and Rice 1985; van Aardenne-Ehrenfest and de Bruijn 1951; Flye Sainte-Marie 1894; Cover and Thomas, Theorem 4.5.1.
+
+### What remains unchecked after the supplement
+
+- **The full texts that would settle most:** Colquhoun and Hawkes 1987 and Fredkin and Rice 1986 (6.2, 6.3); van Putten and van Schuppen 1985 (1.2); Blackburn, Etzion and Paterson 1996 (7.4 for prime alphabets); Paterson 1995 (existence at equally spaced positions).
+- **Own derivations** of this supplement: the readings of 1.4, 4.2(f) and 8.1(d) in the sources named, the step from self-dual sequences to the worlds of 7.4, and the special case of 7.4(b).
+- **Thin:** the search for 2.8 and 7.6; beyond the papers on 7.4 it saw titles only.
+- **Not searched again:** the other statements of the first check. Their verdicts stand on one reading.

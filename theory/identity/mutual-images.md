@@ -4,7 +4,7 @@
 
 **Scope:** The note asks what two parts of a world can hold of each other without loss, for finite irreducible Markov chains whose parts are factors (simultaneous parts) or windows (alternating parts), and for two blocks in elementary cellular automata with noise.
 
-**Epistemic status:** The larger part is known or known in its core. Of the 24 statements that the literature check had before it, 1 is known, 14 are known in their core and 9 were not found in this form, which says nothing about priority; what was added later has no verdict. The theorems neither support nor refute the strong thesis, that individual minds are perspectives of a single consciousness.
+**Epistemic status:** The larger part is known or known in its core. Of the 31 statements that the literature check and its supplement cover, 1 is known, 16 are known in their core and 14 were not found in this form, which says nothing about priority. The theorems neither support nor refute the strong thesis, that individual minds are perspectives of a single consciousness.
 
 **Evidence:** [proofs](../../lab/experiments/mutual_images/proofs/proofs.md) · [cellular automata](../../lab/experiments/mutual_images/automata/report.md) · [verification of the theorems](../../lab/experiments/mutual_images/verification/theory.md) · [verification of the automata study](../../lab/experiments/mutual_images/verification/automata.md) · [literature check](../../lab/experiments/mutual_images/literature.md) · [overview and reproduction](../../lab/experiments/mutual_images/README.md)
 
@@ -163,25 +163,29 @@ The counts depend on ring, threshold, offsets, measure and reference. On a ring,
 
 ## What is known and what was not found
 
-An agent that had no part in the note made the [literature check](../../lab/experiments/mutual_images/literature.md). "Known in its core" means that the step that carries the statement is in the literature, with a different wording or framework; "not found" says only what the search produced. The table groups statements and leaves out 1.2 (not found, elementary), 1.3 and 8.2 (known in their core); the check has a verdict for each.
+An agent that had no part in the note made the [literature check](../../lab/experiments/mutual_images/literature.md); another added a [supplement](../../lab/experiments/mutual_images/literature.md#supplement-24-december-2026) for the statements written after it. "Known in its core" means that the step that carries the statement is in the literature, with a different wording or framework; "not found" says only what the search produced. The table groups statements and leaves out 1.2 (not found, elementary), 1.3 and 8.2 (known in their core); the check has a verdict for each.
 
 | Statement | Status | Reference |
 | --- | --- | --- |
 | Losslessness depends only on the possible transitions; one part holds another (1.1, 2.1(a)–(d)) | known in its core | Shannon 1956; Breuer 1995 |
+| A strictly positive kernel leaves no image lossless (2.1(e)) | known, in the language of common information | Yu and Tan 2022 |
+| A part carries no news exactly when it is a function of the phase (1.4) | known in its core | Daon 2013; Blackwell and Freedman 1964 |
 | Two parts that hold each other with a nonzero round trip read one clock (2.3) | known in its core, not found as a theorem about two parts | Bradley 2005; Daon 2013 |
 | Parts that hold each other at the same time are one part (3.1) | known | Wolpert 2008 |
 | Offsets (1, 1), closed worlds, N positions (2.4, 2.5, 7.1, 7.3) | not found in this form, the closed worlds are known | Cooper and Graham 2004 |
-| Each of N parts holds each (7.2) | construction known, reading not found | de Bruijn 1946 (two letters); Cooper and Graham 2004 |
+| Round trip of free parts beside any rest; its tie to the offset in closed worlds of two parts (2.6, 2.7) | not found in this form, the parity step is known | Wanless 2007 |
+| Each of N parts holds each (7.2) | construction known, reading not found | Martin 1934; de Bruijn 1946 (two letters); Cooper and Graham 2004 |
+| The bound of 7.3 is attained (7.4) | known in its core for two letters and N ≥ 4, as self-dual sequences; the condition that excludes three bits not found | Etzion 2025a, 2025b; Cooper and Graham 2004 |
+| Which round trips occur in closed worlds, the bound included, in general (2.8, 7.5, 7.6) | not found in this form; known at which offsets two parts can make up a closed world at all | Cooper and Graham 2004 |
 | Cost in memory (2.2, 2.3(h), 4.1) | known in its core: 2.2 and 2.3(h) are the triangle inequality of conditional entropy; the reading as a replacement not found | Rajski 1961; Lizier, Prokopenko and Zomaya 2014 |
-| Flow bounds (4.2(a)–(d)) | (a) known, the others known in their core | Massey 1990; Xu and Raginsky 2017 |
+| Flow bounds (4.2(a)–(d), (f)) | (a) known, the others known in their core | Massey 1990; Xu and Raginsky 2017 |
 | Averaged image and outflow (4.2(e)); delay bound (4.3) | not found in this form; for 4.2(e) the phenomenon is known, for 4.3 the kind of bound, time at least information divided by inflow | related: Raginsky 2011; Xu and Raginsky 2017 |
 | Privacy (5.1, 5.3, 5.4); chain of five degrees (5.2) | known in its core; the chain not found as a whole | Goguen and Meseguer 1982; Focardi and Gorrieri 1995 |
 | Last visit through time reversal (6.1) | known in its core, criterion for losslessness not found | Mijatović and Vysotsky 2020 |
 | Two windows hold each other (6.2, 6.3) | not found in this form | related to 6.2: Colquhoun and Hawkes 1987 |
 | Sources of correlation (8.1(a)–(c)) | known in its core, for networks known; disputed as a general principle | Niemiro and Rajkowski 2023; Hitchcock and Rédei 2020 |
+| Randomness shared between a part and the rest (8.1(d)) | known in its core, the example not found | Eichler 2012 |
 | Encrypted images in additive automata | principle known, occurrence not found | Shannon 1949 |
-| 1.4, 2.1(e), 2.6, 2.7, 4.2(f), 7.4, 8.1(d) | no verdict, written after the check | – |
-| Which round trips occur in closed worlds (2.8, 7.5, 7.6) | no verdict, written later still; at which offsets two parts can make up a closed world at all is known | Cooper and Graham 2004 |
 
 The check found no computation like the one above, two blocks in all 88 classes with an image under intervention. Cassiano and Barbosa (2014) have the same setting and measure total correlation, not an image. Two findings of the automata section are known in their core: with noise no image is lossless, and one-way images are exactly zero until the ring closes.
 
@@ -204,7 +208,7 @@ What does not follow: no theorem speaks of experience, and the theorems neither 
 - **Privacy and self-share.** A measure of "almost private" is missing. The bound of 4.3 holds for the self-share under π; for product references none is proved.
 - **Framework.** Infinite systems, worlds without the Markov property, and description lengths are not treated.
 - **Automata.** Windows and larger blocks are not computed. Whether the sufficient condition for encrypted images covers all cases on larger rings is open, and the sources of the correlation in the classes 23, 77, 178 and 232 have not been separated.
-- **Literature.** The search was thin in several fields that the check names, among them aggregated Markov chains (6.2, 6.3).
+- **Literature.** For two windows (6.2, 6.3), the works on aggregated Markov chains were read only in excerpts or abstracts; the supplement names the five full texts that would settle most.
 
 ## Verification
 
@@ -218,12 +222,13 @@ Proofs, code and data of a first version of 16 December 2026 are lost; the quest
 
 **This page** was read on 24 December by a further agent against the proofs, the tables, both verifications and the literature check. It recomputed the numbers of the automata section and the small examples with its own code, and read the last corrections of the proofs and those of the automata report against the findings they answer. Its findings are worked in. It then read the corrections; the last wordings changed after that are its own proposals.
 
-**Nobody has checked** Theorems 2.8, 7.5 and 7.6 and the sentences on this page that refer to them, added later on 24 December, except their author; nor, with separate code, the counts over random families in the proofs and the walls, or the verdicts of the literature check a second time. The two verifiers and the readers of the note and of this page are agents of one and the same model, so shared blind spots are not excluded. The reports mention no check by a human.
+**Nobody has checked** Theorems 2.8, 7.5 and 7.6 and the sentences on this page that refer to them, added later on 24 December, except their author; only 7.5 was also reached independently by the author of the literature supplement, who read its proof. Nor has anybody checked, with separate code, the counts over random families in the proofs and the walls. Of the verdicts of the literature check, three (2.3, 6.2, 7.2) were compared with the literature a second time; for 6.2 the cited source could not be opened. The two verifiers and the readers of the note and of this page are agents of one and the same model, so shared blind spots are not excluded. The reports mention no check by a human.
 
 ## Sources
 
-The literature check compared the entries that have a DOI with the records at Crossref on 24 December 2026, without opening the DOI addresses, and states how far each source was read, most of them in excerpts. Nobody in this work read Focardi and Gorrieri (1995) or Rajski (1961); of Colquhoun and Hawkes (1987) only the abstract was read.
+The literature check compared the entries that have a DOI with the records at Crossref on 24 December 2026, without opening the DOI addresses, and states how far each source was read, most of them in excerpts. Nobody in this work read Blackwell and Freedman (1964), Focardi and Gorrieri (1995), Martin (1934) or Rajski (1961); of Colquhoun and Hawkes (1987) only the abstract was read.
 
+- Blackwell, D., Freedman, D. (1964). The tail σ-field of a Markov chain and a theorem of Orey. Ann. Math. Stat. 35(3), 1291–1295. [doi:10.1214/aoms/1177703284](https://doi.org/10.1214/aoms/1177703284)
 - Bradley, R. C. (2005). Basic properties of strong mixing conditions. A survey and some open questions. Probab. Surv. 2, 107–144. [doi:10.1214/154957805100000104](https://doi.org/10.1214/154957805100000104)
 - Breuer, T. (1995). The impossibility of accurate state self-measurements. Philosophy of Science 62(2), 197–214. [doi:10.1086/289852](https://doi.org/10.1086/289852)
 - de Bruijn, N. G. (1946). A combinatorial problem. Nederl. Akad. Wetensch. Proc. 49, 758–764. (volume and pages after the list of his publications at TU Eindhoven)
@@ -231,10 +236,14 @@ The literature check compared the entries that have a DOI with the records at Cr
 - Colquhoun, D., Hawkes, A. G. (1987). A note on correlations in single ion channel records. Proc. R. Soc. Lond. B 230(1258), 15–52. [doi:10.1098/rspb.1987.0008](https://doi.org/10.1098/rspb.1987.0008)
 - Cooper, J. N., Graham, R. L. (2004). Generalized de Bruijn cycles. Ann. Comb. 8(1), 13–25. [doi:10.1007/s00026-004-0201-y](https://doi.org/10.1007/s00026-004-0201-y)
 - Daon, Y. (2013). Bernoullicity of equilibrium measures on countable Markov shifts. Discrete Contin. Dyn. Syst. 33(9), 4003–4015. [doi:10.3934/dcds.2013.33.4003](https://doi.org/10.3934/dcds.2013.33.4003)
+- Eichler, M. (2012). Graphical modelling of multivariate time series. Probab. Theory Relat. Fields 153(1–2), 233–268. [doi:10.1007/s00440-011-0345-8](https://doi.org/10.1007/s00440-011-0345-8)
+- Etzion, T. (2025a). On de Bruijn array codes—Part I: Nonlinear codes. IEEE Trans. Inf. Theory 71(2), 1434–1449. [doi:10.1109/TIT.2024.3518434](https://doi.org/10.1109/TIT.2024.3518434)
+- Etzion, T. (2025b). Binary and non-binary self-dual sequences and maximum period single-track Gray codes. [arXiv:2512.09655](https://arxiv.org/abs/2512.09655)
 - Focardi, R., Gorrieri, R. (1995). A classification of security properties for process algebras. J. Comput. Secur. 3(1), 5–33. [doi:10.3233/JCS-1994/1995-3103](https://doi.org/10.3233/JCS-1994/1995-3103)
 - Goguen, J. A., Meseguer, J. (1982). Security policies and security models. Proc. 1982 IEEE Symposium on Security and Privacy, 11–20. [doi:10.1109/SP.1982.10014](https://doi.org/10.1109/SP.1982.10014)
 - Hitchcock, C., Rédei, M. (2020). Reichenbach's common cause principle. Stanford Encyclopedia of Philosophy. [plato.stanford.edu/entries/physics-Rpcc](https://plato.stanford.edu/entries/physics-Rpcc/)
 - Lizier, J. T., Prokopenko, M., Zomaya, A. Y. (2014). A framework for the local information dynamics of distributed computation in complex systems. In: Guided Self-Organization: Inception, Springer, 115–158. [doi:10.1007/978-3-642-53734-9\_5](https://doi.org/10.1007/978-3-642-53734-9_5)
+- Martin, M. H. (1934). A problem in arrangements. Bull. Amer. Math. Soc. 40(12), 859–864. [doi:10.1090/S0002-9904-1934-05988-3](https://doi.org/10.1090/S0002-9904-1934-05988-3)
 - Massey, J. L. (1990). Causality, feedback and directed information. Proc. ISITA-90, 303–305. [preprint](https://www.isiweb.ee.ethz.ch/archive/massey_pub/pdf/BI532.pdf) (pages not confirmed)
 - Mijatović, A., Vysotsky, V. (2020). Stationary entrance Markov chains, inducing, and level-crossings of random walks. [arXiv:1808.05010](https://arxiv.org/abs/1808.05010)
 - Niemiro, W., Rajkowski, Ł. (2023). Local dependence graphs for discrete time processes. PMLR 213, 772–790. [proceedings.mlr.press/v213/niemiro23a](https://proceedings.mlr.press/v213/niemiro23a.html)
@@ -242,5 +251,7 @@ The literature check compared the entries that have a DOI with the records at Cr
 - Rajski, C. (1961). A metric space of discrete probability distributions. Inf. Control 4(4), 371–377. [doi:10.1016/S0019-9958(61)80055-7](https://doi.org/10.1016/S0019-9958%2861%2980055-7)
 - Shannon, C. E. (1949). Communication theory of secrecy systems. Bell Syst. Tech. J. 28(4), 656–715. [doi:10.1002/j.1538-7305.1949.tb00928.x](https://doi.org/10.1002/j.1538-7305.1949.tb00928.x)
 - Shannon, C. E. (1956). The zero error capacity of a noisy channel. IRE Trans. Inf. Theory 2(3), 8–19. [doi:10.1109/TIT.1956.1056798](https://doi.org/10.1109/TIT.1956.1056798)
+- Wanless, I. M. (2007). Transversals in Latin squares. Quasigroups Related Systems 15, 169–190. [arXiv:0903.5142](https://arxiv.org/abs/0903.5142)
 - Wolpert, D. H. (2008). Physical limits of inference. Physica D 237(9), 1257–1281. [doi:10.1016/j.physd.2008.03.040](https://doi.org/10.1016/j.physd.2008.03.040)
 - Xu, A., Raginsky, M. (2017). Information-theoretic lower bounds for distributed function computation. IEEE Trans. Inf. Theory 63(4), 2314–2337. [doi:10.1109/TIT.2017.2664813](https://doi.org/10.1109/TIT.2017.2664813)
+- Yu, L., Tan, V. Y. F. (2022). Common information, noise stability, and their extensions. Found. Trends Commun. Inf. Theory 19(2), 107–389. [doi:10.1561/0100000122](https://doi.org/10.1561/0100000122)
