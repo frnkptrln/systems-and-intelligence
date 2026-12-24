@@ -17,3 +17,4 @@ verification/automata_code/nullen14
 verification/automata_code/out/*.bin
 verification/automata_code/out/*.tmp
 verification/automata_code/out/nullen.csv
+lean/.lake/
