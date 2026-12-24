@@ -265,9 +265,10 @@ if __name__ == '__main__':
       f'*[measure named when this folder was prepared]*. With the rest averaged out class 60 at '
       f'd = 4 carries no image in either direction at any horizon, and at d = 0 none against the flow.')
     w(f'6. **Correlation without image.** For the two-phase rules 23/77/178/232 at d = 1 the blocks are correlated with '
-      f'{tp.loc[1, "I_B1B2"]:.3f} bit, every image stays below 0.11 bit (largest: {max(tp.loc[1, "WF_u"], tp.loc[1, "WG_u"], tp.loc[1, "WF_pm3"], tp.loc[1, "WG_pm3"]):.3f} bit, '
+      f'{tp.loc[1, "I_B1B2"]:.3f} bit, F and G stay below 0.11 bit under u and π⊗ (largest: {max(tp.loc[1, "WF_u"], tp.loc[1, "WG_u"], tp.loc[1, "WF_pm3"], tp.loc[1, "WG_pm3"]):.3f} bit, '
       f'G under u), and given the rest {tp.loc[1, "I_B1B2_given_R"]:.4f} bit of the correlation remain. *Qualifier:* the section does not '
-      f'name the gap; the three numbers belong to d = 1. For adjacent blocks the correlation is {tp.loc[0, "I_B1B2"]:.3f} bit, the image under u '
+      f'name the gap; the three numbers belong to d = 1. The section says "every image"; other product references can give more, about 1 bit '
+      f'if the rest and the block\'s own state are nearly fixed (`code/other_reference.py`) *[references named after the reading of the English page]*. For adjacent blocks the correlation is {tp.loc[0, "I_B1B2"]:.3f} bit, the image under u '
       f'{tp.loc[0, "WF_u"]:.3f} bit and {tp.loc[0, "I_B1B2_given_R"]:.3f} bit remain given the rest.')
     w(f'7. **Encrypted images.** Exactly the classes {ints(enc_rules)} have horizons at which F under u is exactly zero while G is '
       f'positive. For the additive rules 60, 90, 105 and 150 this holds at all horizons in {n_full} of the 280 arrangements '
@@ -1288,13 +1289,13 @@ if __name__ == '__main__':
         ('The downstream block always sees', '–',
          f'k = d + 1 is the first horizon with an exactly positive image, in all arrangements; at d = 0 at least '
          f'{min(q6[q6.d == 0].WF_with):.3f} bit. Not permanent: in 15, 60 and 170 the image is exactly zero again at later horizons; '
-         f'F in class 12 stays below 0.01 bit from d = 1 on',
+         f'F in class 12 stays below 0.01 bit from d = 1 on [measure named when this folder was prepared]',
          ' for the first horizon; qualifier: through the gap only the downstream block sees, first after d + 1 steps; the image is not '
          'permanent in the additive classes [corrected after verification, finding 1]', 'statement', None),
         ('Two-phase rules: correlation of the blocks', '0.643 bit', f'{tp.loc[1, "I_B1B2"]:.4f} bit at d = 1 ({tp.loc[0, "I_B1B2"]:.3f} at d = 0, {tp.loc[4, "I_B1B2"]:.3f} at d = 4)',
          '; d = 1 inferred', 'number', (['0.643'], [tp.loc[1, 'I_B1B2']], 3)),
         ('Two-phase rules: every image stays below', '0.11 bit', f'largest {two_images:.4f} bit at d = 1 (G under u); at d = 0: {tp.loc[0, "WF_u"]:.3f} bit under u',
-         ' for d = 1 (inferred); qualifier: not for adjacent blocks', 'number', (['0.11'], [two_images], -1)),
+         ' for d = 1 (inferred); qualifier: not for adjacent blocks, and for u and π⊗, not for every product reference [references named after the reading of the English page]', 'number', (['0.11'], [two_images], -1)),
         ('Two-phase rules: correlation given the rest', '0.0023 bit', f'{tp.loc[1, "I_B1B2_given_R"]:.5f} bit at d = 1', '; d = 1 inferred',
          'number', (['0.0023'], [tp.loc[1, 'I_B1B2_given_R']], 4)),
         ('Additive rules 60, 90, 105, 150: F under u exactly zero at all horizons in many arrangements', '–',
@@ -1415,6 +1416,7 @@ if __name__ == '__main__':
       'all runs for n = 6 to 12')
     w('- `exakt.c`: exact zero tests in integer arithmetic; `run_exakt.py`: all runs')
     w('- `privat.c`: privacy without noise; `run_privat.py`: all runs; `waende.py`: second implementation and comparison with the wall words')
+    w('- `other_reference.py`: F and G of the two-phase rules under another product reference (added after the reading of the English page, not part of `run_all.sh`)')
     w('- `dense_check.py`, `forward_check.py` (`run_forward.sh`): independent recomputation with the full transition matrix and with a '
       'forward batch on 12 cells')
     w('- `analysis.py`: summaries; `checks.py`: Table 1; `tables.py`: tables of this report; `make_report.py`: this report; '

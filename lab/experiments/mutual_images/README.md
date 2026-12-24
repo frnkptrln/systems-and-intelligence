@@ -11,10 +11,10 @@ It asks when one part can hold the state of another without loss, when two parts
 
 ## Results in brief
 
-Part 1 holds part 2 at offset k if the state of part 1 at time t + k determines the state of part 2 at time t. The round trip of two parts that hold each other is the sum of their offsets.
+Part 1 holds part 2 at offset k, or carries a lossless image of it, if the state of part 1 at time t + k determines the state of part 2 at time t. The round trip of two parts that hold each other is the sum of their offsets.
 
-- One part can hold another at an offset k ≥ 1 even if the world generates randomness; it is then open, unless the other is its own coarsening (Theorem 2.1). If every state can be reached from every state in one step, no image at an offset k ≠ 0 is lossless (2.1(e)).
-- Two simultaneous parts hold each other with a nonzero round trip only as delayed, renamed copies that read one clock, never in an aperiodic world (2.3). Between free parts with q states each, a positive round trip takes at least q steps, whatever the rest of the world does (2.6).
+- One simultaneous part can hold another at an offset k ≥ 1 even if the world generates randomness; it is then open, unless the other is its own coarsening (Theorem 2.1). If every state can be reached from every state in one step, no image at an offset k ≠ 0 is lossless (2.1(e)).
+- Two simultaneous parts hold each other with a nonzero round trip only as renamed copies, shifted in time, that read one clock, never in an aperiodic world (2.3). Between free parts with q states each, a positive round trip takes at least q steps, whatever the rest of the world does (2.6).
 - Two windows can hold each other's last visit in an aperiodic world that generates randomness; their exit states then run on one deterministic cycle (6.2). If two windows that cover the world hold each other's whole last sojourn, the world is a deterministic cycle (6.3).
 - A part that holds another of equal size keeps of its own earlier state only what the other shared with it at that time (2.2). Of the two measures for a lossy image, rest held fixed or averaged out, neither obeys all flow bounds, and the direct flow bounds neither (4.2). Under every product reference, every image loses at least the private share (5.3). Two parts are independent if their sealed hulls are free and move independently (8.1).
 - In the 88 classes of elementary cellular automata with noise on every cell, no image is lossless. Adjacent blocks carry lossy images of each other in both directions whenever the rule depends on both neighbors; with a gap between the blocks this becomes rarer. Against the flow of the one-sided rules the image is exactly zero until the ring closes, and in the additive rules 60, 90, 105 and 150 an image can be encrypted by the rest.
@@ -64,32 +64,35 @@ The K lines end with Rec, Self, F, G, FR, DF, DG for a block of 2 bits: F = 1.94
 | h(K) = 1/3 bit in a world whose parts hold each other (2.3) | `proofs/checks/out_m1_state_images.txt`, part D | `m1_state_images.py` |
 | h(K) = 0.4 bit for the two windows (6.2) | `proofs/checks/out_m4_windows.txt`, `out_m7_after_verification.txt` | `m4_windows.py`, `m7_after_verification.py` |
 | e = 0.988592 (4.3), 0.0229198 bit (8.1(d)), the cases of 7.4 | `proofs/checks/out_m7_after_verification.txt` | `m7_after_verification.py` |
-| 78 classes, 0.230 bit per direction | `automata/tabellen/t02_benachbart.csv` | `tables.py` |
+| 78 classes, at least 0.229 bit per direction (smallest value 0.2298) | `automata/tabellen/t02_benachbart.csv` | `tables.py` |
 | numbers of classes with a mutual image | `automata/tabellen/t03_klassenzahlen.csv`, `t03b_durch_die_luecke.csv` | `tables.py` |
 | 0.971 and 0.684 of the block | `automata/tabellen/t05_am_naechsten.csv`; the later state alone: `t05c_am_naechsten_unbedingt.csv` | `tables.py` |
 | 0.809 of the block | `automata/tabellen/t04_klassen_n12_m2.csv`, rule 90, `mutG_d0` divided by 2 bit | `tables.py` |
 | one-way images | `automata/tabellen/t06_einseitig.csv`, `t06b_mit_dem_fluss.csv` | `tables.py` |
 | 0.643, 0.11, 0.0023, 0.751 and 0.460 bit | `automata/tabellen/t07_zweiphasen.csv` | `tables.py` |
-| 78 of 280 arrangements, 2.709 bit | `automata/tabellen/t08_verschluesselt.csv`, `t08a_groesstes_G.csv` | `tables.py` |
+| about 1 bit for the classes 23, 77, 178 and 232 under another product reference (F = 0.967, G = 1.022 bit after 3 steps) | printed, less than 1 second | `other_reference.py` |
+| 78 of 280 cases, 2.709 bit | `automata/tabellen/t08_verschluesselt.csv`, `t08a_groesstes_G.csv` | `tables.py` |
 | 244 encrypted cases, all covered by the lemma | [`automata/report.md`](automata/report.md), section 3.5; recomputed in `verification/automata_code/out/lemma.txt` | `make_report.py`; `lemma.py` |
 | privacy without noise: 15 classes, 23 of 24, 12.6% | `automata/tabellen/t09a_privat_zahlen.csv` | `tables.py` |
 | rule 7: 0.910, 0.661 and 0.588 bit | `automata/tabellen/t10b_zielkonflikt_n12_m3.csv` | `tables.py` |
 
 The numbers of the proofs stand at each theorem in the line *Recomputed*, which names the script; the numbers of the report stand above a line *Source* that names the table and the script.
 
-The working language of the study was German. The two verification reports and the literature check are English translations of the German originals, checked number by number against them; the proofs and the automata report were written in English. File names, some script comments and some printed labels are German. For this folder, pointers and paths in the texts and scripts were adapted, and in the automata report one sentence was made more precise: it now names the measure for class 12 (marked there).
+The working language of the study was German. The two verification reports and the literature check are English translations of the German originals, checked number by number against them; the proofs and the automata report were written in English. File names, some script comments and some printed labels are German. For this folder, pointers and paths in the texts and scripts were adapted, and the model name that the originals give for the verifiers was left out. In the automata report the measure for class 12 is now named, at two places (summary item 5 and row 14 of section 4). After the reading of the English page, the references of the bound for the classes 23, 77, 178 and 232 were named in the report (summary item 6 and row 16 of section 4), three sentences of the proofs were corrected (5.4(e), section 10, point 1, and section 11, point 10), and the page numbers of one source in the proofs and in the literature check. Except for the page numbers in the proofs, all these places are marked.
 
 ## Not included
 
 - The stationary distributions (`automata/pi_cache/`), the profiles for each ring (`automata/profile/`), the logs, and four large tables: `automata/zusammenfassung.csv` (29 MB), `anordnungen.csv` (19 MB), `unbedingt_anordnungen.csv` and `exakt_nullen.csv`. In the report, files that are not here are marked †.
 - The verifier's binary profiles (`verification/automata_code/out/*.bin`), its zero test for every case (`nullen.csv`, 2.4 MB), and compiled programs.
-- The German note and the report of a third reader who compared that note line by line with this material.
+- The German note, the report of a third reader who compared that note line by line with this material, and the report of the reader of the English page.
 
 Except for the last item, all of these are regenerated by the programs.
 
 ## Checks
 
-The proofs and the automata study were each checked by an agent that had no part in the work, with its own code; the findings are in the two reports and have been worked in. The theory verifier has re-read every changed or added passage of the proofs; nobody has done this for the automata report. The third reader compared the German note with the proofs, the report, both verifications and the literature check and found 26 points: one false statement, six overdrawn ones, eleven imprecise ones and eight of language; they are corrected. Nobody has checked the English page of the note apart from its author, the verdicts of the literature check a second time, or, with separate code, the counts over random families in the proofs, the walls, and the rings of 14 and 16 cells at ε = 0.001. The reports mention no check by a human.
+The proofs and the automata study were each checked by an agent that had no part in the work, with its own code; the findings are in the two reports and have been worked in. The theory verifier has re-read every passage of the proofs that was changed after its first report. Eight places corrected after that, and the corrections of the automata report, were read by the agent that read the English page. The third reader compared the German note with the proofs, the report, both verifications and the literature check and found 26 points: one false statement, six overdrawn ones, eleven imprecise ones and eight of language; they are corrected. A further agent read the English page against all of this and recomputed the numbers of its automata section and its small examples with its own code; its findings are worked in.
+
+Nobody has checked the corrections made after that reading, the verdicts of the literature check a second time or, with separate code, the counts over random families in the proofs and the walls. The two verifiers and the two readers are agents of one and the same model, so shared blind spots are not excluded. The reports mention no check by a human.
 
 ## Provenance
 

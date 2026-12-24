@@ -391,7 +391,7 @@ Searched with alphaXiv and Consensus for mutual information between blocks, inte
 - Lizier, J. T., Prokopenko, M., Zomaya, A. Y. (2014). A framework for the local information dynamics of distributed computation in complex systems. https://doi.org/10.1007/978-3-642-53734-9_5; arXiv:0811.2690 [EX; data from LC-S]
 - Mariot, L., Mazzone, F., Manzoni, L., Leporati, A. (2026). How to reconstruct (anonymously) a secret cellular automaton. arXiv:2604.11362, preprint [EX]
 - Miller, W. A., et al. (2019). Geometric measures of information for quantum state characterization. arXiv:1905.07520 [EX]
-- Niemiro, W., Rajkowski, Ł. (2023). Local dependence graphs for discrete time processes. *PMLR* 213, 1–19 (CLeaR 2023). https://proceedings.mlr.press/v213/niemiro23a.html [EX]
+- Niemiro, W., Rajkowski, Ł. (2023). Local dependence graphs for discrete time processes. *PMLR* 213, 772–790 (CLeaR 2023). https://proceedings.mlr.press/v213/niemiro23a.html [EX; pages corrected after the publisher's page]
 - Penrose, O., Percival, I. C. (1962). The direction of time. *Proc. Phys. Soc.* 79(3), 605–616. https://doi.org/10.1088/0370-1328/79/3/318 [NR]
 - Pizzi, A., et al. (2024). Bipartite mutual information in classical many-body dynamics. *Phys. Rev. B* [AB; volume and DOI not checked]
 - Raginsky, M. (2011). Directed information and Pearl's causal calculus. *Allerton 2011*, 958–965. https://doi.org/10.1109/Allerton.2011.6120270; arXiv:1110.0718 [EX]

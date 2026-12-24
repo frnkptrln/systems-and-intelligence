@@ -1,16 +1,16 @@
 # Mutual Images: When Two Parts Hold Each Other Without Loss
 
-**Status:** Working note of 24 December 2026, with proofs and exact computations, independently verified with the exceptions named under [Verification](#verification). No independent reader has checked this page itself. Not a repository claim.
+**Status:** Working note of 24 December 2026, with proofs and exact computations, independently verified with the exceptions named under [Verification](#verification). An agent that had no part in it has read this page against the proofs, the tables and the reports. Not a repository claim.
 
-**Scope:** The note asks when one part of a world can hold the state of another without loss, when two can hold each other, and what this costs, for finite irreducible Markov chains whose parts are factors (simultaneous parts) or windows (alternating parts), and for two blocks in elementary cellular automata with noise.
+**Scope:** The note asks what two parts of a world can hold of each other without loss, for finite irreducible Markov chains whose parts are factors (simultaneous parts) or windows (alternating parts), and for two blocks in elementary cellular automata with noise.
 
-**Epistemic status:** The larger part is known or known in its core. Of the 24 statements that the literature check had before it, 1 is known, 14 are known in their core and 9 were not found in this form, which says nothing about priority; what was added later has no verdict. The theorems neither support nor refute the strong thesis.
+**Epistemic status:** The larger part is known or known in its core. Of the 24 statements that the literature check had before it, 1 is known, 14 are known in their core and 9 were not found in this form, which says nothing about priority; what was added later has no verdict. The theorems neither support nor refute the strong thesis, that individual minds are perspectives of a single consciousness.
 
 **Evidence:** [proofs](../../lab/experiments/mutual_images/proofs/proofs.md) · [cellular automata](../../lab/experiments/mutual_images/automata/report.md) · [verification of the theorems](../../lab/experiments/mutual_images/verification/theory.md) · [verification of the automata study](../../lab/experiments/mutual_images/verification/automata.md) · [literature check](../../lab/experiments/mutual_images/literature.md) · [overview and reproduction](../../lab/experiments/mutual_images/README.md)
 
-One part holds another if its state determines the state of the other at a fixed offset in time. In one direction this is possible even in a world that generates randomness; a part that holds an earlier state of another is open, unless the other is its own coarsening. Two simultaneous parts whose offsets do not add up to zero hold each other only in a periodic world, as readings of one clock. Two windows can hold each other's last visit in an aperiodic world with randomness as well. In both cases, what a part receives already follows from its own past.
+The image that one part carries of another is what its state says about the state of the other, at a fixed offset in time or, for windows, at the last visit. If it determines that state, the image is lossless, and the part holds the other. In one direction this is possible even in a world that generates randomness; a simultaneous part that holds an earlier state of another is open, that is, its environment can change its future, unless the state of the other follows from its own at the same time. Two simultaneous parts whose offsets do not add up to zero hold each other only in a periodic world, as readings of one clock. Two windows can hold each other's last visit in an aperiodic world with randomness as well. In both cases, what a part receives already follows from its own past.
 
-In elementary cellular automata with noise, no image is lossless; if the rule depends on both neighbors, adjacent blocks carry lossy images of each other in both directions. The strong thesis, that individual minds are perspectives of a single consciousness, is neither supported nor refuted.
+In elementary cellular automata with noise, no image is lossless; if the rule depends on both neighbors, adjacent blocks carry lossy images of each other in both directions.
 
 ## At a glance
 
@@ -28,7 +28,7 @@ The terms are defined below. The theorem numbers refer to the [proof appendix](.
 
 ## The question
 
-The draft definition of information for a part, of 11 December, had one consequence from the start: access to another perspective runs only through differences that cross the boundary, "I would have to listen to you" ([definition](../../lab/experiments/boundary_criterion/README.md#definition)). [The Self-Image](the-self-image.md#open) left open whether two open parts can represent each other losslessly. This note takes up both. When can one part hold the state of another without loss, and when can two hold each other? What does it cost, in self-forgetting and in self-share? What of the other stays out of reach of every image? And what does this mean for the strong thesis: there is a single consciousness, and individual minds are its perspectives?
+The draft definition of information for a part, of 11 December, had one consequence from the start: access to another perspective runs only through differences that cross the boundary, "I would have to listen to you" ([definition](../../lab/experiments/boundary_criterion/README.md#definition)). [The Self-Image](the-self-image.md#open) left open whether two open parts can represent each other losslessly. This note takes up both. When can one part hold the state of another without loss, and when can two hold each other? What does it cost the part that holds, in memory of itself and in dependence on itself? What of the other stays out of reach of every image? And what does this mean for the strong thesis: there is a single consciousness, and individual minds are its perspectives?
 
 ## Framework and definitions
 
@@ -37,8 +37,8 @@ The framework is that of [The Boundary Criterion](the-boundary-criterion.md) and
 - **Clock.** A clock grows by one at every step, modulo its length. The longest is the phase; its length is the period of the world, and every clock is a function of it (Lemma 1.3). With period 1 the world is aperiodic.
 - **Simultaneous parts.** Y¹ₜ and Y²ₜ are the states of two parts, each a function of the world state with at least two values. If the state of one follows from that of the other at the same time, it is a coarsening of the other. Two parts are free if every combination of their states occurs. In product form, the world state consists of both and a rest Rₜ, and every combination occurs; without a rest, the world is closed.
 - **Windows.** Two windows are disjoint sets of world states. The last visit of a window is the state in which the world was last there. A sojourn comprises the visits of one window between two visits of the other; its last state is the exit state.
-- **Holding.** Part 1 holds part 2 at offset k if Y²ₜ is a function of Y¹ₜ₊ₖ, that is, if the loss H(Y²ₜ | Y¹ₜ₊ₖ) is zero under π. If part 2 also holds part 1, at offset l, they hold each other, and k + l is the round trip. For windows, what counts is what the state at a visit says about the other's last visit.
-- **Open, news.** A part is sealed if no difference in its environment changes its future under intervention; otherwise it is open and hears its environment. A part carries news if its past path does not fix its next state. It carries none exactly when it is a function of the phase (Lemma 1.4). For windows, the sequence of exit states counts.
+- **Image, loss, holding.** Entropies H and mutual informations I are in bits. The image that part 1 carries of part 2 at offset k is what its state Y¹ₜ₊ₖ says about Y²ₜ; its loss is H(Y²ₜ | Y¹ₜ₊ₖ) under π. If the loss is zero, the image is lossless: Y²ₜ is a function of Y¹ₜ₊ₖ, and part 1 holds part 2 at offset k, an earlier state for k ≥ 1, a later one for k < 0. If part 2 also holds part 1, at offset l, they hold each other, and k + l is the round trip. For windows there is no fixed offset: the image is what the state at a visit says about the other window's last visit.
+- **Open, news.** A part is sealed if no difference in its environment, the world state apart from the part itself, changes its future under intervention; otherwise it is open and hears its environment. A part carries news if its past path does not fix its next state. It carries none exactly when it is a function of the phase (Lemma 1.4). For windows, the sequence of exit states counts.
 
 In product form, a lossy image after k ≥ 1 steps has a degree, with the rest held fixed (G) or averaged out (F); the proofs write W and W̄:
 
@@ -58,13 +58,13 @@ The distribution from which the world state is set is the reference, a stipulati
 - **Not for sealed parts.** At an offset k ≥ 1, a sealed part holds at most its own coarsenings.
 - **Not with a strictly positive kernel.** No part then holds any part at an offset k ≠ 0, not even itself (2.1(e)).
 
-**Theorem 2.3 (each other).** Two parts that hold each other have the same number of states, and each is a delayed, renamed copy of the other. A round trip that is not zero has further consequences:
+**Theorem 2.3 (each other).** Two parts that hold each other have the same number of states, and each is a renamed copy of the other, shifted in time. A round trip that is not zero has further consequences:
 
 - Both read one clock. They are functions of the phase, their joint process is periodic, and neither carries news. In an aperiodic world this does not occur.
 - If the two divide the world states differently, both are open.
 - The world may still generate randomness, but only among states of the same phase, which neither part distinguishes; an example with four states has h(K) = 1/3 bit.
 
-A common clock alone is not enough: one part must be a renamed copy of the other, shifted by a fixed offset. If the round trip is zero, none of the consequences holds in general: in the thermometer, part 1 holds the previous state of part 2 and part 2 the next state of part 1, the world is aperiodic, and both carry news.
+Reading one clock is not enough to hold each other. If the round trip is zero, none of the consequences holds in general: in the thermometer, part 1 holds the previous state of part 2 and part 2 the next state of part 1, the world is aperiodic, and both carry news.
 
 **Theorems 2.4 to 2.7 (free parts).** Free parts that hold each other at the offsets (1, 1) are two bits in the twisted swap (a, b) → (b, ¬a) or in its mirror image (2.4). If two free parts with q states each hold each other, a positive round trip takes at least q steps, whatever the rest of the world does; exactly q steps occur for every even q and for no odd q (2.5, 2.6). A closed world whose two parts hold each other with a round trip that is not zero is a deterministic cycle through all q² states (2.5).
 
@@ -76,31 +76,31 @@ Except where an intervention is named, these statements hold under π.
 
 **Theorem 6.1 (the last visit).** What a state a of window 1 says about the last visit of window 2 is the distribution of the first state of window 2 that the time-reversed chain reaches from a. The image is lossless if and only if, for every a, all paths into a have the same last state in window 2. If a lossless image takes at least two values, the window that holds it is open. In one direction, what is held can be news; an example has four states.
 
-**Theorem 6.2 (each other).** If two windows hold each other's last visit, each exit state of one is followed by exactly one exit state of the other, and together these form a deterministic cycle. At every visit, the other's last visit is a function of the window's own previous exit state: no news crosses. The world itself may be aperiodic and generate randomness. The smallest example in which both images take at least two values has four states, a₁ → b₁ → a₂ → b₂ → a₁, and stays in a₁ with probability ½. The windows {a₁, a₂} and {b₁, b₂} hold each other's last visit, and h(K) = 0.4 bit. The periodicity of Theorem 2.3 does not carry over to windows.
+**Theorem 6.2 (each other).** If two windows hold each other's last visit, each exit state of one is followed by exactly one exit state of the other, and together these form a deterministic cycle. At every visit, the other's last visit is a function of the window's own previous exit state: no news crosses. The world itself may be aperiodic and generate randomness. If both images take at least two values, the world has at least four states. An example with four is the cycle a₁ → b₁ → a₂ → b₂ → a₁ that stays in a₁ with probability ½. The windows {a₁, a₂} and {b₁, b₂} hold each other's last visit, and h(K) = 0.4 bit.
 
 **Theorem 6.3 (the whole last sojourn).** If two windows together cover the world, and each holds at every visit the whole last sojourn of the other including its duration, the world is a deterministic cycle. With a rest beside the windows this fails: if the randomness lies in a waiting time outside both, both can hold the whole sojourn.
 
-**Theorem 5.4(e) (the inside of a sojourn).** What a window goes through during a sojourn, and how long it lasts, reaches the rest of the world only through the exit state. What that state does not fix stays outside both images.
+**Theorem 5.4(e) (the inside of a sojourn).** What a window goes through during a sojourn, and how long it lasts, reaches the other window, and everything after the sojourn, only through the exit state.
 
 ## What an image costs
 
 This section is about simultaneous parts, in product form where flows are concerned.
 
-**Memory (2.2, 2.3(h), 4.1).** If a part holds another with the same number of states, its state is a renamed copy of the other, and of its own earlier state it knows exactly what the other shared with it at that time, I(Y¹; Y²). If the two are independent under π, that is nothing: the image replaces the part's own state and is not added to it. For any two parts and any offsets, lossless or not, the two losses together are at least what either part forgets about itself over the round trip:
+**Memory (2.2, 2.3(h), 4.1).** If a part holds another with the same number of states, its state is a renamed copy of the other, and it says about its own earlier state exactly what the other's state said about it at that time, I(Y¹; Y²). If the two are independent under π, that is nothing: the image replaces the part's own state and is not added to it. For any two parts and any offsets, lossless or not, the two losses together are at least what either part forgets about itself over the round trip:
 
 $$
 H(Y^2_t \mid Y^1_{t+k}) \;+\; H(Y^1_t \mid Y^2_{t+l}) \;\ge\; H(Y^i_t \mid Y^i_{t+k+l}), \qquad i = 1, 2
 $$
 
-Self-memory and the image of the other, F or G, are together at most the entropy of the state reached after k ≥ 1 steps (4.1).
+Self-memory, I(Y¹ₜ₊ₖ; Y¹ₜ), is what a part's state says about its own earlier state. Together with the image of the other, F or G, it is at most the entropy of the state reached after k ≥ 1 steps (4.1).
 
 **Flow (4.2).** The inflow of a part is I(Yₜ₊₁; Xₜ | Yₜ), what the world state says about its next state beyond its present one; the outflow of part 2 is the inflow of its environment. Neither measure obeys all the bounds. Under π, after k ≥ 1 steps:
 
-- G is at most k times the inflow of part 1 and k times the outflow of part 2. It can exceed the directed information from part 2 to part 1: if part 1 becomes the sum modulo 2 of part 2 and a fresh coin in the rest, a one-time pad, G is 1 bit and the directed information 0.
+- G is at most k times the inflow of part 1 and k times the outflow of part 2. It can exceed the directed information from part 2 to part 1 (the sum over the k steps of what the past of part 2 says about the next state of part 1, given part 1's own past): if part 2 is a fair coin and part 1 becomes its sum modulo 2 with a second fair coin in the rest, a one-time pad, G is 1 bit and the directed information 0.
 - F is at most the directed information and k times the inflow of part 1. It can exceed k times the outflow of part 2, for example if both parts read one source and do not hear each other.
 - k times the direct flow, which is G after one step, bounds neither, because the rest can relay.
 
-**Time (4.3).** The self-share e = I(Yₜ₊₁; Yₜ) / I(Yₜ₊₁; Xₜ), taken under π, measures how well a part can be predicted from itself. If part 1, with self-share e and a positive inflow, holds part 2 at an offset k ≥ 1, then under π
+**Time (4.3).** The self-share e = I(Yₜ₊₁; Yₜ) / I(Yₜ₊₁; Xₜ), taken under π, is the share of what the world state says about a part's next state that the part's present state says already. If part 1, with self-share e and a positive inflow, holds part 2 at an offset k ≥ 1, then under π
 
 $$
 k \;\ge\; \frac{H(Y^2 \mid Y^1)}{(1-e)\; I(Y^1_{t+1};\,X_t)}
@@ -112,9 +112,15 @@ The bound is sharp. A high self-share alone does not mean that a full image take
 
 For simultaneous parts in product form, two states of part 2 are **never separated** by part 1 if setting the one or the other gives the whole future path of part 1 the same distribution, for every state of part 1 and of the rest. Such states form classes. Which state of its class is present is private for part 1, and the entropy of this, given the class, is the private share (5.1).
 
-Under every product reference, every image that part 1 carries in a later state or in its whole path loses at least the private share (5.3). For the dependence observed under π this does not hold: through correlation, a part can know something that is private for it. If part 1 holds part 2 at an offset k ≥ 1, nothing is private for it; if part 1 is sealed, everything is (5.4).
+Under every product reference, every image that part 1 carries in a later state or in its whole path loses at least the private share (5.3). For the dependence observed under π this does not hold: through correlation, the state of a part can carry information about something that is private for it. If part 1 holds part 2 at an offset k ≥ 1, nothing is private for it; if part 1 is sealed, everything is (5.4).
 
-Five degrees of privacy form a chain in which each implies the next, and none of the implications can be reversed (5.2): part 2 is mute, its environment does not hear it; a sealed part of the world contains part 1 and does not distinguish the states of part 2; no two states of part 2 are ever separated; G is zero for every k ≥ 1; F is zero for every k ≥ 1, under one fixed product reference.
+Five degrees of privacy form a chain, from the strongest to the weakest. Each implies the next, and none of the implications can be reversed (5.2):
+
+1. Part 2 is mute: its environment does not hear it.
+2. Some sealed part of the world contains part 1 and does not distinguish the states of part 2.
+3. No two states of part 2 are ever separated: part 2 is entirely private for part 1.
+4. No single later state of part 1 carries an image of part 2: G is zero for every k ≥ 1.
+5. The same with the rest averaged out: F is zero for every k ≥ 1, under one fixed product reference.
 
 ## Correlation without an image
 
@@ -128,11 +134,11 @@ Parts that are not free can also be correlated through a common coarsening.
 
 ## Automata: two blocks on a ring
 
-Everything was computed exactly from the transition law, without sampling and in floating point, for all 88 classes of elementary cellular automata on rings of 6 to 12 cells. After each step, each cell flips independently with probability ε = 0.001, 0.01 or 0.1. The parts are two blocks of m = 2 or 3 cells, with d cells between them on one side and d′ ≥ d on the other; both gaps together are the rest. F and G were computed for k = 1 to 24 under two product references: the uniform distribution u, and π⊗, the product of the marginals of π on the two blocks and the rest. Under u, rings of 14 and 16 cells were added. Unless stated otherwise, the numbers are for 12 cells, m = 2 and ε = 0.01. The exact zeros named here are proved for every ε between 0 and 1/2.
+In an elementary cellular automaton, the next value of a cell, 0 or 1, follows from its own value and those of its two neighbors. Rules that turn into each other by reflection or by exchanging 0 and 1 form a class, named after its smallest rule number. Everything was computed exactly from the transition law, without sampling and in floating point, for all 88 classes on rings of 6 to 12 cells. After each step, each cell flips independently with probability ε = 0.001, 0.01 or 0.1. The parts are two blocks of m = 2 or 3 cells, with d cells between them on one side and d′ ≥ d on the other; both gaps together are the rest. F and G were computed for k = 1 to 24 under two product references: the uniform distribution u, and π⊗, the product of the marginals of π on the two blocks and the rest. Under u, rings of 14 and 16 cells were added. Unless stated otherwise, the numbers are for 12 cells, m = 2 and ε = 0.01. The exact zeros named here are proved for every ε between 0 and 1/2.
 
-A class **carries a mutual image** here if the largest F under u over k = 1 to 24 exceeds 0.01 bit in both directions. Threshold and maximum are stipulations. Such an image is not lossless, and F also reads the block's own earlier state, whereas "holding" asks the later state alone.
+A class **carries a mutual image** here if the largest F under u over k = 1 to 24 exceeds 0.01 bit in both directions. Threshold and maximum are stipulations. F also reads the block's own earlier state, whereas "holding" asks the later state alone.
 
-**Near blocks see each other.** For adjacent blocks (d = 0, d′ ≥ 1), the image after one step under u is λ\_r(1 − h(ε)) in one direction and λ\_l(1 − h(ε)) in the other, for F as for G; λ\_l and λ\_r are the fractions of neighborhoods in which the rule depends on the left or the right neighbor. All 78 classes whose rule depends on both neighbors therefore carry a mutual image, with at least 0.230 bit per direction. With the gap it becomes rarer. The number of classes with a mutual image, for m = 2:
+**Near blocks carry images of each other.** For adjacent blocks (d = 0, d′ ≥ 1), the image after one step under u is λ\_r(1 − h(ε)) in one direction and λ\_l(1 − h(ε)) in the other, for F as for G; λ\_l and λ\_r are the fractions of neighborhoods in which the rule depends on the left or the right neighbor. All 78 classes whose rule depends on both neighbors therefore carry a mutual image, with at least 0.229 bit per direction. With the gap it becomes rarer. The number of classes with a mutual image, for m = 2:
 
 | Ring, noise, offsets | d = 0 | d = 1 | d = 2 | d = 3 | d = 4 |
 | --- | --- | --- | --- | --- | --- |
@@ -141,23 +147,23 @@ A class **carries a mutual image** here if the largest F under u over k = 1 to 2
 | 12 cells, ε = 0.1, k ≤ 24 | 80 | 42 | 8 | 7 | 10 |
 | 16 cells, ε = 0.01, through the gap alone, k ≤ d′ | 78 | 62 | 33 | 14 | 5 |
 
-The counts depend on ring, threshold, offsets, measure and reference. On a ring, the second image can also have come the other way round, which takes more than d′ steps; the last row excludes this.
+The counts depend on ring, threshold, offsets, measure and reference. On a ring, the second image can also have come the other way round, which takes more than d′ steps. On 12 cells this way is shortest at d = 4, where both gaps are equal, and the count rises again there. The last row excludes it.
 
 **It is never lossless.** Noise on every cell makes the kernel strictly positive (2.1(e)). Self-memory and the image of the other are together at most m(1 − h(ε)) (4.1). Under u, at ε = 0.001 and 0.01 and on rings with an even number of cells, the shifts (rules 15 and 170) with d = d′ come closest to a lossless mutual image, measured by F or by the later state alone. The blocks swap their contents: 0.971 of the block on 6 cells at ε = 0.001 after 3 steps, and 0.684 on 12 cells at ε = 0.01 after 6 steps. At ε = 0.1 on 12 cells, other classes lead. Measured by G, rule 90 with adjacent blocks is ahead on 12 cells at ε = 0.01, with 0.809 after 2 steps.
 
-**One-way images.** In seven classes, the rule depends on one neighbor only: 3, 12, 15, 34, 60, 136 and 170. Against the flow of influence, the image is exactly zero until the ring closes, for k ≤ d′. Through the gap, only the block downstream sees, first after d + 1 steps (G). In 3, 12, 34 and 136, G then stays exactly positive for all computed k ≤ 24; in 15, 60 and 170 it is exactly zero again at some later offsets.
+**One-way images.** In seven classes, the rule depends on one neighbor only. Influence then moves in one direction, at most one cell per step. The block that lies downstream across the gap of d cells carries an image of the other, first after d + 1 steps (G). The other block can be reached only the long way round the ring, across d′ cells, so its image is exactly zero for k ≤ d′. Downstream, G stays exactly positive for all computed k ≤ 24 in the classes 3, 12, 34 and 136; in the other three, 15, 60 and 170, it is exactly zero again at some later offsets.
 
-**Correlation without an image.** In the classes 23, 77, 178 and 232, two blocks at distance d = 1 are correlated with 0.643 bit under π, while every image under intervention stays below 0.11 bit. Given the rest, 0.0023 bit of the correlation remain: it is a common phase that the rest carries. For adjacent blocks this does not hold; there, 0.751 bit of correlation stand beside an image of 0.460 bit under u.
+**Correlation without an image.** In the classes 23, 77, 178 and 232, two blocks at distance d = 1 are correlated with 0.643 bit under π, while F and G stay below 0.11 bit under both references and for all k ≤ 24. Other references can give more: a product reference that nearly fixes the rest and the block's own state gives about 1 bit. For adjacent blocks the bound does not hold; there, 0.751 bit of correlation stand beside an image of 0.460 bit under u. Given the rest, 0.0023 bit of the correlation at d = 1 remain: what the two blocks have in common is also in the rest.
 
-**Encrypted images.** In the rules 60, 90, 105 and 150, whose new cell is a sum modulo 2, F under u is exactly zero at every offset in 78 of 280 arrangements (ring, block size, gap), while G becomes positive, up to 2.709 bit (rules 105 and 150, m = 3, ε = 0.001, d = 2). The other block's state arrives as if encrypted with a one-time pad whose key the rest holds. In the rules 30, 45, 106 and 154, the same occurs only at single offsets; a sufficient condition is proved and covers all 244 cases found.
+**Encrypted images.** In the rules 60, 90, 105 and 150, whose new cell is a sum modulo 2, F under u is exactly zero at every offset in 78 of 280 cases (rule, ring, block size, gap and direction), while G becomes positive, up to 2.709 bit (rules 105 and 150, m = 3, ε = 0.001, d = 2). The other block's state arrives as if encrypted with a one-time pad whose key the rest holds. In the rules 30, 45, 106 and 154, the same occurs only at single offsets; a sufficient condition is proved and covers all 244 cases found.
 
-**Privacy.** With noise, a block is entirely private only in the sealed classes 0, 51 and 204. Without noise, privacy is a property of the state. For d = 3 or 4, a block is then private in every state in the 15 equicontinuous classes, in more than half of the states in 23 of the 24 almost equicontinuous ones (the exception is rule 73), and in at most 12.6% of the states in the 49 classes without [walls](the-boundary-criterion.md#automata).
+**Privacy.** With noise, a block is entirely private only in the sealed classes 0, 51 and 204. Without noise, a block is private in a state of the other cells if none of its contents changes the later course of the other block. For d = 3 or 4, this holds in every state in the 15 equicontinuous classes, in more than half of the states in 23 of the 24 almost equicontinuous classes (the exception is rule 73), and in at most 12.6% of the states in the other 49. The first two groups are the classes with [walls](the-boundary-criterion.md#automata).
 
-**Self-share.** A high self-share under π and a mutual image occur together: for m = 3, rule 7 has e = 0.910 and, at d = 0, a mutual image of 0.661 bit under π⊗ (0.588 bit under u). An upper bound on the self-share of a class with an image is proved only for the self-share measured under u: 1 − 1/(2m), which moves toward 1 with the block size ([The Self-Image](the-self-image.md#automata-the-trade-off-depends-on-the-reference)).
+**Self-share.** A high self-share under π and a mutual image occur together: for m = 3, rule 7 has e = 0.910 and, at d = 0, a mutual image of 0.661 bit under π⊗ (0.588 bit under u). Only for the self-share measured under u is a bound for classes with an image proved, 1 − 1/(2m) ([The Self-Image](the-self-image.md#automata-the-trade-off-depends-on-the-reference)).
 
 ## What is known and what was not found
 
-An agent that had no part in the note made the [literature check](../../lab/experiments/mutual_images/literature.md). "Known in its core" means that the step that carries the statement is in the literature, with a different wording or framework; "not found" says only what the search produced. The table groups statements; the check has a verdict for each.
+An agent that had no part in the note made the [literature check](../../lab/experiments/mutual_images/literature.md). "Known in its core" means that the step that carries the statement is in the literature, with a different wording or framework; "not found" says only what the search produced. The table groups statements and leaves out 1.2 (not found, elementary), 1.3 and 8.2 (known in their core); the check has a verdict for each.
 
 | Statement | Status | Reference |
 | --- | --- | --- |
@@ -166,9 +172,9 @@ An agent that had no part in the note made the [literature check](../../lab/expe
 | Parts that hold each other at the same time are one part (3.1) | known | Wolpert 2008 |
 | Offsets (1, 1), closed worlds, N positions (2.4, 2.5, 7.1, 7.3) | not found in this form, the closed worlds are known | Cooper and Graham 2004 |
 | Each of N parts holds each (7.2) | construction known, reading not found | de Bruijn 1946 (two letters); Cooper and Graham 2004 |
-| Cost in memory (2.2, 4.1) | known in its core, the reading as a replacement not found | Rajski 1961; Lizier, Prokopenko and Zomaya 2014 |
+| Cost in memory (2.2, 2.3(h), 4.1) | known in its core: 2.2 and 2.3(h) are the triangle inequality of conditional entropy; the reading as a replacement not found | Rajski 1961; Lizier, Prokopenko and Zomaya 2014 |
 | Flow bounds (4.2(a)–(d)) | (a) known, the others known in their core | Massey 1990; Xu and Raginsky 2017 |
-| Averaged image and outflow (4.2(e)); delay bound (4.3) | not found in this form; for 4.2(e) the phenomenon is known | related: Raginsky 2011; Xu and Raginsky 2017 |
+| Averaged image and outflow (4.2(e)); delay bound (4.3) | not found in this form; for 4.2(e) the phenomenon is known, for 4.3 the kind of bound, time at least information divided by inflow | related: Raginsky 2011; Xu and Raginsky 2017 |
 | Privacy (5.1, 5.3, 5.4); chain of five degrees (5.2) | known in its core; the chain not found as a whole | Goguen and Meseguer 1982; Focardi and Gorrieri 1995 |
 | Last visit through time reversal (6.1) | known in its core, criterion for losslessness not found | Mijatović and Vysotsky 2020 |
 | Two windows hold each other (6.2, 6.3) | not found in this form | related to 6.2: Colquhoun and Hawkes 1987 |
@@ -176,26 +182,26 @@ An agent that had no part in the note made the [literature check](../../lab/expe
 | Encrypted images in additive automata | principle known, occurrence not found | Shannon 1949 |
 | 1.4, 2.1(e), 2.6, 2.7, 4.2(f), 7.4, 8.1(d) | no verdict, written after the check | – |
 
-The check found no computation like the one above, two blocks in all 88 classes with an image under intervention. Cassiano and Barbosa (2014) have the same setting and measure total correlation, not an image.
+The check found no computation like the one above, two blocks in all 88 classes with an image under intervention. Cassiano and Barbosa (2014) have the same setting and measure total correlation, not an image. Two findings of the automata section are known in their core: with noise no image is lossless, and one-way images are exactly zero until the ring closes.
 
 ## What this means for the strong thesis
 
-In the strong thesis, perspectives have the form of windows: one process, many windows. The note does not assume the thesis. It says only what perspectives can hold of each other if they are parts of a finite Markov chain. What follows from the theorems:
+In the strong thesis, perspectives have the form of windows: one process, many windows. The note does not assume the thesis. What follows from the theorems:
 
-- **"I would have to listen to you" is a theorem for lossless images, in both forms.** A simultaneous part that holds an earlier state of another is open, unless the other is its own coarsening (2.1); a window whose lossless image takes at least two values is open (6.1). Under intervention, a sealed perspective carries no image of another, not even a lossy one (5.4).
+- **"I would have to listen to you" is a theorem for lossless images, in both forms.** A simultaneous part that holds an earlier state of another is open, unless the other is its own coarsening (2.1); a window whose lossless image takes at least two values is open (6.1). Under intervention, a sealed perspective carries no image of another that is free of it, not even a lossy one (5.4).
 - **Two perspectives can hold each other.** Simultaneous parts with a round trip that is not zero can do so only in a periodic world (2.3). For windows, the form of the thesis, this condition does not apply (6.2). Neither form needs a world without randomness.
 - **What passes between them is limited.** In both cases neither perspective carries news: what one receives from the other is already fixed by its own past path, for windows by its own previous exit state. A perspective that carries news can be held by another, but under these conditions not mutually (2.3, 6.2, 6.3).
-- **Something stays outside.** Outside both images of two windows stays what the exit state does not fix of the duration and the inside of a sojourn (5.4(e)). Only in a deterministic cycle can two windows that make up the world each hold the whole last sojourn of the other (6.3).
+- **Something can stay outside.** Outside both images of two windows stays what the exit state does not fix of the duration and the inside of a sojourn (5.4(e)). Only in a deterministic cycle can two windows that make up the world each hold the whole last sojourn of the other (6.3).
 - **Correlation is not access.** Two perspectives can be correlated under π without either carrying an image of the other under intervention (8.1).
 
-What does not follow: no theorem speaks of experience, and the theorems neither support nor refute the strong thesis. Everything holds for finite irreducible chains. Whether a deterministic exchange of exit states should be called "knowing each other" is not decided; mutual losslessness allows no more. The image that the whole has of itself is not treated. That holding, hearing and privacy are defined here as properties of a dynamics speaks neither for information nor for consciousness as fundamental; the note does not decide that question.
+What does not follow: no theorem speaks of experience, and the theorems neither support nor refute the strong thesis. Everything is proved for finite irreducible chains only. Whether a deterministic exchange of exit states should be called "knowing each other" is not decided; for two windows, mutual losslessness allows no more. The image that the whole has of itself is not treated. That holding, hearing and privacy are defined here as properties of a dynamics speaks neither for information nor for consciousness as fundamental; the note does not decide that question.
 
 ## Open
 
 - **Windows.** A lower bound for the two losses together, as 2.3(h) gives it for simultaneous parts, is missing; so is a degree for the image of the last visit under intervention. More than two windows are not treated.
 - **Length of the round trip.** It is open which round trips occur beyond the cases named in 2.5 to 2.7, and whether $q^{N-1}$ is attained for all (q, N) with N ≥ 3 other than three bits.
 - **Privacy and self-share.** A measure of "almost private" is missing. The bound of 4.3 holds for the self-share under π; for product references none is proved.
-- **Framework.** Infinite systems, parts without Markov dynamics and description lengths are not treated.
+- **Framework.** Infinite systems, worlds without the Markov property, and description lengths are not treated.
 - **Automata.** Windows and larger blocks are not computed. Whether the sufficient condition for encrypted images covers all cases on larger rings is open, and the sources of the correlation in the classes 23, 77, 178 and 232 have not been separated.
 - **Literature.** The search was thin in several fields that the check names, among them aggregated Markov chains (6.2, 6.3).
 
@@ -205,11 +211,13 @@ Proofs, code and data of a first version of 16 December 2026 are lost; the quest
 
 **Theorems.** [The verifier](../../lab/experiments/mutual_images/verification/theory.md) followed every proof line by line and recomputed the statements on small chains with its own code. In the proofs of the 21 theorems and three lemmas it had before it, it found no error. Beside the proofs it found eight errors, one gap and 14 imprecisions, most of them in conclusions that the text drew in words; one error lay in the claim of a theorem itself (5.2). The most important: the list of the sources of correlation was incomplete for worlds with a rest (8.1), all flow bounds had been ascribed to one measure (4.2), and "news" had no uniform definition (1.4, 2.3). All are corrected. The verifier settled three open points itself, among them Theorem 2.6, whose proof the author of the proofs checked in turn. It re-read every changed or added passage of the corrected version and found all theorems and proofs correct; three wordings were corrected after that.
 
-**Automata.** [The second verifier](../../lab/experiments/mutual_images/verification/automata.md) recomputed all 24 numerical values that had survived from the first version, with its own code; all agree. It found one error, two gaps and six imprecisions. The error: the report took the image with the flow to be lasting in all seven one-way classes, and in 15, 60 and 170 it is not. The more important gap: the report measured "lossless" with the block's own earlier state, the theorems without it. All are corrected; none of the 24 values changed. Six stipulations, such as the threshold and the reference, had to be inferred from the surviving numbers; whether the first computation had the same ones can no longer be checked.
+**Automata.** [The second verifier](../../lab/experiments/mutual_images/verification/automata.md) recomputed all 24 numerical values that had survived from the first version, with its own code; all agree. It found one error, two gaps and six imprecisions. The error: the report took the image with the flow to be lasting in all seven one-way classes. All findings are worked in; none of the 24 values changed. Six stipulations, such as the threshold and the reference, had to be inferred from the surviving numbers.
 
 **Note.** This page is a shorter English version of a German note that is not in this repository. A third agent compared that note with the proofs, the report, both verifications and the literature check and found 26 points, one false statement among them; they are corrected.
 
-**Nobody has checked** this page against its sources, apart from its author; the corrections of the automata report and the last ones of the proofs; with separate code, the counts over random families in the proofs, the walls, and 14 and 16 cells at ε = 0.001; and the verdicts of the literature check a second time. The reports mention no check by a human.
+**This page** was read on 24 December by a further agent against the proofs, the tables, both verifications and the literature check. It recomputed the numbers of the automata section and the small examples with its own code, and read the last corrections of the proofs and those of the automata report against the findings they answer. Its findings are worked in.
+
+**Nobody has checked** the corrections made after that; with separate code, the counts over random families in the proofs and the walls; and the verdicts of the literature check a second time. The two verifiers and the readers of the note and of this page are agents of one and the same model, so shared blind spots are not excluded. The reports mention no check by a human.
 
 ## Sources
 
@@ -217,7 +225,7 @@ The literature check compared the entries that have a DOI with the records at Cr
 
 - Bradley, R. C. (2005). Basic properties of strong mixing conditions. A survey and some open questions. Probab. Surv. 2, 107–144. [doi:10.1214/154957805100000104](https://doi.org/10.1214/154957805100000104)
 - Breuer, T. (1995). The impossibility of accurate state self-measurements. Philosophy of Science 62(2), 197–214. [doi:10.1086/289852](https://doi.org/10.1086/289852)
-- de Bruijn, N. G. (1946). A combinatorial problem. Nederl. Akad. Wetensch. Proc. 49, 758–764. (volume and pages not confirmed)
+- de Bruijn, N. G. (1946). A combinatorial problem. Nederl. Akad. Wetensch. Proc. 49, 758–764. (volume and pages after the list of his publications at TU Eindhoven)
 - Cassiano, K. K., Barbosa, V. C. (2014). Information integration in elementary cellular automata. [arXiv:1410.7584](https://arxiv.org/abs/1410.7584)
 - Colquhoun, D., Hawkes, A. G. (1987). A note on correlations in single ion channel records. Proc. R. Soc. Lond. B 230(1258), 15–52. [doi:10.1098/rspb.1987.0008](https://doi.org/10.1098/rspb.1987.0008)
 - Cooper, J. N., Graham, R. L. (2004). Generalized de Bruijn cycles. Ann. Comb. 8(1), 13–25. [doi:10.1007/s00026-004-0201-y](https://doi.org/10.1007/s00026-004-0201-y)
@@ -225,10 +233,10 @@ The literature check compared the entries that have a DOI with the records at Cr
 - Focardi, R., Gorrieri, R. (1995). A classification of security properties for process algebras. J. Comput. Secur. 3(1), 5–33. [doi:10.3233/JCS-1994/1995-3103](https://doi.org/10.3233/JCS-1994/1995-3103)
 - Goguen, J. A., Meseguer, J. (1982). Security policies and security models. Proc. 1982 IEEE Symposium on Security and Privacy, 11–20. [doi:10.1109/SP.1982.10014](https://doi.org/10.1109/SP.1982.10014)
 - Hitchcock, C., Rédei, M. (2020). Reichenbach's common cause principle. Stanford Encyclopedia of Philosophy. [plato.stanford.edu/entries/physics-Rpcc](https://plato.stanford.edu/entries/physics-Rpcc/)
-- Lizier, J. T., Prokopenko, M., Zomaya, A. Y. (2014). A framework for the local information dynamics of distributed computation in complex systems. [doi:10.1007/978-3-642-53734-9\_5](https://doi.org/10.1007/978-3-642-53734-9_5)
+- Lizier, J. T., Prokopenko, M., Zomaya, A. Y. (2014). A framework for the local information dynamics of distributed computation in complex systems. In: Guided Self-Organization: Inception, Springer, 115–158. [doi:10.1007/978-3-642-53734-9\_5](https://doi.org/10.1007/978-3-642-53734-9_5)
 - Massey, J. L. (1990). Causality, feedback and directed information. Proc. ISITA-90, 303–305. [preprint](https://www.isiweb.ee.ethz.ch/archive/massey_pub/pdf/BI532.pdf) (pages not confirmed)
 - Mijatović, A., Vysotsky, V. (2020). Stationary entrance Markov chains, inducing, and level-crossings of random walks. [arXiv:1808.05010](https://arxiv.org/abs/1808.05010)
-- Niemiro, W., Rajkowski, Ł. (2023). Local dependence graphs for discrete time processes. PMLR 213, 1–19. [proceedings.mlr.press/v213/niemiro23a](https://proceedings.mlr.press/v213/niemiro23a.html)
+- Niemiro, W., Rajkowski, Ł. (2023). Local dependence graphs for discrete time processes. PMLR 213, 772–790. [proceedings.mlr.press/v213/niemiro23a](https://proceedings.mlr.press/v213/niemiro23a.html)
 - Raginsky, M. (2011). Directed information and Pearl's causal calculus. Allerton 2011, 958–965. [doi:10.1109/Allerton.2011.6120270](https://doi.org/10.1109/Allerton.2011.6120270)
 - Rajski, C. (1961). A metric space of discrete probability distributions. Inf. Control 4(4), 371–377. [doi:10.1016/S0019-9958(61)80055-7](https://doi.org/10.1016/S0019-9958%2861%2980055-7)
 - Shannon, C. E. (1949). Communication theory of secrecy systems. Bell Syst. Tech. J. 28(4), 656–715. [doi:10.1002/j.1538-7305.1949.tb00928.x](https://doi.org/10.1002/j.1538-7305.1949.tb00928.x)
