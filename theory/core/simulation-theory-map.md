@@ -270,7 +270,7 @@ history, environment, task, or evaluator.
 **Simulation:** [`simulation-models/alignment-and-veto/ai-alignment-veto/`](../../simulation-models/alignment-and-veto/ai-alignment-veto/README.md)
 **Demonstrates:** Side-by-side comparison of unaligned AI (drives substrate to collapse) vs. aligned AI (substrate veto forces homeostasis).
 **Supports claim in:** [`theory/veto/substrate-veto-thermodynamics.md`](../veto/substrate-veto-thermodynamics.md) and [`theory/veto/ai-alignment-biological-veto.md`](../veto/ai-alignment-biological-veto.md).
-**What it shows:** That, in a stylized paperclip setting, substrate coupling can shift dynamics from extraction/collapse toward a homeostatic regime.
+**What it shows:** That, in a stylized paperclip setting, substrate coupling can shift dynamics from extraction/collapse toward a homeostatic regime. *(Corrected 2026-12-24: only the resources collapse. The population stays at 100 in both scenarios, although the script announces starvation and titles a panel of its figure "Unaligned AI: Extinction". After the first steps the resources stay at 0.06 of 100 without the veto and swing between 7.5 and 11.5 with it. The [README](../../simulation-models/alignment-and-veto/ai-alignment-veto/README.md) has the reason and the command.)*
 **What it does NOT show:** That this is the *only* solution, or that this solution transfers to real-world AI systems where "substrate pain" is not easily defined.
 
 ---
