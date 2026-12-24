@@ -473,7 +473,7 @@ for q, N in ((3, 3), (4, 3), (5, 3), (6, 3), (7, 3), (8, 3), (9, 3), (10, 3), (2
 
 
 def as_chain(u, positions):
-    """The world as a Markov chain on the tuples; smallest round trip of every pair of parts by the support criterion."""
+    """The world as a Markov chain on the tuples; smallest positive round trip of every pair of parts by the support criterion."""
     P, N = len(u), len(positions)
     letters = {x: i for i, x in enumerate(sorted(set(u)))}
     Q = [tuple(letters[u[(c + th) % P]] for th in positions) for c in range(P)]
@@ -491,7 +491,7 @@ def as_chain(u, positions):
 
 for q, N in ((3, 3), (4, 3), (2, 4), (3, 4), (2, 5), (2, 6)):
     irr, hold, trips = as_chain(attained_world(q, N), [j * q for j in range(N)])
-    out(f"  as a Markov chain, q = {q}, N = {N}: irreducible {irr}, every part holds every other {hold}, smallest round trips {trips} "
+    out(f"  as a Markov chain, q = {q}, N = {N}: irreducible {irr}, every part holds every other {hold}, smallest positive round trips {trips} "
         f"(q^(N-1) = {q ** (N - 1)})")
 out(f"  time {time.time() - t0:.1f} s")
 
@@ -591,7 +591,7 @@ for N in range(3, 9):
 out(f"  every triple (q, N, e) with N >= 3, q^N <= 40000: {n} triples, {arrays} of them with N = 3, L even, e odd; "
     f"in every case the tuples are all different and the smallest self-determining lag is e q^(N-1)")
 irr, hold, trips = as_chain(world_with_lag(4, 3, 2), (0, 2, 4))
-out(f"  as a Markov chain, q = 4, N = 3, e = 2: irreducible {irr}, every part holds every other {hold}, smallest round trips {trips} (e q^(N-1) = 32)")
+out(f"  as a Markov chain, q = 4, N = 3, e = 2: irreducible {irr}, every part holds every other {hold}, smallest positive round trips {trips} (e q^(N-1) = 32)")
 # all closed worlds of three and four bits: sequences on Z_(2^N) read at N positions
 for N in (3, 4):
     P = 2 ** N

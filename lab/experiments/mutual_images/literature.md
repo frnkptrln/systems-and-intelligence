@@ -430,11 +430,11 @@ Added later on the same day by another checker, who had no part in the note, the
 
 1. **2.1(e) is known,** in the language of common information: two variables whose joint law leaves out no combination have no non-constant function in common (Yu and Tan 2022).
 2. **1.4 is known in its core.** It is standard for tail σ-fields and Markov shifts, as the proofs say themselves.
-3. **7.4(a) is known in its core for two letters, and there for every N ≥ 4.** The object has a name, *self-dual sequence*: a shift turns the sequence into itself plus a constant (Etzion 2025a, 2025b). For other alphabets single examples are printed; the answer for every (q, N), now Theorem 7.5, I did not find; it is not in Cooper and Graham 2004 or in the papers citing it that were read.
+3. **7.4(a) is known in its core for two letters, and there for every N ≥ 4.** The object has a name, *self-dual sequence*: a shift turns the sequence into itself plus a constant (Etzion 2025a, 2025b). For other alphabets single examples are printed; the answer for every (q, N) with N ≥ 3, now Theorem 7.5, I did not find; it is not in Cooper and Graham 2004 or in the papers citing it that were read.
 4. **4.2(f) and 8.1(d) are known in their core** (Xu and Raginsky 2017; Eichler 2012).
 5. **The criterion im A₂ ⊆ im A_R for additive rules**, above "not found in this form", is known in its core: the leakage of a linear scheme is a difference of two dimensions.
 
-**Not found in this form:** 2.6, 2.7, 2.8, 7.4(b), 7.5 for every (q, N), and 7.6; the parity step in 2.6(b) is known, and so are most steps in the proof of 7.5. For 6.2 and 6.3 the verdict stays, now on excerpts from the neighbouring field instead of abstracts.
+**Not found in this form:** 2.6, 2.7, 2.8, 7.4(b), 7.5 for every (q, N) with N ≥ 3, and 7.6; the parity step in 2.6(b) is known, and so are most steps in the proof of 7.5. For 6.2 and 6.3 the verdict stays, now on excerpts from the neighbouring field instead of abstracts.
 
 **The three verdicts read again hold.** For 7.2 the credit was incomplete: existence for every alphabet goes back to Martin 1934, before de Bruijn. For 6.2 the source named above could again not be opened.
 
@@ -515,11 +515,11 @@ The question behind 7.4, put for sequences: for which (q, N) is there a cyclic s
 - **Single-track codes.** A cyclic list of all q^N words in which every column is a shift of the first is a closed world in which every part holds every other. The first columns of Etzion's Examples 2 and 3 attain the bound (own computation: positions 0, 21, 15 with p = 9; positions 0, 240, 224, 208 with p = 64). He also asks that neighbouring words differ in one letter. That is more than 7.4 needs: for two letters and N = 2^t, t > 1, such a code with all words does not exist (Schwartz and Etzion 1999 [NR], quoted there), while the worlds do.
 - **Prime alphabets.** What the construction needs is a de Bruijn sequence of order N − 2 with the largest possible linear complexity, q^(N−2) − 1. According to its abstract, Blackburn, Etzion and Paterson 1996 [AB] show that this value is always reached over finite fields.
 - **(b)** For two letters and consecutive positions, (b) is contained in a known bound: p = 2^(N−1) would force a linear complexity of at most 2^(N−1) + 1, while a de Bruijn sequence of order N ≥ 3 has at least 2^(N−1) + N (Chan, Games and Key 1982 [AB]; Etzion 2025a, Theorem 1; own derivation). The congruence for arbitrary positions and alphabets I did not find.
-- **Every (q, N):** see 7.5.
+- **Every (q, N) with N ≥ 3:** see 7.5.
 
 ### 7.5 For N ≥ 3 the bound of 7.3 is attained, except by three bits
 
-**Verdict:** not found for every (q, N). Known in its core for two letters (see 7.4), and for prime q if the abstract of Blackburn, Etzion and Paterson 1996 is read rightly.
+**Verdict:** not found for every (q, N) with N ≥ 3. Known in its core for two letters (see 7.4), and for prime q if the abstract of Blackburn, Etzion and Paterson 1996 is read rightly.
 
 - Step 1: reading the walks alternately is the proof of Proposition 3 of Cooper and Graham 2004. That the lift of a closed walk closes only after q rounds if its letter sum is a unit: Alhakim and Akinwande 2011, Proposition 3.1(b); see also Mitchell and Paterson 1998, Theorem 5.6.
 - Step 2: for prime q, a de Bruijn sequence whose moment is not 0 is one with the largest possible linear complexity (own derivation); that such sequences exist, see 7.4. Prime powers and composite q I did not find; there the letters are taken in ℤ_q, while the papers on linear complexity take them in a field.
@@ -572,7 +572,7 @@ The question behind 7.4, put for sequences: for which (q, N) is there a cyclic s
 | Closed two-part worlds: which round trips occur, and at which offsets (2.8) | not found in this form, the case e = q known | Cooper and Graham 2004, Theorem 1 |
 | Flow bounds under other references (4.2(f)) | known in its core, counterexamples not found | Xu and Raginsky 2017, Eq. (13) |
 | Each of N parts holds each with an offset of its own (7.2) | construction known, reading not found | Martin 1934 (every alphabet); de Bruijn 1946 (two letters); Cooper and Graham 2004 |
-| p = q^(N−1) is attained (7.4(a)) | known in its core for two letters, N ≥ 4; not found for every (q, N) | Etzion 2025a, Lemma 15; Etzion 2025b, Examples 2 and 3; Cooper and Graham 2004, Proposition 3 |
+| p = q^(N−1) is attained (7.4(a)) | known in its core for two letters, N ≥ 4; not found for every (q, N) with N ≥ 3 | Etzion 2025a, Lemma 15; Etzion 2025b, Examples 2 and 3; Cooper and Graham 2004, Proposition 3 |
 | Positions congruent modulo q, hence q^(N−2) ≥ N (7.4(b)) | not found in this form | special case: Chan, Games and Key 1982 |
 | p = q^(N−1) for every (q, N) with N ≥ 3 except (2, 3) (7.5) | not found in this form, for two letters known in its core | Etzion 2025a, Lemma 15; steps: Cooper and Graham 2004, Proposition 3; Alhakim and Akinwande 2011, Proposition 3.1 |
 | Closed worlds of N ≥ 3 parts: p = e·q^(N−1), every divisor e of q except e = 1 for (2, 3) (7.6) | not found in this form | – |
