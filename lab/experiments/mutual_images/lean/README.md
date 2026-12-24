@@ -6,7 +6,7 @@ Lean checks that the proofs prove the statements. It does not check that the sta
 
 **Result.** All 33 statements are proved. The sentences of the note held, with one hypothesis missing on the page: it did not say that windows are nonempty, while the proofs do (1.2). Without it Theorem 6.3 is false: if window 1 is the whole world and window 2 is empty, no visit has a last sojourn to hold, and the world can be any irreducible chain. The word has been added to the note.
 
-**State, 24 December 2026.** The statement files have not been read against the note by a second reader.
+**State, 24 December 2026.** A reader who had no part in writing them has read the statement files against the note and the proofs; none says something other than they do. The same reader has tested the definitions for two parts and two windows against the stationary chain, on all irreducible relations on 2, 3 and 4 states, without a mismatch. No human has read the statements.
 
 ## What is formalized
 
