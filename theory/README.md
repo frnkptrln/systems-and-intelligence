@@ -83,6 +83,7 @@ Operational hypotheses about continuity, binding, and cognition.
 - **[Polycontextural Observation](identity/polycontextural-observation.md)** — Reading note: the observer-relative-description warning of an ideas note mapped onto the pages that already state it; no new result.
 - **[The Boundary Criterion](identity/the-boundary-criterion.md)** — Working note with proofs: when one finite Markov dynamics splits into mutually sealed perspectives, why sealed parts are deaf, and why the dynamics singles out no threshold for self-dependence.
 - **[The Self-Image](identity/the-self-image.md)** — Working note with proofs: whether a part can hold a lossless image of the whole it belongs to; never for simultaneous parts, for windows depending on what the image is of.
+- **[Mutual Images](identity/mutual-images.md)** — Working note with proofs: when two parts can hold each other without loss; simultaneous parts with a nonzero round trip only as readings of one clock, windows also in an aperiodic world with randomness.
 
 ## Symbiotic Organ Hypothesis
 
