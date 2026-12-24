@@ -23,9 +23,34 @@ The simulation runs three isolated resource-gathering societies in parallel:
    
 *Result:* The Symbiotic society typically outperforms the others in this toy environment, suggesting that a “division of cognitive labor” (slow reflection shaping fast action through environmental memory) can outperform homogeneous swarms under some conditions.
 
+*(Corrected 2026-12-24: the script does not support this result. Until the repair of December 2026 it crashed at start. Over 30 seeds of 500 steps each, the mean scores are 17.6 for Pure Latent, 38.7 for Pure Introspective and 25.3 for Symbiotic. Symbiotic beat both others in 2 of 30 runs. In this environment the slow agents with full vision gather most, and the mixture usually lies between the two pure societies.)*
+
 ## Running the Simulation
 
 ```bash
 pip install numpy matplotlib
 python latent_introspective_society.py
+```
+
+The numbers in the correction above come from this command, run in this directory:
+
+```bash
+python - <<'EOF'
+import numpy as np
+import latent_introspective_society as sim
+
+scores = []
+for seed in range(30):
+    np.random.seed(seed)
+    societies = [sim.Society("latent", 10, 0), sim.Society("introspective", 0, 10), sim.Society("symbiotic", 7, 3)]
+    for _ in range(500):
+        for society in societies:
+            society.step()
+    scores.append([society.score for society in societies])
+scores = np.array(scores)
+latent, introspective, symbiotic = scores.T
+print("mean scores:", scores.mean(axis=0).round(1))
+print("symbiotic beats both:", np.sum((symbiotic > latent) & (symbiotic > introspective)), "of 30")
+print("symbiotic in between:", np.sum((symbiotic > latent) & (symbiotic < introspective)), "of 30")
+EOF
 ```
