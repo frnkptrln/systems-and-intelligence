@@ -1,10 +1,11 @@
-"""Simulation scripts that once crashed before producing any output."""
+"""Simulation scripts that once crashed before producing any output, or drew values that were no solution."""
 
 import importlib.util
 import os
 from pathlib import Path
 import subprocess
 import sys
+import warnings
 
 import numpy as np
 import pytest
@@ -12,6 +13,7 @@ import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
 SOCIAL = ROOT / "simulation-models/social-computation"
+PLANETARY_VETO = ROOT / "simulation-models/alignment-and-veto/planetary-veto/planetary_veto_simulation.py"
 
 
 def load(path):
@@ -54,6 +56,26 @@ def test_triage_utility_accepts_arrays_and_finds_the_known_optimum():
     # On the quarter circle the optimum of a*log(E) + b*log(L) is L = 100*sqrt(b/(a+b)).
     best = lives[np.argmax(triage.state_utility(economy, lives, 0.8, 0.2))]
     assert best == pytest.approx(100 * np.sqrt(0.2), abs=0.02)
+
+
+def test_planetary_veto_stays_a_solution_after_the_collapse():
+    veto = load(PLANETARY_VETO)
+    t = np.linspace(0, 150, 1000)
+    for seed in range(30):
+        for scenario in ("unregulated", "semantic", "biological_veto"):
+            np.random.seed(seed)
+            veto.GROWTH_RATES = np.random.uniform(0.08, 0.15, veto.N_AGENTS)
+            with warnings.catch_warnings():
+                # odeint only warns when it gives up; the rows it has not reached are then uninitialised memory.
+                warnings.simplefilter("error")
+                utility, substrate, _ = veto.run_scenario(scenario, t)
+            assert substrate.min() == substrate[-1] == 0.0
+            assert substrate.max() == 1.0
+            assert utility.sum(axis=1).max() < veto.K_MAX_AGENT
+
+
+def test_planetary_veto_draws_the_same_growth_rates_in_every_run():
+    np.testing.assert_array_equal(load(PLANETARY_VETO).GROWTH_RATES, load(PLANETARY_VETO).GROWTH_RATES)
 
 
 @pytest.mark.parametrize(
