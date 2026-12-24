@@ -1,0 +1,46 @@
+number,reading,value,gives_the_number
+ten counts,"F under u, threshold 0.01 bit: horizon limits K (k <= K) that give all ten counts",24 to 33,1
+ten counts,"F under u, k <= 24: thresholds t that give all ten counts (lower end included, upper end excluded)",0.00968 to 0.01005 bit,1
+ten counts,"under u, 0.01 bit, k <= 24: G instead of F","83, 79, 72, 62, 63; 80, 72, 32, 12, 19",0
+ten counts,"under u, 0.01 bit, k <= 24: both images at the same horizon","80, 63, 46, 41, 46; 78, 40, 3, 7, 10",0
+ten counts,"F under the reference pi, 0.01 bit, k <= 24","73, 66, 63, 61, 60; 78, 45, 15, 12, 18",0
+ten counts,"F under the reference pm3, 0.01 bit, k <= 24","72, 65, 47, 44, 44; 78, 39, 8, 7, 10",0
+ten counts,"F under the reference pm2, 0.01 bit, k <= 24","72, 68, 62, 61, 61; 78, 46, 17, 12, 18",0
+ten counts,"F under the reference pc, 0.01 bit, k <= 24","73, 65, 49, 40, 41; 78, 38, 8, 7, 10",0
+kink 0.704 from d = 2 on,"reference pm3, mutual image by F: kink at d = 0, 1, 2, 3, 4","0.9348, 0.9443, 0.7036, 0.7036, 0.7036",1
+kink 0.704 from d = 2 on,"reference pm3, mutual image by G: kink at d = 0, 1, 2, 3, 4","0.9348, 0.9443, 0.7036, 0.7036, 0.7036",1
+kink 0.704 from d = 2 on,"reference pm3, mutual image by F at one common horizon: kink at d = 0, 1, 2, 3, 4","0.9348, 0.9443, 0.7036, 0.7036, 0.7036",1
+kink 0.704 from d = 2 on,"reference pc, mutual image by F: kink at d = 0, 1, 2, 3, 4","0.8559, 0.7738, 0.7035, 0.7035, 0.7035",0
+kink 0.704 from d = 2 on,"reference pc, mutual image by G: kink at d = 0, 1, 2, 3, 4","0.8559, 0.7738, 0.7198, 0.7035, 0.7035",0
+kink 0.704 from d = 2 on,"reference pc, mutual image by F at one common horizon: kink at d = 0, 1, 2, 3, 4","0.8559, 0.7738, 0.7035, 0.7035, 0.7035",0
+kink 0.704 from d = 2 on,"reference pm2, mutual image by F: kink at d = 0, 1, 2, 3, 4","0.9443, 0.9443, 0.9443, 0.9443, 0.9443",0
+kink 0.704 from d = 2 on,"reference pm2, mutual image by G: kink at d = 0, 1, 2, 3, 4","0.9443, 0.9443, 0.7036, 0.7036, 0.7036",1
+kink 0.704 from d = 2 on,"reference pm2, mutual image by F at one common horizon: kink at d = 0, 1, 2, 3, 4","0.9443, 0.9443, 0.9443, 0.9443, 0.9443",0
+kink 0.704 from d = 2 on,"reference pi, mutual image by F: kink at d = 0, 1, 2, 3, 4","0.9840, 0.9557, 0.9557, 0.9557, 0.9557",0
+kink 0.704 from d = 2 on,"reference pi, mutual image by G: kink at d = 0, 1, 2, 3, 4","0.9840, 0.9064, 0.8930, 0.8930, 0.8930",0
+kink 0.704 from d = 2 on,"reference pi, mutual image by F at one common horizon: kink at d = 0, 1, 2, 3, 4","0.9840, 0.9557, 0.9557, 0.9557, 0.9557",0
+kink 0.704 from d = 2 on,"reference u, mutual image by F: kink at d = 0, 1, 2, 3, 4","0.7371, 0.7371, 0.7371, 0.7371, 0.7371",0
+kink 0.704 from d = 2 on,"reference u, mutual image by G: kink at d = 0, 1, 2, 3, 4","0.7371, 0.7371, 0.7371, 0.7371, 0.7371",0
+kink 0.704 from d = 2 on,"reference u, mutual image by F at one common horizon: kink at d = 0, 1, 2, 3, 4","0.7371, 0.7371, 0.7371, 0.7371, 0.7371",0
+rule 7: 0.661 bit,"reference pm3, mutual image by F: d = 0, 1, 2, 3","0.6614, 0.6977, 0.6773, 0.7071",1
+rule 7: 0.661 bit,"reference pm3, mutual image by G: d = 0, 1, 2, 3","0.7060, 0.7733, 0.7363, 0.7451",0
+rule 7: 0.661 bit,"reference pm3, mutual image by F at one common horizon: d = 0, 1, 2, 3","0.1283, 0.5418, 0.6773, 0.7071",0
+rule 7: 0.661 bit,"reference u, mutual image by F: d = 0, 1, 2, 3","0.5876, 0.5330, 0.5345, 0.5613",0
+rule 7: 0.661 bit,"reference u, mutual image by G: d = 0, 1, 2, 3","0.7422, 0.7794, 0.8211, 0.8690",0
+rule 7: 0.661 bit,"reference u, mutual image by F at one common horizon: d = 0, 1, 2, 3","0.2298, 0.3437, 0.5003, 0.5613",0
+rule 7: 0.661 bit,"reference pc, mutual image by F: d = 0, 1, 2, 3","0.5926, 0.5376, 0.5392, 0.5662",0
+rule 7: 0.661 bit,"reference pc, mutual image by G: d = 0, 1, 2, 3","0.7479, 0.7854, 0.8275, 0.8758",0
+rule 7: 0.661 bit,"reference pc, mutual image by F at one common horizon: d = 0, 1, 2, 3","0.2297, 0.3460, 0.5046, 0.5662",0
+rule 7: 0.661 bit,"reference pm2, mutual image by F: d = 0, 1, 2, 3","0.9356, 0.9821, 1.0041, 1.0144",0
+rule 7: 0.661 bit,"reference pm2, mutual image by G: d = 0, 1, 2, 3","0.1231, 0.0852, 0.0841, 0.0884",0
+rule 7: 0.661 bit,"reference pm2, mutual image by F at one common horizon: d = 0, 1, 2, 3","0.8285, 0.9014, 0.9742, 1.0144",0
+rule 7: 0.661 bit,"reference pi, mutual image by F: d = 0, 1, 2, 3","0.2025, 0.2498, 0.2835, 0.3016",0
+rule 7: 0.661 bit,"reference pi, mutual image by G: d = 0, 1, 2, 3","0.0714, 0.0762, 0.0817, 0.0880",0
+rule 7: 0.661 bit,"reference pi, mutual image by F at one common horizon: d = 0, 1, 2, 3","0.1438, 0.2116, 0.2713, 0.3016",0
+two-phase rules: 0.643 bit,"rings, block sizes and gaps (n, m, d) at eps = 0.01 on which the value rounds to 0.643 (for at least one of the four classes)","(12,2,1)",1
+two-phase rules: 0.643 bit,"of these, only for some of the four classes (which)",none,0
+two-phase rules: 0.0023 bit,"rings, block sizes and gaps (n, m, d) at eps = 0.01 on which the value rounds to 0.0023 (for at least one of the four classes)","(7,2,1) (8,2,1) (9,2,1) (10,2,1) (11,2,1) (12,2,1)",1
+two-phase rules: 0.0023 bit,"of these, only for some of the four classes (which)","(7,2,1): 23 232; (9,2,1): 23 232; (11,2,1): 23 232",0
+23 of 24 wall classes,"K2 classes private in more than half of the states in both directions: arrangements (n, m, d) with exactly 23","(10,2,3) (11,2,3) (12,2,3) (12,2,4)",1
+23 of 24 wall classes,"K2 classes private in more than half of the states in at least one direction: arrangements (n, m, d) with exactly 23","(10,2,3) (11,2,3) (12,2,3) (12,2,4)",1
+23 of 24 wall classes,"K2 classes private in more than half of the states in the mean of the two directions: arrangements (n, m, d) with exactly 23","(10,2,3) (11,2,3) (12,2,3) (12,2,4)",1

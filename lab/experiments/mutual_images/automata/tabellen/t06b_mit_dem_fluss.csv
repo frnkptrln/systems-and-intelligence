@@ -1,0 +1,8 @@
+rule,flow,additive,arrangements,G_positive_at_first_horizon,cases_from_first_horizon_on,G_zero_later,F_zero_later
+3,right,0,70,70,1505,0,0
+12,right,0,70,70,1505,0,0
+15,right,1,70,70,1505,825,825
+60,right,1,70,70,1505,375,1020
+34,left,0,70,70,1505,0,0
+136,left,0,70,70,1505,0,0
+170,left,1,70,70,1505,825,825

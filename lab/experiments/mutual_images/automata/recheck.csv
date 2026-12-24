@@ -1,0 +1,27 @@
+step,n,files,different
+profiles k <= 24 (wechsel),6,264,0
+profiles k <= 24 (wechsel),7,264,0
+profiles k <= 24 (wechsel),8,264,0
+profiles k <= 24 (wechsel),9,264,0
+profiles k <= 24 (wechsel),10,264,0
+profiles k <= 24 (wechsel),11,264,0
+profiles k <= 24 (wechsel),12,264,0
+profiles k <= 48 (wechsel),12,264,0
+unconditional image (unbedingt),6,1,0
+unconditional image (unbedingt),7,1,0
+unconditional image (unbedingt),8,1,0
+unconditional image (unbedingt),9,1,0
+unconditional image (unbedingt),10,1,0
+unconditional image (unbedingt),11,1,0
+unconditional image (unbedingt),12,1,0
+stationary distributions (pi_gth),6,264,0
+stationary distributions (pi_gth),7,264,0
+stationary distributions (pi_gth),8,264,0
+stationary distributions (pi_gth),9,264,0
+stationary distributions (pi_gth),10,264,0
+exact zero tests (exakt),6,2,0
+exact zero tests (exakt),7,2,0
+exact zero tests (exakt),8,2,0
+exact zero tests (exakt),9,2,0
+exact zero tests (exakt),10,2,0
+privacy without noise (privat),all,1,0

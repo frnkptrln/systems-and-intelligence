@@ -1,0 +1,124 @@
+Checks for section 6 (windows)
+==============================================================================
+
+Part A, n = 3: 65 kernels with entries in {0, 1/2, 1}, 12 ordered window pairs each
+  pairs (kernel, ordered pair of disjoint windows): 780
+  6.1(a) time reversal against the augmented chain (exact): violations 0
+  6.1(b) lossless <=> unique source in the support graph; supports = sources: violations 0
+  window 1 holds the last visit of window 2 losslessly: 717; with at least two values: 0 (with h(K) > 0: 0); 6.1(c) holder sealed although the image has two values: 0
+  6.1(d) one-way lossless, two values, not mutual, exit states of the held window not deterministic (news): 0
+  6.2(a)-(d) mutually lossless: 654 (with h(K) > 0: 630); values of the image != exit states: 0; |E1| != |E2|: 0; handover of exit states not deterministic: 0; not a single cycle: 0; class structure violated: 0; under intervention (hitting laws on classes): 0
+  6.2(e) mutually lossless with at least two values each: 0; with h(K) > 0: 0; of these aperiodic: 0
+  6.3(b) covering pairs: 390; whole last sojourn determined both ways: 12, of these with K not a permutation: 0; permutation kernels without it: 0; sojourn determined but last visit not: 0; exactly one of the two windows determines it: 258 ordered pairs (all with h(K) > 0: True; window 1 and not window 2: 129); neither: 120
+  time 0.1 s
+
+Part A, n = 4: 2325 kernels with entries in {0, 1/2, 1}, 50 ordered window pairs each
+  pairs (kernel, ordered pair of disjoint windows): 116250
+  6.1(a) time reversal against the augmented chain (exact): violations 0
+  6.1(b) lossless <=> unique source in the support graph; supports = sources: violations 0
+  window 1 holds the last visit of window 2 losslessly: 93528; with at least two values: 1452 (with h(K) > 0: 1440); 6.1(c) holder sealed although the image has two values: 0
+  6.1(d) one-way lossless, two values, not mutual, exit states of the held window not deterministic (news): 1260
+  6.2(a)-(d) mutually lossless: 74460 (with h(K) > 0: 74160); values of the image != exit states: 0; |E1| != |E2|: 0; handover of exit states not deterministic: 0; not a single cycle: 0; class structure violated: 0; under intervention (hitting laws on classes): 0
+  6.2(e) mutually lossless with at least two values each: 192; with h(K) > 0: 180; of these aperiodic: 180
+  6.3(b) covering pairs: 32550; whole last sojourn determined both ways: 84, of these with K not a permutation: 0; permutation kernels without it: 0; sojourn determined but last visit not: 0; exactly one of the two windows determines it: 15072 ordered pairs (all with h(K) > 0: True; window 1 and not window 2: 7536); neither: 17394
+  time 20.7 s
+
+Part B, n = 5: 1500 random sparse kernels (out-degree 1 to 3, weights 1 or 2), 180 ordered window pairs each; time reversal checked against the augmented chain on the first 300 kernels
+  pairs (kernel, ordered pair of disjoint windows): 270000
+  6.1(a) time reversal against the augmented chain (exact): violations 0
+  6.1(b) lossless <=> unique source in the support graph; supports = sources: violations 0
+  window 1 holds the last visit of window 2 losslessly: 170195; with at least two values: 4281 (with h(K) > 0: 4281); 6.1(c) holder sealed although the image has two values: 0
+  6.1(d) one-way lossless, two values, not mutual, exit states of the held window not deterministic (news): 4057
+  6.2(a)-(d) mutually lossless: 107600 (with h(K) > 0: 107600); values of the image != exit states: 0; |E1| != |E2|: 0; handover of exit states not deterministic: 0; not a single cycle: 0; class structure violated: 0; under intervention (hitting laws on classes): 0
+  6.2(e) mutually lossless with at least two values each: 198; with h(K) > 0: 198; of these aperiodic: 194
+  6.3(b) covering pairs: 45000; whole last sojourn determined both ways: 0, of these with K not a permutation: 0; permutation kernels without it: 0; sojourn determined but last visit not: 0; exactly one of the two windows determines it: 11576 ordered pairs (all with h(K) > 0: True; window 1 and not window 2: 5788); neither: 33424
+  time 58.3 s
+
+Part B, n = 6: 600 random sparse kernels (out-degree 1 to 3, weights 1 or 2), 62 ordered window pairs each (covering only); augmented chain not run
+  pairs (kernel, ordered pair of disjoint windows): 37200
+  6.1(a) time reversal against the augmented chain (exact): violations 0
+  6.1(b) lossless <=> unique source in the support graph; supports = sources: violations 0
+  window 1 holds the last visit of window 2 losslessly: 10543; with at least two values: 2011 (with h(K) > 0: 2011); 6.1(c) holder sealed although the image has two values: 0
+  6.1(d) one-way lossless, two values, not mutual, exit states of the held window not deterministic (news): 1910
+  6.2(a)-(d) mutually lossless: 3850 (with h(K) > 0: 3850); values of the image != exit states: 0; |E1| != |E2|: 0; handover of exit states not deterministic: 0; not a single cycle: 0; class structure violated: 0; under intervention (hitting laws on classes): 0
+  6.2(e) mutually lossless with at least two values each: 72; with h(K) > 0: 72; of these aperiodic: 70
+  6.3(b) covering pairs: 37200; whole last sojourn determined both ways: 0, of these with K not a permutation: 0; permutation kernels without it: 0; sojourn determined but last visit not: 0; exactly one of the two windows determines it: 6058 ordered pairs (all with h(K) > 0: True; window 1 and not window 2: 3029); neither: 31142
+  time 65.7 s
+
+Part B2: 54 constructed kernels (handover cycle of 2p exit states, p = 2 or 3, classes of 1 to 3 states, random moves inside the classes, random entry states), the two windows covering
+  pairs (kernel, ordered pair of disjoint windows): 54
+  6.1(a) time reversal against the augmented chain (exact): violations 0
+  6.1(b) lossless <=> unique source in the support graph; supports = sources: violations 0
+  window 1 holds the last visit of window 2 losslessly: 54; with at least two values: 54 (with h(K) > 0: 54); 6.1(c) holder sealed although the image has two values: 0
+  6.1(d) one-way lossless, two values, not mutual, exit states of the held window not deterministic (news): 0
+  6.2(a)-(d) mutually lossless: 54 (with h(K) > 0: 54); values of the image != exit states: 0; |E1| != |E2|: 0; handover of exit states not deterministic: 0; not a single cycle: 0; class structure violated: 0; under intervention (hitting laws on classes): 0
+  6.2(e) mutually lossless with at least two values each: 54; with h(K) > 0: 54; of these aperiodic: 54
+  6.3(b) covering pairs: 54; whole last sojourn determined both ways: 0, of these with K not a permutation: 0; permutation kernels without it: 0; sojourn determined but last visit not: 0; exactly one of the two windows determines it: 2 ordered pairs (all with h(K) > 0: True; window 1 and not window 2: 1); neither: 52
+  time 65.8 s
+
+Part C: examples
+  deterministic 4-cycle a1 -> b1 -> a2 -> b2 -> a1, windows {a1,a2}, {b1,b2}
+    pi = ['1/4', '1/4', '1/4', '1/4'], period 4, h(K) = 0 bit, h(T_A1) = 0, h(T_A2) = 0
+    image of window 2's last visit in window 1: a1: {b2: 1}, a2: {b1: 1}
+    image of window 1's last visit in window 2: b1: {a1: 1}, b2: {a2: 1}
+    loss H(last visit of 2 | state of 1) = 0 bit of H = 1; loss H(last visit of 1 | state of 2) = 0 bit of H = 1
+    exit states E1 = ['a1', 'a2'], E2 = ['b1', 'b2']; handover of exit states: b1 -> {a2: 1}; b2 -> {a1: 1}; a1 -> {b1: 1}; a2 -> {b2: 1}
+    whole last sojourn of the other determined: window 1: True, window 2: True
+    under intervention, hitting laws onto window 1 from the states of window 2: b1: {a2: 1}, b2: {a1: 1}
+  4-cycle with one lazy state (a1 stays with 1/2)
+    pi = ['2/5', '1/5', '1/5', '1/5'], period 1, h(K) = 0.4 bit, h(T_A1) = 0.666667, h(T_A2) = 0
+    image of window 2's last visit in window 1: a1: {b2: 1}, a2: {b1: 1}
+    image of window 1's last visit in window 2: b1: {a1: 1}, b2: {a2: 1}
+    loss H(last visit of 2 | state of 1) = 0 bit of H = 0.918296; loss H(last visit of 1 | state of 2) = 0 bit of H = 1
+    exit states E1 = ['a1', 'a2'], E2 = ['b1', 'b2']; handover of exit states: b1 -> {a2: 1}; b2 -> {a1: 1}; a1 -> {b1: 1}; a2 -> {b2: 1}
+    whole last sojourn of the other determined: window 1: True, window 2: False
+    under intervention, hitting laws onto window 1 from the states of window 2: b1: {a2: 1}, b2: {a1: 1}
+  lazy 4-cycle, every state stays with 1/2 (the kernel of G 2.3, example 2)
+    pi = ['1/4', '1/4', '1/4', '1/4'], period 1, h(K) = 1 bit, h(T_A1) = 1, h(T_A2) = 1
+    image of window 2's last visit in window 1: a1: {b2: 1}, a2: {b1: 1}
+    image of window 1's last visit in window 2: b1: {a1: 1}, b2: {a2: 1}
+    loss H(last visit of 2 | state of 1) = 0 bit of H = 1; loss H(last visit of 1 | state of 2) = 0 bit of H = 1
+    exit states E1 = ['a1', 'a2'], E2 = ['b1', 'b2']; handover of exit states: b1 -> {a2: 1}; b2 -> {a1: 1}; a1 -> {b1: 1}; a2 -> {b2: 1}
+    whole last sojourn of the other determined: window 1: False, window 2: False
+    under intervention, hitting laws onto window 1 from the states of window 2: b1: {a2: 1}, b2: {a1: 1}
+  five states, window 1 = {a1, c, a2} with a random walk on {a1, c}, window 2 = {b1, b2}
+    pi = ['1/4', '3/8', '1/8', '1/8', '1/8'], period 1, h(K) = 0.75 bit, h(T_A1) = 1, h(T_A2) = 0
+    image of window 2's last visit in window 1: a1: {b2: 1}, c: {b2: 1}, a2: {b1: 1}
+    image of window 1's last visit in window 2: b1: {a1: 1}, b2: {a2: 1}
+    loss H(last visit of 2 | state of 1) = 0 bit of H = 0.650022; loss H(last visit of 1 | state of 2) = 0 bit of H = 1
+    exit states E1 = ['a1', 'a2'], E2 = ['b1', 'b2']; handover of exit states: b1 -> {a2: 1}; b2 -> {a1: 1}; a1 -> {b1: 1}; a2 -> {b2: 1}
+    whole last sojourn of the other determined: window 1: True, window 2: False
+    under intervention, hitting laws onto window 1 from the states of window 2: b1: {a2: 1}, b2: {a1: 1/2, c: 1/2}
+  one-way image with news: a_i -> b1 or b2 (1/2 each), b_i -> a_i; windows {a1,a2}, {b1,b2}
+    pi = ['1/4', '1/4', '1/4', '1/4'], period 2, h(K) = 0.5 bit, h(T_A1) = 1, h(T_A2) = 1
+    image of window 2's last visit in window 1: a1: {b1: 1}, a2: {b2: 1}
+    image of window 1's last visit in window 2: b1: {a1: 1/2, a2: 1/2}, b2: {a1: 1/2, a2: 1/2}
+    loss H(last visit of 2 | state of 1) = 0 bit of H = 1; loss H(last visit of 1 | state of 2) = 1 bit of H = 1
+    exit states E1 = ['a1', 'a2'], E2 = ['b1', 'b2']; handover of exit states: b1 -> {a1: 1}; b2 -> {a2: 1}; a1 -> {b1: 1/2, b2: 1/2}; a2 -> {b1: 1/2, b2: 1/2}
+    whole last sojourn of the other determined: window 1: True, window 2: False
+    under intervention, hitting laws onto window 1 from the states of window 2: b1: {a1: 1}, b2: {a2: 1}
+  with a rest: a1 -> b1 -> a2 -> b2 -> r -> a1, r stays with 1/2; windows {a1,a2}, {b1,b2}
+    pi = ['1/6', '1/6', '1/6', '1/6', '1/3'], period 1, h(K) = 0.333333 bit, h(T_A1) = 0, h(T_A2) = 0
+    image of window 2's last visit in window 1: a1: {b2: 1}, a2: {b1: 1}
+    image of window 1's last visit in window 2: b1: {a1: 1}, b2: {a2: 1}
+    loss H(last visit of 2 | state of 1) = 0 bit of H = 1; loss H(last visit of 1 | state of 2) = 0 bit of H = 1
+    exit states E1 = ['a1', 'a2'], E2 = ['b1', 'b2']; handover of exit states: b1 -> {a2: 1}; b2 -> {a1: 1}; a1 -> {b1: 1}; a2 -> {b2: 1}
+    under intervention, hitting laws onto window 1 from the states of window 2: b1: {a2: 1}, b2: {a1: 1}
+  a duration that is read off: a1 -> a1 or b1 (1/2 each), b1 -> a2 -> c -> b2 -> a1; windows {a1,a2}, {b1,c,b2}
+    pi = ['1/3', '1/6', '1/6', '1/6', '1/6'], period 1, h(K) = 0.333333 bit, h(T_A1) = 0.666667, h(T_A2) = 0
+    image of window 2's last visit in window 1: a1: {b2: 1}, a2: {b1: 1}
+    image of window 1's last visit in window 2: b1: {a1: 1}, c: {a2: 1}, b2: {a2: 1}
+    loss H(last visit of 2 | state of 1) = 0 bit of H = 0.918296; loss H(last visit of 1 | state of 2) = 0 bit of H = 0.918296
+    exit states E1 = ['a1', 'a2'], E2 = ['b1', 'b2']; handover of exit states: b1 -> {a2: 1}; b2 -> {a1: 1}; a1 -> {b1: 1}; a2 -> {b2: 1}
+    whole last sojourn of the other determined: window 1: True, window 2: False
+    under intervention, hitting laws onto window 1 from the states of window 2: b1: {a2: 1}, c: {a1: 1}, b2: {a1: 1}
+
+  examples found by the enumeration on 4 states (mutually lossless, two values each, h(K) > 0):
+    K = [['0', '0', '0', '1'], ['0', '0', '1', '0'], ['1/2', '0', '1/2', '0'], ['0', '1/2', '0', '1/2']], A1 = (0, 1), A2 = (2, 3), h(K) = 0.666667
+    K = [['0', '0', '0', '1'], ['0', '0', '1', '0'], ['1/2', '0', '1/2', '0'], ['0', '1/2', '0', '1/2']], A1 = (2, 3), A2 = (0, 1), h(K) = 0.666667
+    K = [['0', '0', '0', '1'], ['0', '0', '1', '0'], ['1/2', '0', '1/2', '0'], ['0', '1', '0', '0']], A1 = (0, 1), A2 = (2, 3), h(K) = 0.4
+
+Part D: 5.4(e), the inside of a visit is screened by its last state
+  all kernels with entries in {0, 1/2, 1} on 4 states, all windows A2 and exit states b: given X_t = b and X_(t+1) not in A2, (X_(t-2), X_(t-1)) and (X_(t+1), X_(t+2)) are independent (exact): 46008 checks, violations 0
+
+total time 69.4 s

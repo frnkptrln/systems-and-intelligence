@@ -1,0 +1,48 @@
+A. alle zyklischen Ordnungen geschlossener Welten
+   (2, 2) {'Ordnungen': 6, 'alle wechselseitig': 2, '  p=2, Rundweg=2': 2, '  Versatz(1,1): True': 2} 0s
+   (3, 3) {'Ordnungen': 40320, 'alle wechselseitig': 1296, '  p=9, Rundweg=9': 1296, '  Versatz(1,1): False': 1296} 2s
+   (2, 3) {'Ordnungen': 120} 2s
+   (2, 4) {'Ordnungen': 5040} 2s
+   (2, 2, 2) {'Ordnungen': 5040, 'nur manche': 2256, '  Paar neben Rest: Rundweg 8': 2016, '  Paar neben Rest: Rundweg 4': 192, 'alle wechselseitig': 288, '  p=8, Rundweg=8': 288, '  Paar neben Rest: Rundweg 2': 48} 2s
+B. p=q in geschlossener Zweiteilwelt, u1(j+q i)=al_j+i, vollstaendig
+   q=2: Loesungen (al,k mod q^2) 8, k mod q in {1}
+   q=3: Loesungen (al,k mod q^2) 0, k mod q in set()
+   q=4: Loesungen (al,k mod q^2) 512, k mod q in {2}
+   q=5: Loesungen (al,k mod q^2) 0, k mod q in set()
+   q=6: Loesungen (al,k mod q^2) 62208, k mod q in {3}
+   Konstruktion 2.5(c) fuer q=2,4,6,8,10 bestaetigt
+C. de Bruijn (7.2) mit eigener Erzeugung (gieriger Algorithmus)
+   q=2,N=2: ok, p=2, kleinste Versaetze 1<-2: 1, 2<-1: 1
+   q=2,N=3: ok, p=8, kleinste Versaetze 1<-2: 1, 2<-1: 7
+   q=2,N=4: ok, p=16, kleinste Versaetze 1<-2: 1, 2<-1: 15
+   q=2,N=5: ok, p=32, kleinste Versaetze 1<-2: 1, 2<-1: 31
+   q=3,N=2: ok, p=9, kleinste Versaetze 1<-2: 1, 2<-1: 8
+   q=3,N=3: ok, p=27, kleinste Versaetze 1<-2: 1, 2<-1: 26
+   q=4,N=2: ok, p=16, kleinste Versaetze 1<-2: 1, 2<-1: 15
+   q=5,N=2: ok, p=25, kleinste Versaetze 1<-2: 1, 2<-1: 24
+   4.3(c) j=1: e=0.000000, Versaetze 1<-2 1, 2<-1 1
+   4.3(c) j=2: e=0.500000, Versaetze 1<-2 2, 2<-1 14
+   4.3(c) j=3: e=0.666667, Versaetze 1<-2 3, 2<-1 61
+D. Verschaerfung: freie Teile, beliebiger Rest (Uhr der Laenge P, u:Z_P->Z_q, v=u(.+k)): p>=q ?
+   q=2, P bis 14: freie wechselseitige Paare 169700, vorkommende p: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], kleinstes p=2; (P,p) mit p<=q+2: [(4, 2), (6, 3), (8, 2), (8, 4), (12, 2), (12, 3)]
+   q=3, P bis 12: freie wechselseitige Paare 135880, vorkommende p: [4, 5, 6, 9, 10, 11, 12], kleinstes p=4; (P,p) mit p<=q+2: [(10, 5), (12, 4)]
+   Bahnen von phi x phi ueber alle Permutationen von 2: Minimum 2 (= q: True), so oft wie q-Zyklen: 1 von 1
+   Bahnen von phi x phi ueber alle Permutationen von 3: Minimum 3 (= q: True), so oft wie q-Zyklen: 2 von 2
+   Bahnen von phi x phi ueber alle Permutationen von 4: Minimum 4 (= q: True), so oft wie q-Zyklen: 6 von 6
+   Bahnen von phi x phi ueber alle Permutationen von 5: Minimum 5 (= q: True), so oft wie q-Zyklen: 24 von 24
+   Bahnen von phi x phi ueber alle Permutationen von 6: Minimum 6 (= q: True), so oft wie q-Zyklen: 120 von 120
+   Bahnen von phi x phi ueber alle Permutationen von 7: Minimum 7 (= q: True), so oft wie q-Zyklen: 720 von 720
+   Bahnen von phi x phi ueber alle Permutationen von 8: Minimum 8 (= q: True), so oft wie q-Zyklen: 5040 von 5040
+   q=3 mit Rest, Folge [0, 0, 0, 2, 1, 1, 1, 0, 2, 2, 2, 1] k [2, 6, 10] l [2, 6, 10] p 4
+E. 7.3: wird p=q^(N-1) fuer N>=3 angenommen?
+   q=2,N=3: Loesungen 0, Beispiel (Versaetze, al) None
+   q=2,N=4: Loesungen 64, Beispiel (Versaetze, al) ((2, 4, 6), [0, 0, 0, 0, 0, 1, 0, 0])
+      Folge 0000010011111011 Weltzyklus eindeutig: True Halteversaetze {(1, 2): [2, 10], (1, 3): [4, 12], (1, 4): [6, 14], (2, 1): [6, 14], (2, 3): [2, 10], (2, 4): [4, 12], (3, 1): [4, 12], (3, 2): [6, 14], (3, 4): [2, 10], (4, 1): [2, 10], (4, 2): [4, 12], (4, 3): [6, 14]} Rundwege {(1, 2): 8, (1, 3): 8, (1, 4): 8, (2, 3): 8, (2, 4): 8, (3, 4): 8}
+   q=3,N=3: Loesungen 1458, Beispiel (Versaetze, al) ((3, 6), [0, 0, 0, 0, 0, 1, 0, 2, 0])
+      Folge 000001020111112101222220212 Weltzyklus eindeutig: True Halteversaetze {(1, 2): [3, 12, 21], (1, 3): [6, 15, 24], (2, 1): [6, 15, 24], (2, 3): [3, 12, 21], (3, 1): [3, 12, 21], (3, 2): [6, 15, 24]} Rundwege {(1, 2): 9, (1, 3): 9, (2, 3): 9}
+   N=3, q=2: keine Zerlegung in Zuege
+   N=3, q=3: p=q^2=9 angenommen, Positionen 0,3,6; Zuege [[0, 0, 1], [0, 2, 2], [1, 1, 2]]; Folge 000001022111112100222220211
+   N=3, q=4: p=q^2=16 angenommen, Positionen 0,4,8; Zuege [[0, 0, 2, 3], [0, 1, 2, 2], [0, 3, 1, 1], [1, 3, 3, 2]]; Folge 0000000101302303111111121201301022222223231201213333333030231232
+   N=3, q=5: p=q^2=25 angenommen, Positionen 0,5,10; Zuege [[0, 0, 1, 1, 4], [0, 2, 0, 3, 1], [0, 4, 1, 3, 3], [1, 2, 2, 4, 2], [2, 3, 4, 4, 3]]; Folge 00000000120243012004203431111111123130412311031404222222223424102342214201033333333403021340332031214444444401413240144314232
+   N=3, q=6: p=q^2=36 angenommen, Positionen 0,6,12; Zuege [[0, 0, 1, 0, 2, 4], [0, 3, 0, 4, 1, 5], [0, 5, 1, 1, 4, 2], [1, 2, 2, 3, 3, 2], [1, 3, 4, 3, 5, 3], [2, 5, 4, 4, 5, 5]]; Folge 000000000112035341130525111253325542111111111223140452241030222304430053222222222334251503352141333415541104333333333445302014403252444520052215444444444550413125514303555031103320555555555001524230025414000142214431
+4s

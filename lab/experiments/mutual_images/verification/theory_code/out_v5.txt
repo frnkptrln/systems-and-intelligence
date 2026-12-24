@@ -1,0 +1,15 @@
+8.1 auf 2325 Kernen {'korreliert gleichzeitig': 1836, '  Teil 1 offen': 1698, '  Teil 2 offen': 1698, '  beide zu, gem. Rauschen': 4, 'V 8.1c': 0, 'korreliert bei Versatz -3..3': 2230, 'korreliert bei Versatz 0..3': 2144, 'korreliert bei Versatz 0..-3': 2144, '8.1a Paare': 18, 'V 8.1a': 0} 3s
+8.1(b) {'disjunkt': 43, 'V 8.1b': 0, 'Vorfahren gemeinsam': 257} 4s
+  8.2a Fluss: n=4 I(Y1_t;Y2_t)=0.531004 abgeschottet False,True Schritt Produkt True direkter Fluss 2->1 0.468996, 1->2 0.000000
+  8.2a Quelle: n=8 I(Y1_t;Y2_t)=0.859684 abgeschottet False,False Schritt Produkt True direkter Fluss 2->1 0.000000, 1->2 0.000000 I(Y1;Y2|R_t)=0.367628
+  8.2a Rauschen: n=4 I(Y1_t;Y2_t)=0.713603 abgeschottet True,True Schritt Produkt False direkter Fluss 2->1 0.000000, 1->2 0.000000
+  8.2c Kollider: n=8 I(Y1_t;Y2_t)=0.000000 abgeschottet True,True Schritt Produkt True direkter Fluss 2->1 0.000000, 1->2 0.000000 I(Y1;Y2|R_t)=0.000000
+     I(Y1_t;Y2_t|R_{t+1})=0.531004
+  8.2d 12-Kreis: I=1.000000, gegeben c mod 2: 0.000000
+  2.4 Tausch: wechselseitig verlustfrei, aber: n=4 I(Y1_t;Y2_t)=0.000000 abgeschottet False,False Schritt Produkt True direkter Fluss 2->1 1.000000, 1->2 1.000000
+  8.2b zwei Thermometer: ['0.045566', '2.22045e-16', '4.44089e-16', '1.66533e-16', '3.60822e-16', '5.82867e-16', '8.32667e-17', '5.01335e-16', '4.74881e-16', '1.66967e-16', '4.31824e-16'] Identitaet t=3 exakt: True
+  8.2b faule Kopierer: ['0.110712', '0.0208811', '0.00502261', '0.00125658', '0.000324616', '8.59132e-05', '2.31419e-05', '6.31213e-06', '1.7369e-06', '4.80903e-07', '1.33729e-07'] Identitaet t=3 exakt: True
+Gegenbeispiele des Pruefers
+  Rauschen Teil2-Rest, dann Fluss Rest->1: n=8 I(Y1_t;Y2_t)=0.022920 abgeschottet False,True Schritt Produkt True direkter Fluss 2->1 0.000000, 1->2 0.000000 I(Y1;Y2|R_t)=0.032506
+     Rest hoert Teil 2 nicht: True ; Teil 2 abgeschottet (hoert nichts): True ; W^{1<-2}_k=0 k=1..8: True ; W^{2<-1}_k=0: True ; I bei Versatz -3..3: [0.0, 0.0, 0.216223, 0.02292, 0.002535, 0.000281, 3.1e-05] ; pi>0: True
+4s

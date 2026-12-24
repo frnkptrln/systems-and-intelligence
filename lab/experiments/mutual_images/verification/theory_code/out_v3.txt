@@ -1,0 +1,108 @@
+Abschnitt 4
+   F0 Welten 4650
+   F0 Pruefungen 18600
+   V 4.1 0
+   V 4.2a 0
+   V 4.2b 0
+   V 4.2e 0
+   V 4.3 0
+   V W̄<=Z1-Form 0
+   F0 naive Abflussschranke fuer W̄(pi) verletzt 0
+   F0 W > gerichtete Information 0
+   F0 W > k*D 0
+   V W̄<=W (Produktref.) 0
+   V 4.2a (Produktref.) 0
+   V 4.2e (Produktref.) 0
+   F0 W(rho) > k*A2(rho) 0
+   F0 verlustfrei 76
+   V 4.3a 0
+   F1 Welten 400
+   F1 Pruefungen 1600
+   F1 naive Abflussschranke fuer W̄(pi) verletzt 35
+   F1 W > gerichtete Information 157
+   F1 W > k*D 103
+   F1 W(rho) > k*A2(rho) 0
+   F2 Welten 400
+   F2 Pruefungen 1600
+   F2 naive Abflussschranke fuer W̄(pi) verletzt 3
+   F2 W > gerichtete Information 356
+   F2 W > k*D 9
+   F2 W(rho) > k*A2(rho) 0
+  44s
+4.2(b),(d) auf {0,1}^4 {'Schnitte': 2400, 'V Schnitt': np.int64(0), 'Lichtkegel': 368, 'V Lichtkegel': 0}
+Abschnitt 5
+   G1 Welten 1500
+   G1 P0 578
+   G1 P1 792
+   G1 P2 792
+   G1 P3 792
+   G1 P4u 820
+   G1 P4zufaellig 796
+   G1 P5 945
+   V Kette 0
+   G1 P1 ohne P0 214
+   G1 P2 ohne P1 0
+   G1 P3 ohne P2 0
+   G1 P4u ohne P3 28
+   G1 P4u und P4zuf. ohne P3 4
+   G1 P5 ohne P3 153
+   5.3 Pruefungen 4080
+   V 5.3 0
+   V 5.3 Produkt 0
+   5.4a 630
+   V 5.4a 0
+   5.4c 47
+   V 5.4c 0
+   G2 Welten 200
+   G2 P0 0
+   G2 P1 0
+   G2 P2 0
+   G2 P3 0
+   G2 P4u 0
+   G2 P4zufaellig 0
+   G2 P5 1
+   G2 P1 ohne P0 0
+   G2 P2 ohne P1 0
+   G2 P3 ohne P2 0
+   G2 P4u ohne P3 0
+   G2 P4u und P4zuf. ohne P3 0
+   G2 P5 ohne P3 1
+   G3 Welten 150
+   G3 P0 44
+   G3 P1 76
+   G3 P2 76
+   G3 P3 76
+   G3 P4u 77
+   G3 P4zufaellig 76
+   G3 P5 94
+   G3 P1 ohne P0 32
+   G3 P2 ohne P1 0
+   G3 P3 ohne P2 0
+   G3 P4u ohne P3 1
+   G3 P4u und P4zuf. ohne P3 0
+   G3 P5 ohne P3 18
+  62s
+Beispiele
+  X1: n=16 P0,P1,P2,P3,P4..,P5=[False, True, True, True, True, True] pi Produkt True | u: W=[0.0, 0.0, 0.0] W̄=[0.0, 0.0, 0.0] Traj=[0.0, 0.0, 0.0]
+      pi: Z1=1.000000 A2=1.000000 D=0.000000 I(R;Y2|Y1)=0.0000000 e=0.000000 W=[0.0, 0.0, 0.0, 0.0] W̄=[0.0, 0.0, 0.0, 0.0]
+  X2: n=12 P0,P1,P2,P3,P4..,P5=[False, False, True, True, True, True] pi Produkt True | u: W=[0.0, 0.0, 0.0] W̄=[0.0, -0.0, -0.0] Traj=[0.0, 0.0, 0.0]
+      pi: Z1=0.333333 A2=0.666667 D=0.000000 I(R;Y2|Y1)=0.0000000 e=0.000000 W=[0.0, 0.0, 0.0, 0.0] W̄=[-0.0, 0.0, 0.0, 0.0]
+  X3: n=12 P0,P1,P2,P3,P4..,P5=[False, False, False, True, True, True] pi Produkt True | u: W=[0.0, 0.0, 0.0] W̄=[0.0, -0.0, -0.0] Traj=[0.0, 0.333333, 0.333333]
+      pi: Z1=0.500000 A2=0.500000 D=0.000000 I(R;Y2|Y1)=0.0000000 e=0.000000 W=[0.0, 0.0, 0.0, 0.0] W̄=[0.0, 0.0, 0.0, 0.0]
+  X4: n=8 P0,P1,P2,P3,P4..,P5=[False, False, False, False, True, False, False] pi Produkt True | u: W=[1.0, 0.0, 0.0] W̄=[0.0, 0.0, 0.0] Traj=[0.0, 1.0, 1.0]
+      pi: Z1=1.000000 A2=1.000000 D=1.000000 I(R;Y2|Y1)=0.0000000 e=0.000000 W=[1.0, 0.0, 0.0, 0.0] W̄=[0.0, 0.0, 0.0, 0.0]
+      X4, Schluessel 1/4,3/4: W̄_1=0.188722, 1-h(1/4)=0.188722; gerichtete Inf. (u) k=1: 0.000000 gegen W_1=1
+  X5 Relais: n=8 P0,P1,P2,P3,P4..,P5=[False, False, False, False, False, True] pi Produkt True | u: W=[0.0, 1.0, 0.0] W̄=[0.0, 1.0, 0.0] Traj=[0.0, 1.0, 1.0]
+      pi: Z1=1.000000 A2=1.000000 D=0.000000 I(R;Y2|Y1)=0.0000000 e=0.000000 W=[0.0, 1.0, 0.0, 0.0] W̄=[0.0, 1.0, 0.0, 0.0]
+  zwei Thermometer: n=8 P0,P1,P2,P3,P4..,P5=[True, True, True, True, True, True] pi Produkt False | u: W=[-0.0, 0.0, -0.0] W̄=[0.0, 0.0, 0.0] Traj=[0.0, 0.0, 0.0]
+      pi: Z1=0.177421 A2=-0.000000 D=-0.000000 I(R;Y2|Y1)=0.0286272 e=0.059880 W=[-0.0, -0.0, 0.0, 0.0] W̄=[0.00685529, 0.00169637, 0.00042302, 0.00010569]
+      I(Y1;Y2)=0.045566
+  Thermometer vertauscht (1=e,2=y): n=4 P0,P1,P2,P3,P4..,P5=[True, True, True, True, True, True] pi Produkt False | u: W=[0.0, -0.0, 0.0] W̄=[0.0, -0.0, 0.0] Traj=[0.0, -0.0, 0.0]
+      pi: Z1=0.000000 A2=0.000000 D=0.000000 I(R;Y2|Y1)=0.0000000 e=1.000000 W=[0.0, -0.0, 0.0, 0.0] W̄=[0.0, -0.0, 0.0, 0.0]
+Gegenbeispiele des Pruefers
+  Schleuse: n=16 P0,P1,P2,P3,P4..,P5=[False, False, False, False, False, False] pi Produkt True | u: W=[0.25, 0.75, 0.0] W̄=[0.25, 0.75, 0.0] Traj=[0.25, 1.0, 1.0]
+      pi: Z1=0.500000 A2=0.500000 D=0.500000 I(R;Y2|Y1)=0.0000000 e=0.000000 W=[0.5, 0.5, 0.0, 0.0] W̄=[0.5, 0.5, 0.0, 0.0]
+      Schleuse, Gleichverteilung: A2(u)=0.250000, 2*A2(u)=0.500000 < W_2(u)=0.750000=W̄_2(u)=0.750000
+  y neben eigenem Gedaechtnis: n=8 P0,P1,P2,P3,P4..,P5=[False, False, False, False, False, False] pi Produkt True | u: W=[1.0, 0.0, 0.0] W̄=[1.0, 0.0, 0.0] Traj=[1.0, 1.0, 1.0]
+      pi: Z1=1.000000 A2=1.000000 D=1.000000 I(R;Y2|Y1)=0.0000000 e=0.346834 W=[1.0, 0.0, 0.0, 0.0] W̄=[1.0, 0.0, 0.0, 0.0]
+  62s

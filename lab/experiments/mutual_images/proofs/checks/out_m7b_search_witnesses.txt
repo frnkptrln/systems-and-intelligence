@@ -1,0 +1,12 @@
+Search for closed two-part worlds with a given lag p (Theorem 2.7(c), (d))
+==============================================================================
+  q = 6, p = 12, k = 3: found 445531032202553342140010334450251121; pairs all different: True; smallest self-determining lag 12; nodes 30; time 0.0 s
+  q = 6, p = 18, k = 1: found 445031022140042352554120133051153243; pairs all different: True; smallest self-determining lag 18; nodes 34; time 0.0 s
+  q = 8, p = 16, k = 8: found 4153012341717777526012305242444463712301635355557042301270606666; pairs all different: True; smallest self-determining lag 16; nodes 1856; time 0.0 s
+  q = 8, p = 32, k = 2: found 0001220144016623224522674445666711103310551077323354337655547776; pairs all different: True; smallest self-determining lag 32; nodes 552; time 0.0 s
+  q = 10, p = 50, k = 1: found 7970485056954623172491833082996437713674001255398168615941478457320635809221938875266027651103442890; pairs all different: True; smallest self-determining lag 50; nodes 179; time 0.0 s
+  q = 6, p = 18, k = 2: no sequence with lag exactly p (node limit reached; solutions with a smaller lag seen: 0; nodes 3000013); time 1.6 s
+  q = 8, p = 32, k = 1: no sequence with lag exactly p (node limit reached; solutions with a smaller lag seen: 0; nodes 3000031); time 3.0 s
+  q = 6, p = 12, k = 1: no sequence with lag exactly p (node limit reached; solutions with a smaller lag seen: 0; nodes 3000011); time 4.6 s
+
+total time 4.6 s

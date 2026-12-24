@@ -1,0 +1,30 @@
+0.001 vorwaerts gegen rueckwaerts F 5.3512749786932545e-14
+ unbedingt, gleicher Horizont, Anteil am Block: [(np.float64(0.9473), 170, 4, 6), (np.float64(0.9473), 15, 4, 6), (np.float64(0.6259), 42, 4, 6), (np.float64(0.5775), 138, 4, 6), (np.float64(0.5579), 3, 4, 12), (np.float64(0.5306), 162, 4, 6), (np.float64(0.5074), 154, 4, 6), (np.float64(0.4991), 27, 4, 12)]
+ Zaehlung unbedingt >0.01 [78, 69, 48, 44, 46]
+  Regel 90 d=0: unbedingt max [np.float64(0.0), np.float64(0.0)] k=1 -0.0 F k=1 0.9886;  Regel 105 d=0: unbedingt max [np.float64(0.0), np.float64(0.0)] k=1 -0.0 F k=1 0.9886;  Regel 150 d=0: unbedingt max [np.float64(0.0), np.float64(0.0)] k=1 -0.0 F k=1 0.9886;  Regel 60 d=0: unbedingt max [np.float64(0.0), np.float64(0.0)] k=1 -0.0 F k=1 -0.0;  Regel 30 d=0: unbedingt max [np.float64(0.0032), np.float64(0.1879)] k=1 -0.0 F k=1 0.4943;  Regel 45 d=0: unbedingt max [np.float64(0.0211), np.float64(0.4919)] k=1 -0.0 F k=1 0.4943;  Regel 106 d=0: unbedingt max [np.float64(0.5298), np.float64(0.0958)] k=1 0.18793 F k=1 0.9886;  Regel 154 d=0: unbedingt max [np.float64(1.0546), np.float64(0.981)] k=1 0.491888 F k=1 0.9886;
+  35,204..
+0.01 vorwaerts gegen rueckwaerts F 3.197442310920451e-14
+ unbedingt, gleicher Horizont, Anteil am Block: [(np.float64(0.6843), 170, 4, 6), (np.float64(0.6843), 15, 4, 6), (np.float64(0.434), 42, 4, 6), (np.float64(0.4001), 138, 4, 6), (np.float64(0.3702), 162, 4, 6), (np.float64(0.3421), 170, 3, 6), (np.float64(0.3421), 15, 3, 6), (np.float64(0.3408), 154, 4, 6)]
+ Zaehlung unbedingt >0.01 [77, 67, 43, 40, 41]
+  Regel 90 d=0: unbedingt max [np.float64(0.0), np.float64(0.0)] k=1 -0.0 F k=1 0.9192;  Regel 105 d=0: unbedingt max [np.float64(0.0), np.float64(0.0)] k=1 0.0 F k=1 0.9192;  Regel 150 d=0: unbedingt max [np.float64(0.0), np.float64(0.0)] k=1 0.0 F k=1 0.9192;  Regel 60 d=0: unbedingt max [np.float64(0.0), np.float64(0.0)] k=1 0.0 F k=1 0.0;  Regel 30 d=0: unbedingt max [np.float64(0.001), np.float64(0.1809)] k=1 0.0 F k=1 0.4596;  Regel 45 d=0: unbedingt max [np.float64(0.0092), np.float64(0.4442)] k=1 0.0 F k=1 0.4596;  Regel 106 d=0: unbedingt max [np.float64(0.4648), np.float64(0.0456)] k=1 0.180893 F k=1 0.9192;  Regel 154 d=0: unbedingt max [np.float64(0.9087), np.float64(0.5251)] k=1 0.444156 F k=1 0.9192;
+  35,204..
+0.1 vorwaerts gegen rueckwaerts F 1.3655743202889425e-14
+ unbedingt, gleicher Horizont, Anteil am Block: [(np.float64(0.0734), 160, 0, 1), (np.float64(0.0734), 10, 0, 1), (np.float64(0.0734), 5, 0, 1), (np.float64(0.073), 184, 0, 1), (np.float64(0.073), 46, 0, 1), (np.float64(0.073), 29, 0, 1), (np.float64(0.0675), 232, 0, 1), (np.float64(0.0675), 178, 0, 1)]
+ Zaehlung unbedingt >0.01 [70, 17, 8, 7, 10]
+  Regel 90 d=0: unbedingt max [np.float64(0.0), np.float64(0.0)] k=1 -0.0 F k=1 0.531;  Regel 105 d=0: unbedingt max [np.float64(0.0), np.float64(0.0)] k=1 0.0 F k=1 0.531;  Regel 150 d=0: unbedingt max [np.float64(0.0), np.float64(0.0)] k=1 0.0 F k=1 0.531;  Regel 60 d=0: unbedingt max [np.float64(0.0), np.float64(0.0)] k=1 -0.0 F k=1 0.0;  Regel 30 d=0: unbedingt max [np.float64(0.0), np.float64(0.1187)] k=1 0.0 F k=1 0.2655;  Regel 45 d=0: unbedingt max [np.float64(0.0), np.float64(0.2102)] k=1 0.0 F k=1 0.2655;  Regel 106 d=0: unbedingt max [np.float64(0.144), np.float64(0.0001)] k=1 0.118709 F k=1 0.531;  Regel 154 d=0: unbedingt max [np.float64(0.2671), np.float64(0.0014)] k=1 0.210191 F k=1 0.531;
+  35,204..
+d 0 beide 78 eine 7 keine 3 zusaetzlich 4 Teilmenge True davon auf 12 schon k<=d' beide 0 davon auf 16 eine Richtung 4 14=16 True
+  Zusatz [  3  15  34 170] fehlend [  0  12  51  60 136 204]
+d 1 beide 62 eine 15 keine 11 zusaetzlich 12 Teilmenge True davon auf 12 schon k<=d' beide 0 davon auf 16 eine Richtung 12 14=16 True
+d 2 beide 33 eine 29 keine 26 zusaetzlich 20 Teilmenge True davon auf 12 schon k<=d' beide 0 davon auf 16 eine Richtung 20 14=16 True
+d 3 beide 14 eine 36 keine 38 zusaetzlich 28 Teilmenge True davon auf 12 schon k<=d' beide 0 davon auf 16 eine Richtung 27 14=16 True
+d 4 beide 5 eine 32 keine 51 zusaetzlich 41 Teilmenge True davon auf 12 schon k<=d' beide 0 davon auf 16 eine Richtung 32 14=16 True
+3 [(0.9976, 1.0837), (0.8037, 0.9582), (0.7141, 0.8535), (0.6375, 0.764), (0.5711, 0.6863)] gegen [(0.4172, 0.4573), (0.4173, 0.5048), (0.4621, 0.5581), (0.5131, 0.6182), (0.5711, 0.6863)]
+12 [(0.4596, 0.4596), (0.0053, 0.0158), (0.0001, 0.0001), (0.0, 0.0), (0.0, 0.0)] gegen [(0.0, 0.0), (0.0, 0.0), (0.0, 0.0), (0.0, 0.0), (0.0, 0.0)]
+15 [(1.7194, 1.7194), (1.6172, 1.6172), (1.5263, 1.5263), (1.444, 1.444), (1.3685, 1.3685)] gegen [(1.1173, 1.1173), (1.1738, 1.1738), (1.2341, 1.2341), (1.2988, 1.2988), (1.3685, 1.3685)]
+34 [(0.9762, 0.9762), (0.784, 0.9031), (0.7296, 0.8398), (0.6814, 0.7836), (0.6377, 0.733)] gegen [(0.5629, 0.5731), (0.5271, 0.6059), (0.561, 0.6447), (0.5977, 0.6869), (0.6377, 0.733)]
+60 [(1.6442, 1.6442), (0.8086, 1.4581), (1.2423, 1.2423), (0.5869, 1.1125), (0.0, 0.9399)] gegen [(0.0, 0.4579), (0.2581, 0.5356), (0.5933, 0.5933), (0.2696, 0.7684), (0.0, 0.9399)]
+136 [(0.4942, 0.4942), (0.1672, 0.2267), (0.069, 0.1029), (0.0286, 0.0462), (0.0114, 0.0206)] gegen [(0.0002, 0.0007), (0.0006, 0.0017), (0.0016, 0.004), (0.0044, 0.0091), (0.0114, 0.0206)]
+170 [(1.7194, 1.7194), (1.6172, 1.6172), (1.5263, 1.5263), (1.444, 1.444), (1.3685, 1.3685)] gegen [(1.1173, 1.1173), (1.1738, 1.1738), (1.2341, 1.2341), (1.2988, 1.2988), (1.3685, 1.3685)]
+Max bei k=24: 87 >0-Rauschen: 86
+['rule', 'n', 'm', 'd', 'dprime', 'lit', 'groups', 'private_21', 'private_12', 'rests', 'private_rests_21', 'private_rests_12', 'walled_rests', 'violations', 'agree_with_privat_c']

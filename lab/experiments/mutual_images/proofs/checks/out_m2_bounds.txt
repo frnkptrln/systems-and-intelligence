@@ -1,0 +1,52 @@
+Checks for section 4 (bounds)
+==============================================================================
+
+W1: 2325 kernels with entries in {0, 1/2, 1} on {0,1}^2, no rest, both role assignments, k = 1..4
+  worlds (with roles) 4650, checks (world, k) 18600
+  4.1 capacity (self-memory + image <= H(Y1); with the rest as third term): violations 0
+  4.2(a) image <= I(Y1_(1:k);Y2_0|Y1_0) <= directed information: violations 0
+  4.2(b) W_k <= k Z_1: violations 0; W_k <= k A_2: violations 0; Wbar_k <= k Z_1: violations 0; Wbar_k <= I(R;Y2|Y1) + k A_2: violations 0
+  4.2(e) the naive bound Wbar_k <= k A_2 (without the term I(R;Y2|Y1)) fails in 0 checks
+  4.2(c) W_k > k * direct flow in 0 checks
+  4.3 Wbar_k <= k (1-e_1) I(Y1_1;X_0) <= k (1-e_1) log2|Sigma_1|: violations 0; lossless cases 76, of these with k Z_1 < H(Y2|Y1) or Wbar_k != H(Y2|Y1): 0
+  time 14.9 s
+
+W2a: 400 random kernels on {0,1}^3 with conditionally independent coordinates (transition probabilities from {0, 1/4, 1/2, 3/4, 1}), rest = third bit, k = 1..4
+  worlds (with roles) 400, checks (world, k) 1600
+  4.1 capacity (self-memory + image <= H(Y1); with the rest as third term): violations 0
+  4.2(a) image <= I(Y1_(1:k);Y2_0|Y1_0) <= directed information: violations 0
+  4.2(b) W_k <= k Z_1: violations 0; W_k <= k A_2: violations 0; Wbar_k <= k Z_1: violations 0; Wbar_k <= I(R;Y2|Y1) + k A_2: violations 0
+  4.2(e) the naive bound Wbar_k <= k A_2 (without the term I(R;Y2|Y1)) fails in 7 checks
+  4.2(c) W_k > k * direct flow in 9 checks
+  4.3 Wbar_k <= k (1-e_1) I(Y1_1;X_0) <= k (1-e_1) log2|Sigma_1|: violations 0; lossless cases 0, of these with k Z_1 < H(Y2|Y1) or Wbar_k != H(Y2|Y1): 0
+  time 23.2 s
+
+W2b: 400 random sparse kernels on {0,1}^3 (out-degree 1 to 3, common noise allowed), rest = third bit, k = 1..4
+  worlds (with roles) 400, checks (world, k) 1600
+  4.1 capacity (self-memory + image <= H(Y1); with the rest as third term): violations 0
+  4.2(a) image <= I(Y1_(1:k);Y2_0|Y1_0) <= directed information: violations 0
+  4.2(b) W_k <= k Z_1: violations 0; W_k <= k A_2: violations 0; Wbar_k <= k Z_1: violations 0; Wbar_k <= I(R;Y2|Y1) + k A_2: violations 0
+  4.2(e) the naive bound Wbar_k <= k A_2 (without the term I(R;Y2|Y1)) fails in 10 checks
+  4.2(c) W_k > k * direct flow in 5 checks
+  4.3 Wbar_k <= k (1-e_1) I(Y1_1;X_0) <= k (1-e_1) log2|Sigma_1|: violations 0; lossless cases 0, of these with k Z_1 < H(Y2|Y1) or Wbar_k != H(Y2|Y1): 0
+  time 27.5 s
+
+W3: 150 random kernels on {0,1}^4, conditionally independent coordinates, each depending on itself and 0 to 2 others; part 1 = bit 0, part 2 = bit 1, rest = bits 2, 3; k = 1..4
+  4.2(b) W_k <= k Z(U) for all four cuts U containing part 1 and not part 2: violations 0 in 600 checks
+  4.2(d) light cone: W_k = 0 exactly for k below the graph distance from part 2 to part 1 (or for all k without a path): 312 of 312 checks, violations 0
+  time 31.4 s
+
+Examples
+  relay a' = r, r' = b, b' = coin: irreducible True, direct flow D = 0, Z_1 = 1, A_2 = 1, e_1 = 0
+    W_k (rest fixed), k = 1..4: ['0', '1', '0', '0']; Wbar_k (rest averaged): ['0', '1', '0', '0']; loss H(Y2_t|Y1_(t+k)): ['1', '0', '1', '1']
+  common source (not in product form: the recurrent class has 8 of 16 states): r flips with 1/4, b' = r, r2' = r, a' = r2
+    outflow of part 2: A_2 = 0; Wbar_k = I(Y1_(t+k);Y2_t|Y1_t), k = 1..3: ['0.811278', '0.143156', '0.0342654']; W_k (rest fixed): ['0', '0', '0']; I(R;Y2|Y1) = 0.811278
+  two noisy thermometers of one source (product form): r' = r + Bern(1/4), a' = r + Bern(1/4), b' = r + Bern(1/4): irreducible True, pi > 0 on all 8 states: True
+    outflow of part 2: A_2 = 0; Wbar_k, k = 1..3: ['0.00685529', '0.00169637', '0.00042302']; W_k (rest fixed): ['0', '0', '0']; I(R;Y2|Y1) = 0.0286272; I(Y1_t;Y2_t) = 0.045566
+  first product-form world of W2a with Wbar_k > k A_2: k = 1, Wbar_k = 0.545, A_2 = 0.53296, I(R;Y2|Y1) = 0.132498
+  block shift registers on a de Bruijn cycle (sharpness of 4.3): world {0,1}^N, part 1 = cells 1..j, part 2 = cells j+1..2j
+    N = 2, j = 1: e_1 = 0, Z_1 = 1, H(Y2|Y1) = 1, bound k >= 1, smallest lossless offset k = 1; Wbar_k for k = 1..1: ['1']; return offset l = 1, round trip 2
+    N = 4, j = 2: e_1 = 0.5, Z_1 = 1, H(Y2|Y1) = 2, bound k >= 2, smallest lossless offset k = 2; Wbar_k for k = 1..2: ['1', '2']; return offset l = 14, round trip 16
+    N = 6, j = 3: e_1 = 0.666667, Z_1 = 1, H(Y2|Y1) = 3, bound k >= 3, smallest lossless offset k = 3; Wbar_k for k = 1..3: ['1', '2', '3']; return offset l = 61, round trip 64
+
+total time 31.7 s

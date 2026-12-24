@@ -1,0 +1,35 @@
+Checks for section 8 (correlation)
+==============================================================================
+
+Part A, 8.1(c): 2325 kernels on {0,1}^2; correlated at equal times under pi: 1836; part 1 open: 1698, part 2 open: 1698, both sealed with common noise: 4, both sealed, product transition, yet correlated: 0
+  correlated at some lag 0..3: 2230; of these both sealed with product transition: 0
+  time 2.4 s
+
+Part B, 8.1(a): hull version on all 2325 kernels with 4 states: pairs of sealed, free factors with product transition: 18; not independent at some lag 0..3: 0
+  8.1(b), network version: 600 random networks on {0,1}^4 (conditionally independent coordinates, strictly positive transition probabilities): ancestor sets of parts 1 and 2 disjoint: 234, of these correlated at some lag 0..3: 0
+    ancestor sets overlapping: 366 (correlated: 342); a directed path between the parts: 348; only a common ancestor: 18 (correlated: 15)
+  time 19.7 s
+
+Part C: screening off by a pure source (8.2(b)); collider (8.2(c))
+  two noisy thermometers of one source: r' = r + Bern(1/4), a' = r + Bern(1/4), b' = r + Bern(1/4)
+    irreducible True; I(Y1_t;Y2_t | R_(t-T..t-1)) for T = 0..10: ['0.045566', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0']; exactly zero: [False, True, True, True, True, True, True, True, True, True, True]
+    trajectories Y1_(1:3), Y2_(1:3) independent given R_(0:3), Y1_0, Y2_0 (exact): True; next state of part 1 depends on part 2: False, of part 2 on part 1: False, of the source on a part: False
+  lazy copiers (parts with memory): r' = r + Bern(1/4), a' = r with 1/2 else a, b' = r with 1/4 else b
+    irreducible True; I(Y1_t;Y2_t | R_(t-T..t-1)) for T = 0..10: ['0.110712', '0.0208811', '0.00502261', '0.00125658', '0.000324616', '8.59132e-05', '2.31419e-05', '6.31213e-06', '1.7369e-06', '4.80903e-07', '1.33729e-07']; exactly zero: [False, False, False, False, False, False, False, False, False, False, False]
+    trajectories Y1_(1:3), Y2_(1:3) independent given R_(0:3), Y1_0, Y2_0 (exact): True; next state of part 1 depends on part 2: False, of part 2 on part 1: False, of the source on a part: False
+  a lazy copier and an integrator: r' = r + Bern(1/4), a' = r with 1/2 else a, b' = (b xor r) + Bern(1/10)
+    irreducible True; I(Y1_t;Y2_t | R_(t-T..t-1)) for T = 0..10: ['0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0']; exactly zero: [True, True, True, True, True, True, True, True, True, True, True]
+    trajectories Y1_(1:3), Y2_(1:3) independent given R_(0:3), Y1_0, Y2_0 (exact): True; next state of part 1 depends on part 2: False, of part 2 on part 1: False, of the source on a part: False
+  integrators, uncorrelated from the start: r' = coin, a' = (a or r) + Bern(1/8), b' = (b xor r) + Bern(1/8)
+    irreducible True; I(Y1_t;Y2_t | R_(t-T..t-1)) for T = 0..10: ['0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0']; exactly zero: [True, True, True, True, True, True, True, True, True, True, True]
+    trajectories Y1_(1:3), Y2_(1:3) independent given R_(0:3), Y1_0, Y2_0 (exact): True; next state of part 1 depends on part 2: False, of part 2 on part 1: False, of the source on a part: False
+  collider: a' = coin, b' = coin, r' = (a xor b) + Bern(1/10): I(Y1_t;Y2_t) = 0, I(Y1_t;Y2_t | R_(t+1)) = 0.531004
+  time 21.2 s
+
+Part D: examples for 8.2(a) and 8.2(d)
+  common source: r' = r + Bern(1/10), a' = r + Bern(1/100), b' = r + Bern(1/100): irreducible True, I(Y1_t;Y2_t) = 0.859684 bit, H(Y1) = 1, parts sealed: False, False; product transition of the pair: True; direct flows 2->1: 0, 1->2: 0; I(Y1_t;Y2_t | R_t) = 0.367628
+  common noise: with 9/10 both parts get the same fresh coin, else independent coins: irreducible True, I(Y1_t;Y2_t) = 0.713603 bit, H(Y1) = 1, parts sealed: True, True; product transition of the pair: False; direct flows 2->1: 0, 1->2: 0; I(Y1_t;Y2_t | R_t) = 0.713603
+  one hears the other: thermometer y' = e, e' = e + Bern(1/10): irreducible True, I(Y1_t;Y2_t) = 0.531004 bit, H(Y1) = 1, parts sealed: False, True; product transition of the pair: True; direct flows 2->1: 0.468996, 1->2: 0; I(Y1_t;Y2_t | R_t) = 0.531004
+  two clocks on the 12-cycle, c mod 4 and c mod 6: both sealed: True, True; free: False; I = 1 bit; given the common part c mod 2: I = 0 bit
+
+total time 21.2 s
