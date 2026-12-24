@@ -1,6 +1,6 @@
 # Mutual Images: When Two Parts Hold Each Other Without Loss
 
-**Status:** Working note of 24 December 2026, with proofs and exact computations, independently verified with the exceptions named under [Verification](#verification). An agent that had no part in it has read this page against the proofs, the tables and the reports. Not a repository claim.
+**Status:** Working note of 24 December 2026, with proofs and exact computations, independently verified with the exceptions named under [Verification](#verification). An agent that had no part in it has read this page against the proofs, the tables and the reports, except for the later additions named there. Not a repository claim.
 
 **Scope:** The note asks what two parts of a world can hold of each other without loss, for finite irreducible Markov chains whose parts are factors (simultaneous parts) or windows (alternating parts), and for two blocks in elementary cellular automata with noise.
 
@@ -66,9 +66,9 @@ The distribution from which the world state is set is the reference, a stipulati
 
 Reading one clock is not enough to hold each other. If the round trip is zero, none of the consequences holds in general: in the thermometer, part 1 holds the previous state of part 2 and part 2 the next state of part 1, the world is aperiodic, and both carry news.
 
-**Theorems 2.4 to 2.7 (free parts).** Free parts that hold each other at the offsets (1, 1) are two bits in the twisted swap (a, b) → (b, ¬a) or in its mirror image (2.4). If two free parts with q states each hold each other, a positive round trip takes at least q steps, whatever the rest of the world does; exactly q steps occur for every even q and for no odd q (2.5, 2.6). A closed world whose two parts hold each other with a round trip that is not zero is a deterministic cycle through all q² states (2.5).
+**Theorems 2.4 to 2.8 (free parts).** Free parts that hold each other at the offsets (1, 1) are two bits in the twisted swap (a, b) → (b, ¬a) or in its mirror image (2.4). If two free parts with q states each hold each other, a positive round trip takes at least q steps, whatever the rest of the world does; exactly q steps occur for every even q and for no odd q (2.5, 2.6). A closed world whose two parts hold each other with a round trip that is not zero is a deterministic cycle through all q² states (2.5). Its smallest round trip can be every multiple of q that divides q², except q itself for odd q and 4 for two bits, and the offsets that occur are known (2.8).
 
-**Theorems 7.1 to 7.4 (N parts).** If N parts all hold each other, with at least one round trip that is not zero, they read one periodic sequence at N positions (7.1). Such worlds exist for every q ≥ 2 and N ≥ 2, built from de Bruijn sequences (7.2). If the world consists of the N parts alone, every positive round trip takes at least $q^{N-1}$ steps (7.3). Of the seven cases with N ≥ 3 that were tried, six attain this bound; three bits cannot (7.4).
+**Theorems 7.1 to 7.6 (N parts).** If N parts all hold each other, with at least one round trip that is not zero, they read one periodic sequence at N positions (7.1). Such worlds exist for every q ≥ 2 and N ≥ 2, built from de Bruijn sequences (7.2). If the world consists of the N parts alone, every positive round trip takes at least $q^{N-1}$ steps (7.3). For N ≥ 3 the bound is attained for every number of parts and states, with a single exception, three bits (7.4, 7.5). In general, the smallest round trip is $e\,q^{N-1}$ for a divisor e of q, and every divisor occurs, with the same exception (7.6). The simplest case is a rotation: each part takes over the state of the next, and the last one that of the first plus 1, modulo q. If every prime factor of N divides q, there is a cycle through all world states in which this happens every $q^{N-1}/N$ steps, and it attains the bound; for two bits it is the twisted swap.
 
 ## Windows
 
@@ -181,6 +181,7 @@ An agent that had no part in the note made the [literature check](../../lab/expe
 | Sources of correlation (8.1(a)–(c)) | known in its core, for networks known; disputed as a general principle | Niemiro and Rajkowski 2023; Hitchcock and Rédei 2020 |
 | Encrypted images in additive automata | principle known, occurrence not found | Shannon 1949 |
 | 1.4, 2.1(e), 2.6, 2.7, 4.2(f), 7.4, 8.1(d) | no verdict, written after the check | – |
+| Which round trips occur in closed worlds (2.8, 7.5, 7.6) | no verdict, written later still; at which offsets two parts can make up a closed world at all is known | Cooper and Graham 2004 |
 
 The check found no computation like the one above, two blocks in all 88 classes with an image under intervention. Cassiano and Barbosa (2014) have the same setting and measure total correlation, not an image. Two findings of the automata section are known in their core: with noise no image is lossless, and one-way images are exactly zero until the ring closes.
 
@@ -199,7 +200,7 @@ What does not follow: no theorem speaks of experience, and the theorems neither 
 ## Open
 
 - **Windows.** A lower bound for the two losses together, as 2.3(h) gives it for simultaneous parts, is missing; so is a degree for the image of the last visit under intervention. More than two windows are not treated.
-- **Length of the round trip.** It is open which round trips occur beyond the cases named in 2.5 to 2.7, and whether $q^{N-1}$ is attained for all (q, N) with N ≥ 3 other than three bits.
+- **Round trips.** For closed worlds it is settled which ones occur (2.8, 7.5, 7.6). It is open at which offsets three or more parts can hold each other. If they attain the bound $q^{N-1}$, all offsets are multiples of q (7.4), but not every such choice occurs: for five bits, 15 of the 35 possible sets of positions do. Beside a rest, it is open which round trips of free parts occur; they take at least q steps (2.6).
 - **Privacy and self-share.** A measure of "almost private" is missing. The bound of 4.3 holds for the self-share under π; for product references none is proved.
 - **Framework.** Infinite systems, worlds without the Markov property, and description lengths are not treated.
 - **Automata.** Windows and larger blocks are not computed. Whether the sufficient condition for encrypted images covers all cases on larger rings is open, and the sources of the correlation in the classes 23, 77, 178 and 232 have not been separated.
@@ -209,7 +210,7 @@ What does not follow: no theorem speaks of experience, and the theorems neither 
 
 Proofs, code and data of a first version of 16 December 2026 are lost; the question, the text of the automata section, a table of the literature status and a list of sources survived. The theory and the automata study were worked out again on 23 and 24 December, and each was checked by a separate agent that had no part in writing it.
 
-**Theorems.** [The verifier](../../lab/experiments/mutual_images/verification/theory.md) followed every proof line by line and recomputed the statements on small chains with its own code. In the proofs of the 21 theorems and three lemmas it had before it, it found no error. Beside the proofs it found eight errors, one gap and 14 imprecisions, most of them in conclusions that the text drew in words; one error lay in the claim of a theorem itself (5.2). The most important: the list of the sources of correlation was incomplete for worlds with a rest (8.1), all flow bounds had been ascribed to one measure (4.2), and "news" had no uniform definition (1.4, 2.3). All are corrected. The verifier settled three open points itself, among them Theorem 2.6, whose proof the author of the proofs checked in turn. It re-read every changed or added passage of the corrected version and found all theorems and proofs correct. After that, sentences in words were corrected in several places, most of them to add a missing hypothesis; no proof and no formula changed.
+**Theorems.** [The verifier](../../lab/experiments/mutual_images/verification/theory.md) followed every proof line by line and recomputed the statements on small chains with its own code. In the proofs of the 21 theorems and three lemmas it had before it, it found no error. Beside the proofs it found eight errors, one gap and 14 imprecisions, most of them in conclusions that the text drew in words; one error lay in the claim of a theorem itself (5.2). The most important: the list of the sources of correlation was incomplete for worlds with a rest (8.1), all flow bounds had been ascribed to one measure (4.2), and "news" had no uniform definition (1.4, 2.3). All are corrected. The verifier settled three open points itself, among them Theorem 2.6, whose proof the author of the proofs checked in turn. It re-read every changed or added passage of the corrected version and found all theorems and proofs correct. After that, sentences in words were corrected in several places, most of them to add a missing hypothesis; no proof and no formula changed. Theorems 2.8, 7.5 and 7.6 were added after that.
 
 **Automata.** [The second verifier](../../lab/experiments/mutual_images/verification/automata.md) recomputed all 24 numerical values that had survived from the first version, with its own code; all agree. It found one error, two gaps and six imprecisions. The error: the report took the image with the flow to be lasting in all seven one-way classes. All findings are worked in; none of the 24 values changed. Six stipulations, such as the threshold and the reference, had to be inferred from the surviving numbers.
 
@@ -217,7 +218,7 @@ Proofs, code and data of a first version of 16 December 2026 are lost; the quest
 
 **This page** was read on 24 December by a further agent against the proofs, the tables, both verifications and the literature check. It recomputed the numbers of the automata section and the small examples with its own code, and read the last corrections of the proofs and those of the automata report against the findings they answer. Its findings are worked in. It then read the corrections; the last wordings changed after that are its own proposals.
 
-**Nobody has checked**, with separate code, the counts over random families in the proofs and the walls, or the verdicts of the literature check a second time. The two verifiers and the readers of the note and of this page are agents of one and the same model, so shared blind spots are not excluded. The reports mention no check by a human.
+**Nobody has checked** Theorems 2.8, 7.5 and 7.6 and the sentences on this page that refer to them, added later on 24 December, except their author; nor, with separate code, the counts over random families in the proofs and the walls, or the verdicts of the literature check a second time. The two verifiers and the readers of the note and of this page are agents of one and the same model, so shared blind spots are not excluded. The reports mention no check by a human.
 
 ## Sources
 
