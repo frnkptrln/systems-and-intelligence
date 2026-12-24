@@ -62,13 +62,14 @@ We track three scenarios:
      threshold.
    - The run approaches a bounded regime under the chosen equations; this does not establish
      real-world homeostasis.
-   - *(Corrected 2026-12-24: the run does not approach a bounded regime. The substrate is depleted, as in
+   - **Corrected 2026-12-24:** the run does not approach a bounded regime. The substrate is depleted, as in
      the other two scenarios. The veto stops the growth of $U$ but not the extraction, which is
      proportional to the $U$ already reached. Regeneration is at most $0.02/4 = 0.005$ per time unit;
      extraction starts at $0.05 \cdot 0.5 = 0.025$ or more, because five agents start at 0.1 or
      above, and it cannot fall while $S > 0.01$. So every start the script can draw ends in collapse.
      Over 30 seeds, $S$ falls below 0.05 at time 11.2 on average without regulation, 11.5 with the soft
-     constraint and 11.4 with the hard one.)*
+     constraint and 11.4 with the hard one. The hard constraint fails before the soft one in all 30
+     seeds: it acts only near $S_{crit}$, the soft one earlier.
 
 ### Running the Code
 
@@ -95,6 +96,7 @@ for seed in range(30):
         row.append(t[np.argmax(S < 0.05)] if (S < 0.05).any() else np.nan)
     times.append(row)
 print("mean collapse time:", np.mean(times, axis=0).round(1), "depleted runs:", np.isfinite(times).sum(), "of 90")
+print("hard constraint depleted before soft:", int((np.array(times)[:, 2] < np.array(times)[:, 1]).sum()), "of 30")
 EOF
 ```
 
