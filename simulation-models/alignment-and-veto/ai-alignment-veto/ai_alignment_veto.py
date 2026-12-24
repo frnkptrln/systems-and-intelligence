@@ -11,6 +11,10 @@ The simulation runs two scenarios in parallel:
 2. Aligned AI (The Biological Veto): The AI incorporates the biological substrate's "Pain" (Free Energy) into its loss function. It learns to balance extreme efficiency with the survival of its creators.
 
 Goal: Visualize how coupling a substrate-stress term can prevent extinction in this simplified model.
+
+Corrected 2026-12-24: nobody starves in this model, with or without the veto, and the figure title
+"Unaligned AI: Extinction" is wrong. The population stays at 100 throughout; the veto protects the
+resources. The README has the reason and the numbers.
 """
 
 import numpy as np

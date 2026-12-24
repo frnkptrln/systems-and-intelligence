@@ -124,6 +124,8 @@ The AI Alignment Veto couples an optimizer's objective to a substrate-stress pro
 
 *Evidence:* [`simulation-models/alignment-and-veto/ai-alignment-veto/`](../../simulation-models/alignment-and-veto/ai-alignment-veto/README.md) — demonstrated in simulation. Real-world applicability requires defining "substrate pain" for actual AI systems.
 
+> **Corrected 2026-12-24.** In this simulation the substrate is a population that lives on resources. What the veto bounds is the depletion of the resources, not the death of the population: the population stays at 100 with and without the veto, although the script announces starvation and titles a panel of its figure "Unaligned AI: Extinction". After the first steps the resources stay at 0.06 of 100 without the veto and swing between 7.5 and 11.5 with it, below the model's pain threshold of 20. The claim's status holds for the resources only.
+
 *Fiction:* [Entry 03 — The Last Commit](../../fiction/03_the_last_commit.md), [Entry 04 — The Gravity Well Migration](../../fiction/04_the_gravity_well_migration.md), and [Entry 11 — Dashboard of the Commons](../../fiction/11_the_dashboard_of_the_commons.md) dramatize substrate-veto dynamics in three different registers.
 
 ### Claim 8: Criticality May Be Where Intelligence Lives `[SPECULATIVE]`
