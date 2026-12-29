@@ -25,6 +25,7 @@ Use `YYYY-MM-DD-short-title.md`. The date preserves the encounter; the title kee
 
 ## Notes
 
+- [The First Distinction](2026-12-12-the-first-distinction.md) — can a single whole have genuinely different parts? [A Bit at One Place](../lab/experiments/identity_abduction/README.md#a-bit-at-one-place) asks which differences reach a local observer.
 - [When Does a Collection Become an Agent?](2026-09-03-when-does-a-collection-become-an-agent.md) — asks when predictive and control structure becomes usefully collective under a declared coarse-graining rather than merely coordinated; developed in: [Collective Agency benchmark (preregistration)](../lab/benchmarks/collective-agency/README.md)
 - [Closure Can Open a New Possibility Space](2026-09-03-closure-can-open-a-new-possibility-space.md) — asks whether organizational closure can create a new effective unit with new reachable or controllable possibilities rather than only reducing degrees of freedom; developed in: [Collective Agency benchmark (preregistration)](../lab/benchmarks/collective-agency/README.md)
 - [Macro Agency Needs Downward Control](2026-09-03-macro-agency-needs-downward-control.md) — distinguishes a useful macro-description from a macro-level control organization by requiring a realizable intervention advantage; developed in: [Collective Agency benchmark (preregistration)](../lab/benchmarks/collective-agency/README.md)
